@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:42:06.821970+07:00",
+ "updated": "2026-11-28T21:49:39.786547+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,11 +8,11 @@
  "portals": [
   [
    "Kompas.com",
-   27
+   28
   ],
   [
    "Tribunjabar.id",
-   22
+   20
   ],
   [
    "Ayo Bandung",
@@ -20,18 +20,22 @@
   ],
   [
    "RRI.co.id",
-   14
-  ],
-  [
-   "ANTARA News Jawa Barat",
-   9
+   12
   ],
   [
    "Jurnal Soreang",
-   8
+   11
+  ],
+  [
+   "ANTARA News Jawa Barat",
+   7
   ],
   [
    "Ketik",
+   6
+  ],
+  [
+   "TemaNews",
    6
   ],
   [
@@ -40,14 +44,6 @@
   ],
   [
    "detikcom",
-   6
-  ],
-  [
-   "TemaNews",
-   5
-  ],
-  [
-   "Inilahkoran.id",
    5
   ],
   [
@@ -55,15 +51,19 @@
    5
   ],
   [
-   "Pikiran Rakyat Koran",
+   "Inilahkoran.id",
    4
   ],
   [
-   "Fokus Satu",
+   "Pikiran-Rakyat.com",
+   4
+  ],
+  [
+   "Satumedia.id",
    3
   ],
   [
-   "dialogpublik.com",
+   "Antarwaktu.com",
    3
   ]
  ],
@@ -79,22 +79,22 @@
    ],
    "h": [
     {
-     "t": "Ratusan Anak Ikuti FASI Kabupaten Bandung yang Dibuka Sekda dan Bunda PAUD, Inilah Lomba yang Dipertandingkan - Jurnal Soreang",
+     "t": "LUAR BIASA! Atlet Disabilitas Kabupaten Bandung Borong 141 Medali pada Peparda Jabar 2026 - Galamedia News",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTWh1YnRBN05pcGlnc1I5NGRveURMZi1XNXJnU1JpbkhDbnMzdmp5dnJJUWppTWcyX2ppQ1d5MGtUWHp5RXFvbUNNa1J6ZlQ5dENQc25GWTlRc0p4aDV0TTVZMGtpM3FiRGxVU2Rwbml0S2NuOE5QanFwZmVPSXozVlBSbGU2NVZYWl9vT0FvZDNneVBHUGdfcktVQmNHdWhiNjlYaWlhanlJeGxBZEdORkVWem01dXNFQ3VicEg0NXRjSDFnQXRPbHRqN2ViTFEzeXFzYmhOTWR0eVhJUXBOT3ln?oc=5",
+     "r": "Galamedia News"
+    },
+    {
+     "t": "Banjir Jatiendah Kabupaten Bandung Rusak 10 Rumah, Pemkab dan BBWS Siapkan Normalisasi Sungai Cipanjalu - Pojoksatu",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUnYyZmZ6YXBfVXFiRmpjSHNGclBmR1h6cHBaWmtXWkM1SUgtRE9jWmlwOVpNeDU1QUFFZTZtVW4zTFl0enBGWnZNYVJJQm00NHdSUDFPOE5OSzFFeFhWNkZDWXp3azUxM2FUUGxDTlZQZ1ZFNWliSnEwUXRJNkZZUEhmOTBkemYzTndfQU9qOXVsZEkyOTdnbGc0am0xMjhzOWNKX2ZoT3JqeG1RX0Z0WU1LWjVRNDZVOHI0YXl0TEw3NGI5RTliaW1mNA?oc=5",
+     "r": "Pojoksatu"
+    },
+    {
+     "t": "Bupati Bandung Tagih Kepastian Pembangunan 5 Danau Retensi ke Kementerian PU - Satumedia.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR2RNR2Z2RTI4NUFIT29HQm5CbWpCSklyNW1rZ1dweWFzZldDa0hpNC1NbmlrTU0wdG9zbWp4M05wSFJ5eE5TdWhEY1ZVaW9kY3BtV1FDVHFPWnZId2V3cDFiLWdMSFlueWdyNVc0aEdMc0FPcHpfVWo4U0NCUVBWV0lFaHBpcl9pN2tmeVI0ZGFydHBlM0VTRnp1T3ozSXJqTGdjdk82c0lOd0NqdXVxNElGVTlWWEJrRlJXaTdjVnhOZTF0TDJTNWhXUnJUbXY2NzUzQ3lpWW1FSkFIOTJBWU1sTTNjYm41eTZPTFNpemVJSlZKTEpadEZMTk5LNFk?oc=5",
-     "r": "Jurnal Soreang"
-    },
-    {
-     "t": "Tiga Rumah Warga Jebol Diterjang Banjir, KDS Minta Anak Sungai Cipanjalu Dinormalisasi - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjc0d3loN2tOc0diMWlRN0dib2ZCNWhsbGRVYUl0YU1GRGprRVFjUVpxWWN1b004bXF0X3VHVEtTOGtpMFdDd09BbVdOOEUzaTA2WlkwbUxncS05RGc0VmpVU0J5QVFKU3hMenFRMnpOZ1BCSTF1UjdPMlU1YlhEOEtQbllLdDRCTTViWndRV3Jvamk2ZjBHbGRCUXpSU1A0R0dmeTVxN0FOSjdNbWc?oc=5",
-     "r": "TemaNews"
-    },
-    {
-     "t": "Pemkab Bandung menyiapkan pembangunan polder untuk atasi banjir Tegalluar - ANTARA News Jawa Barat",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVJVZlgzRFRmYzJha2JucEF6TlBrTWxBMHUzRS1MR0NjTUdUNUJoSTNWLXZYZVc1TW9peVNaeWdma2RPdlhWaDZYaHY2LVptaEdJZTVOVkdPYmV5WW9xd0xlU0s3b2N0YldKeW9aOE02ZFJrZXFnbkhGTW1fVzc1ODRNY2Jka3FwRXRjUnZDTTRGcjhIRXJZZVJkdXU0WFI5SlJPWm1WdEd2aXdBM0VRYVJ6LWtmd0nSAbwBQVVfeXFMT3U2OTgxbEY0QkMxXzhFZjlRWGwxeUxtU3Y1aksxcHp1T2l2bTVUbU1VOF9oeE1uazVJVnVQZTlqa3g4VC1MMHphcV9Hd3VvamhoWk01VTU2Tkp0dG5xX3pjeDVZUV9LUHdzWnNQbEVXa1JjdENPaElmQ1dUanFIaC0zbVpHTFF1UW5tTk8xbU1wUk1SVkxIS2t2azNfWXRXb0FGb1hJNnNpd21UX2pleUdRemo0cDdtNUZ5Z2c?oc=5",
-     "r": "ANTARA News Jawa Barat"
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSklOUm1TOGJSTW1EdjJpdXdoLUoyTzBwYmoxSGZjZE42bnE0VlA4ZVBMSFJ3bFJ3MFpwbTBfbkNvd200QlZyaVRaRm1qQjh1VGc0Ym5kR3ItUFJvd0lwQTZyeXoyOV9xQnNzY2Y4YVlrc01JampEdnMzWmdvbFl0eUlwMktZRnpfdE13Q1Jpa0d5Mm56WDd3b3d2SUQ3dE1hY0lfZW4zVVIxdWpDNFQxeEJkQQ?oc=5",
+     "r": "Satumedia.id"
     },
     {
      "t": "Bupati Bandung Resmikan 57 Anggota BPD! Pesannya Tegas Kades Bukan Atasan BPD",
@@ -116,9 +116,9 @@
      1
     ],
     "w": [
-     6,
-     36,
-     11
+     11,
+     27,
+     13
     ]
    },
    "trend": {
@@ -136,9 +136,9 @@
      0,
      0,
      0,
-     1,
+     0,
      5,
-     0
+     6
     ],
     "g": [
      0,
@@ -146,8 +146,8 @@
      0,
      0,
      1,
-     9,
-     2
+     7,
+     6
     ]
    }
   },
@@ -161,6 +161,12 @@
    ],
    "h": [
     {
+     "t": "Harga Pangan Naik, Wakil Ketua DPR RI Cucun Ahmad Syamsurijal Gelar Pasar Murah di Soreang, Kabupaten Bandung - Jurnal Soreang",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTEpqT1RZY0RHWlV3OGEzd0ZQdTExRi1PWEhYYmZnQVIzUkxRRUNFWGRYWG5YY21WLUhjREZBdXpZeElGb3JxZXIzd2o1cm9PN0VBU0JOWDVQNDYtVVRUTUVIZjBpakJyT3I5djJVNGhfWkU0elgtclQ4S2cwWGY4bzUxYmlTeXNHQmJNLW45LW9QVXI5N1VzcjRfTFFjYzZLdkpocXRndHVtcWtwQkREUGwwdzZZX0xmSlNsTzl1MUY5dFNOZlhabnBOSWROb1JnbThuai16MjFsOUVVYlpjTlVPaGdva29OUXhsaTI1UFcwUS14ZE5iZnNQYVJoQQ?oc=5",
+     "r": "Jurnal Soreang"
+    },
+    {
      "t": "Anggaran Infrastruktur KBB 2027 Terjun Bebas ke Rp59 Miliar, DPRD Khawatirkan Hal ini - Inilahkoran.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjFpT3ZQTVduZUMxaDNTVERQME14dC1zcGJxZW1TU2VRZDhsY203V2ZyYlZ1dG8wMHdyaGRQczU4UXF2Q1dkTloyWUtMUEhJcGtTZ2x3RktfNmtkNEl3VDdwUzJsUUJrQThHX01xcWVBdFp3ZzBpYi11b1lQd2dxMHlpOTR2Ykphc0xmU0FjQi1QZHNpWE1ldnc0em1EX2w4TWJYeGY1OF9hZ0RDNWFaQg?oc=5",
@@ -171,12 +177,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdlB3UFptTUdRQ1RsTVE1VnEtcTF4dmVrVnJMNVBYd2lZb2M1d3pET1FrTnV2Q1pyU0drVzV3dUdiWTNBMkFyTWFuNW10aVk5NENTc05tSDlCRVJiekVXUVEwZThVWkxUSVV2RGZPQXdFRmZHNkZZbzlBTDVVZV91enV0N1pUSFlfb0pmQUVncktPUQ?oc=5",
      "r": "Antarwaktu.com"
-    },
-    {
-     "t": "APBD Kabupaten Bandung 2027 Menyusut Rp900 Miliar, Bupati Minta OPD Lebih Cermat Kelola Anggaran - deJurnal.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNlEwRDdNUGNhQkJMWWZfWlhjOW9zRGdmWlNoVnFrMEhvcHByNVRDR3lteUtzMjFDeWlSRk50NnBYRHlqLUk0UkdING5wUHpreUxXT2ZzZXFQblhScGtZdTg4SFJYRFFFeEFBdW9vd2VxWEloRU9WR3k5eUNrdFRhLXVqVF9XSldRVTRMTk1oMGh2SnRFdHRkOFAxazZGekJTVlVKOVpHRjZ0R0NQY1ZpUUNGeDVORmtELWhQMUYtMFFmVEU?oc=5",
-     "r": "deJurnal.com"
     },
     {
      "t": "Banjir Bisa Bertahan 14 Hari! Sosialisasi Destana Jadi Peringatan bagi Warga Desa Sukamanah",
@@ -198,9 +198,9 @@
      0
     ],
     "w": [
-     3,
-     21,
-     2
+     4,
+     20,
+     3
     ]
    },
    "trend": {
@@ -220,7 +220,7 @@
      1,
      2,
      0,
-     1
+     2
     ],
     "g": [
      1,
@@ -228,7 +228,7 @@
      0,
      0,
      1,
-     0,
+     1,
      0
     ]
    }
@@ -243,6 +243,12 @@
    ],
    "h": [
     {
+     "t": "Daftar UMK Beberapa Kota dan Kabupaten di Provinsi Jawa Barat yang Ramai Tuai Komentar Netizen Begini - Ayo Bandung - Ayo Bandung",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNzNHQUJZelgzdmV0X2NsTTdMaE5GbzZ2aWhIYjhPek9KcFVrb2g0amtuQzVaeXpNWFpONUhseUVtNWpBcWEtU2xVa1pZZlB3MkZWa0NNQzA5bnJUX0xCbGt1RmpxcWlIaU1CZXlxYk9LYkNpREFwLVNKcUpmM0lJQVdYMUd3SmpUWmdyWkpXcmd6Y2FNR1Z1WUpjLVA0dHdiX0xxbU5FZ0ExeTlvQjdvRUIydFQtWlcyYTZSbUhaSjFSc1ZwRmRxSWtNaVl5Mjl6OFRKQjdvTkYyWWJ00gHiAUFVX3lxTE43ck1ETkRfQkVralFtb2RPOE5FTHF1dUs4b21uYWJRbDRPTloxR2pfZ2dlakYwWWVXNGZKbUw2MnJyNkwtdzZGdi1FZEQ1OTVZN3Vzd0d1V3RwbS1jYzVobVNpbTA2TXg0MHFOeEVvY0VDNTVkOHM3UVR4NmxOTy16NTRrOTBkSzBTME9fU1Z4WXlCTVh2cW1jY0pBRmNRaUs2anpGZzFLZkVVTFI1NFBDZWdrZ2FENmpZTVhXNUlocUxnWWF2bm5sVTdCVWxfLWFua1ZHYzFJX2QyUWNYSHRsaHc?oc=5",
+     "r": "Ayo Bandung"
+    },
+    {
      "t": "Kembangkan SPAM Bandung Timur, Pemkab Bandung Raih Penghargaan dari Kementerian PU - Tribunjabar.id",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1hueDkxS2xhN2Jod3hzdnhFWXBzbFNEaHZLaWF0bFotYUxrc0swQXZxWFhDQS0tdXpmSGdoM0tMaGVYVW5YQzRpUUJqeTN5Ymo4YmVMdHpGd2s1clZzaERJM2ZFVVlmZWh1RHNBR2ZELUw5bkZVR1dJLXp0MkxoSDRDZXR4WTVGRjRnZ1hpRWF2MWFpeHZFSURkM2MzV1JfT1FvdUZqSEFtUHFkZ1dQVDhTakVTbzZBNGc5Z09VaVRJYkJkcm5kMS1VQmhLV29Bbnc?oc=5",
@@ -253,12 +259,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTWc3Z25FWldCblM1M01RYXlvb1l3VC1mcU5JZWdSSkFZME55WVFoQ2JhRDVLcHJhQng1YXk1dmszbDI1WTVYT1RDVlpkZXFUanE5WFVXQkJKS2lCdU9oZU81SkJVemREWUtQdkdpaW9aOFFaTjBEUENVTlR3MGJkWjl3TGdwemtSXzB6T1NRX0s5OE8zc2x2amZvWUxZY2RzNUdReFMzSlJpam0xb3FBelRScDdmaDdRTWExWmE3eWlBdTBFYWdZS3Y1ZDdjMUxtOERPcmNkTk1idEU?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Puluhan KJA di Saguling Rusak Diterjang Banjir, Petani Rugi dan Ikan Mabuk - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkpubzVOaG04cnkwd2hJUjZ4QlRhY3hSQU9Tbm1PODBJc0VDZUxuc0hYUzlaY0NCMXJJNENpY3FCcnk4TnlwTWx3ejhnVUdpZVVyYlREMFJRc3BLeWprM0J4ZmY3c2RXODF5TnBvdmc3S1RmTDU5NjJvUmxxZWk1QU8xSDR3am8xNHRjZkhBRzJqVGttYTl6MVdhdlNtdzJ3SzN1WE9ya1dhQktDdHpEcU1TQ3poQUJCVEJDRS1iSUszQdIBxwFBVV95cUxNUmlVQzZWUE5FdU1oc3ZYSTdiZVlnSFlMVFF2ZktkODFrQm1FaGZta1lRT1o4cjJ1UndPSzBsaEY2VV8tbFZkeFY2OFJUV3ZqR1lBbHFHQWZwTkVWSzhTZExnUGR1WGFIa3BiWEg4Nmt4MEFMdWw0WFQtaEJ4UENpVlduS0tUX1kxZFRyU2NfeU5uYklvS3F5QTFkQWZyY3RWdjhLWE10LTBlMVJRd3N2X3Q3S2VOT1VGQ3FJekNQRWlxaWsyWXJn?oc=5",
-     "r": "Ayo Bandung"
     },
     {
      "t": "Smart Village Sumbersari: Ekonomi Sirkular Sampah Organik Berbasis AI untuk Atasi Stunting",
@@ -274,8 +274,8 @@
      0
     ],
     "w": [
-     3,
-     6,
+     2,
+     7,
      1
     ]
    },
@@ -293,7 +293,7 @@
      0,
      0,
      1,
-     1,
+     0,
      1,
      1,
      0
@@ -351,7 +351,7 @@
     ],
     "w": [
      0,
-     11,
+     10,
      14
     ]
    },
@@ -376,10 +376,10 @@
     ],
     "g": [
      0,
-     2,
+     1,
      0,
      1,
-     8,
+     9,
      4,
      0
     ]
@@ -395,44 +395,44 @@
    ],
    "h": [
     {
-     "t": "Banjir Dayeuhkolot Surut Sabtu Pagi, Warga Bersihkan Lumpur, Harap Tak Terus Berulang - Kompas.com",
+     "t": "Dedi Mulyadi Salurkan Rp8,1 Miliar untuk Perbaikan 510 Rumah di Kabupaten Bandung - Halaman 2 - Pikiran-Rakyat.com",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaDlYSW54MnAzNE9pTUxUeS1hOUVNRHBqNXJGdmI3d0dzTHFTUU50aUlodEhoSGNPX2tMQ0p0R3k2emVjanZFdGhKY2dYdTJwQlZYMmFBUDhFMnVXRHN5XzRFS1dkV19YSVVlTW16MjlBNGljNFFmcGV0YTlRaFF1X2J5MmFpZW9FZnNzaDNMUU1vbXdsMVRLZkgxV0Q5dmtlb0hWcERMVUNtY3FSVHl2ZC1NN1UxOFJLUkxBNlo1Y0MxVjVsck9ZQWVkYzBQV0Q0X2h3ZEtGYTFOSWlpOXo4T1l4azdaTGRzZEdIeTc0dkpDR2xQU0R6UklqUEZBZHd6RWNUemplbnNyNGk2cmd1RzB1dnBIM0k?oc=5",
+     "r": "Pikiran-Rakyat.com"
+    },
+    {
+     "t": "Banjir Jatiendah Kabupaten Bandung Rusak 10 Rumah, Pemkab dan BBWS Siapkan Normalisasi Sungai Cipanjalu - Pojoksatu",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXp5RFZlNDZNVEhzY28wTTE4U1V2RURHTEtnR2lkZVYxWDVmdmhDTFE2ME9RenFoTExaWmdHYkZhWmU1bXI4N3JkV2YzNUYxSkctT2tHUC1nR2pvbWZlWnNjRDc2NTRHZy1qQXJESmdzaTV6TE9LVzdJRlNLMDYxWmRvMW9XRnRSSjlDN3FrMjl4UWlSeGpseU9OdkJIeG5nRW9OMjI4Y0J5aDBZWGNqSTEzcW13ZHR0b0Q5SU4xaWY1clFVZXc?oc=5",
-     "r": "Kompas.com"
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUnYyZmZ6YXBfVXFiRmpjSHNGclBmR1h6cHBaWmtXWkM1SUgtRE9jWmlwOVpNeDU1QUFFZTZtVW4zTFl0enBGWnZNYVJJQm00NHdSUDFPOE5OSzFFeFhWNkZDWXp3azUxM2FUUGxDTlZQZ1ZFNWliSnEwUXRJNkZZUEhmOTBkemYzTndfQU9qOXVsZEkyOTdnbGc0am0xMjhzOWNKX2ZoT3JqeG1RX0Z0WU1LWjVRNDZVOHI0YXl0TEw3NGI5RTliaW1mNA?oc=5",
+     "r": "Pojoksatu"
     },
     {
-     "t": "Foto : 19.798 Jiwa di Kecamatan Dayeuhkolot Terdampak Banjir, 109 Warga Mengungsi Halaman 2 - Kompas.com",
+     "t": "Banjir dan Angin Kencang Landa Kabupaten Bandung, PMI Gerak Cepat dengan Kerahkan Tim Penanggulangan Bencana - Jurnal Soreang",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYy1VcEtlOHR0SlZFTGJaZDlwMjFNSTdGbGJSU294a0M4TS1KVnFQVnE5UjE0SVNNdmJUdkNGaUdqSGo1ek5SVkJ2OGlEN1cwMHJrVXNqbnpyZzR6MUd1emVEby1VNmR3b2hCZzhKQ0JxU25JbDhXcHdWaUJuNmdnaEl5OEx0MVlKY3NoOTFITGxVTUJxZEp2T3FOM0JVVW5BWjVYZkNMUmN6aDc0eDQ0clluVzZyM3JaUG1hUk1ma1BVc0NwMkZtZGhwanlxUQ?oc=5",
-     "r": "Kompas.com"
+     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYV9XNHl2SmFUQzRoTU9qZkRHdGtabjh4eGpCVzI1QWI2Q2UyRW5KS3l4ME5ETXhzMXhVNnNJNlcwajdCU1ZGTXZNTVVEdldqYmppajJpQzVxRmNPejFoR1l6bEZRWXJPUjBTOVFWNktTMUEzODZuZmNzNUl4QnNGMmtrRlo2VmhxX2NNdl9oV2VMSC1PRWNLMzFfQ2QzODZqYjlyOTdUOWgwNjR6dHRrT0d2RFQ0NUlyUENFdTEwYkJJLVJFbHFBb1oydFYtMXVnMlliRnB5OG9lejQ1UVM3LTVncXJadjNMSnFYd1pCWTFiQTRxclExY1BVelZFdw?oc=5",
+     "r": "Jurnal Soreang"
     },
     {
-     "t": "Foto : 19.798 Jiwa di Kecamatan Dayeuhkolot Terdampak Banjir, 109 Warga Mengungsi Halaman 1 - Kompas.com",
+     "t": "Banjir Citarum Rendam Dayeuhkolot Bandung",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjZXWmJDME1NcWZDMHluMlNKeG9PbzZMM3RMMEs3LUtwNERhbi1KRGp4M3B3WGZRVEM3RzM1dG9JdjdnclpvbUtxaUVEdzB6MTFDVTMwTkw4MkhHMS0yU09qWm9pV24yMFVGMWxlbFRPU3I2UzZ2Z19iQjRWcnE0V0d6ak9haXFSdUxXNXdJdW9COW5EQlVydTdMdG55OW5Od0F0dGtBMmJUbkN4X1ByWHZYMWQzaTRKUm9tT196VWpoa1RqMjUzNFRmOTREZw?oc=5",
-     "r": "Kompas.com"
+     "u": "https://www.youtube.com/watch?v=ekHIM77xYpo",
+     "r": "YouTube Kabar Orbit"
     },
     {
-     "t": "Jalan Bojongsoang Sudah Bebas Banjir, Tapi Kondisi Permukiman Warga Masih Mengkhawatirkan!",
-     "s": "pos",
-     "u": "https://www.youtube.com/watch?v=UEqmmGhOvqE",
-     "r": "YouTube AZZAHRA VLOG"
-    },
-    {
-     "t": "Banjir Bisa Bertahan 14 Hari! Sosialisasi Destana Jadi Peringatan bagi Warga Desa Sukamanah",
-     "s": "pos",
-     "u": "https://www.youtube.com/watch?v=22eQ5GF_koY",
-     "r": "YouTube Info Burinyay"
+     "t": "🔴LIVE Penanganan Masa Tanggap Darurat Bencana Cuaca Extrim dan Banjir di wilayah Kab Bandung",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=S0nJEMpaD74",
+     "r": "YouTube Radio PRFM 107,5 News Channel"
     }
    ],
    "v": {
     "s": [
-     2,
+     3,
      0,
-     15
+     14
     ],
     "w": [
-     2,
+     3,
      5,
      35
     ]
@@ -454,16 +454,16 @@
      0,
      1,
      1,
-     2
+     4
     ],
     "g": [
      0,
      0,
      0,
      0,
-     13,
-     30,
-     7
+     5,
+     25,
+     19
     ]
    }
   },
@@ -477,22 +477,22 @@
    ],
    "h": [
     {
-     "t": "Sosok Dhoni, Kreator Konten yang Meninggal Usai Viralkan Penggusuran Guru - Tribunjabar.id",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZndFQ1dDUWRfYjd2dW90MkNnNTMyc0F2N1FFR1hVc1NjRV9icnRtMi1kaUlHcm05M2R0bDdBc1djcGpqekpYeDNxNWh3RkhRRDJZMnNnWUYwNWZ6aURRRThSbVVMdDMxWDVYZ2hlRjNnakNTbW5zc0xiajlJVHhtbkR3SjVHS1RHVGZJd3d5WVlNblNCMFVZTW1HZDIzeVppT3NMaUFzNi1TZ0NzSkVrV0d4NXVHVXRBQXZrRmwtdUk?oc=5",
-     "r": "Tribunjabar.id"
+     "t": "Mengusung Tema \"Sehat Untuk Semua\", Peringatan HKN ke-62 Tingkat Kabupaten Bandung Dilaksanakan di Dome Balerame - patrolinews86",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV0lyVmhhTjAyZV9OeElEWmpmRzF2cW9NRzdwT0tWcTNVYWtVbXM5OGlVc2lVT2RWT0x2Ni0ta2xfaXY1aU4zRGhManRhS2VDVGpxeHA4Q0VaVUE1UGp4dWJIdUUtTWpINjRDWjR2UkxnSjBmRUxKTEthUms4OW5EQV9fWFFUVjBLU0UzckoyTURsQlBCekI3R0pEREFoY2ItcVpYWlVFMGxqTXRvYTk5ektRWlViNHB5MHd3MzdKaE5kbDlZUGl1T1hoakF5UDBsN1Y2a1JtR19NUlZ2TlNZZw?oc=5",
+     "r": "patrolinews86"
     },
     {
-     "t": "Hadapi Bencana Imbas Cuaca Ekstrem di Bandung, Dinsos Siagakan Dapur Umum dan Relawan - Tribunjabar.id",
+     "t": "Pembelajaran Mendalam Bantu Kurangi Kecemasan Akademik Siswa - RRI.co.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEtFSXVrZE1SM1lCbE12ZFJWdDBjUk5oRWVKdDVUN1VudlJjdG54dmpXTDZNaVQ3ekRGSmtWaERpdzV3OFF1RFVHYk13RHhlbWprNHgwMlA4cmM0Rmlpc1E3VGVldWxxRGhqNk8wbWZabzBfcmcwWE5XaFZwaWFzVkp0emRMMndNWmVUSTlhSHdkQnVIaDZxYzA5alZwMGhremVkWVpYMGRkaFFxNVQxZ203TU16dmhNZGlTX1dybEtsa0NfTk1XS1ZOSHVnZFI5?oc=5",
-     "r": "Tribunjabar.id"
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDFEUzZLQ2tRaXBxSzV2QmhpOWVjQ3J4VFlZTENWbjZrVkNvTk5uTE1ZWlY3dW1SY0pnVm43T3dFS1NXSWtXeDZFYk5LMVJQLTJCU3U4SHp3TFFITnZqY1RBQjJydy1qWVdjQ1RUSV9hb1JOc09qWDZiZ3pmWWhRb3BxUFFhYTZtY0k3VTBIWkJsdnNnVENROFFjWnNSSTU0eWc?oc=5",
+     "r": "RRI.co.id"
     },
     {
-     "t": "Sebanyak 242.482 Guru PPPK Paruh Waktu Bakal Diangkat Penuh Waktu, DPR RI Kawal Kebijakannya - Tribunjabar.id",
+     "t": "CKG Jangkau 1,3 Juta Warga, KDS Minta Hasil Pemeriksaan Jadi Dasar Penanganan Penyakit - Ketik",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZmctNmluRGxVc0Q1d3g1Um1FclUwR0JpMG9ZMTR6X1ZCRldVbmc4ZEVWN3NaaWoxemtOVEMxOWVtNHYwSGk1cTRsNGtsU3EtTlhKUFl6d1pRU0RaY3VtZXdBOFJkOWwybGtIbGVuNHJxUkNSd3RoYkc0NV9UaWF5U3dPSWo2S2pCY0prOTExeWladUZDMnBRelE4M2daU3pGTVNfUnd4XzRab1R0NDlHZTFQenpRM1VSTmVfRl9FZ3lQZ1VRT3Bqd1ZDN19CWVJ0LUNFVkF3N0c?oc=5",
-     "r": "Tribunjabar.id"
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcEVHOEg4QnZIQ3FqQmlMQW5NR1E2MFhrVTI3V2dhTEpUWjkxbWl5Q1RsSE1KWmlwcml5dGd6TEwyS240cEpxcDUzYjJIUzM1NV9yOGpaaWpGTnJ3QjhJWGg2S3NXekdqNHBmSnVyZUc4Z2U3QTZWbi1aaVdCcF82dEJwN3gwQmpDX3JwTTQ5a05zY2VCenM3TFp2bmxsS0NfRlBCVEhQcE4tTW4zQ0doaHM0WWdIQXhm0gGqAUFVX3lxTE1iMFRqRlkwOFBpa1ZzNlFqX29PekRhQWFfWGNodTZ0OFJYUjhLbnpucU96aFFqYV8wY0o1WlkwdmdneUlYXzJlM3I1UGZDV095dzB5YmhrZFZ2RFB1MnFaNkhBdXdabWNCMFd4X3k2a29YamhDU0h0MklUT3pGYWlXdDFFVkF6bXdFSUdCbWFDREhTRDhLRElIVkY0OXJsLUJERWF6ZUlBck1n?oc=5",
+     "r": "Ketik"
     },
     {
      "t": "Video Profil Debby Nurviani Herdiana, S.Pd., Gr. || Anugrah Sawala Cendekia Disdik Kab. Bandung 2026",
@@ -514,8 +514,8 @@
      0
     ],
     "w": [
-     3,
-     28,
+     5,
+     27,
      4
     ]
    },
@@ -536,7 +536,7 @@
      0,
      2,
      1,
-     0
+     2
     ],
     "g": [
      0,

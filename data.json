@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:49:39.786547+07:00",
+ "updated": "2026-11-29T04:58:27.678152+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,7 +8,7 @@
  "portals": [
   [
    "Kompas.com",
-   28
+   29
   ],
   [
    "Tribunjabar.id",
@@ -20,14 +20,14 @@
   ],
   [
    "RRI.co.id",
-   12
+   8
+  ],
+  [
+   "Pikiran-Rakyat.com",
+   7
   ],
   [
    "Jurnal Soreang",
-   11
-  ],
-  [
-   "ANTARA News Jawa Barat",
    7
   ],
   [
@@ -35,7 +35,11 @@
    6
   ],
   [
-   "TemaNews",
+   "ANTARA News Jawa Barat",
+   6
+  ],
+  [
+   "Giwangkara",
    6
   ],
   [
@@ -43,11 +47,7 @@
    6
   ],
   [
-   "detikcom",
-   5
-  ],
-  [
-   "Giwangkara",
+   "TemaNews",
    5
   ],
   [
@@ -55,7 +55,7 @@
    4
   ],
   [
-   "Pikiran-Rakyat.com",
+   "detikcom",
    4
   ],
   [
@@ -63,7 +63,7 @@
    3
   ],
   [
-   "Antarwaktu.com",
+   "Disway",
    3
   ]
  ],
@@ -79,6 +79,12 @@
    ],
    "h": [
     {
+     "t": "Dedi Mulyadi Salurkan Rp8,1 Miliar untuk Perbaikan 510 Rumah di Kabupaten Bandung - Pikiran-Rakyat.com",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaTlnNEw4UnB1R01GNzMtVENnMThDUWtxOEE0OUNPQlJiLU44U2tFUWN0Y1gtNFdJQXRwRjJyVi1PaHd4TnBXa1ptUVhSRUVsSzYzVjF5clJ2clotckRaVWcwYkJJNlRudFM0Q29hNW9TMXNrLTBWMTBtQ0psb0xrUUI4bEhwX0ozbWR6cHc3MnpkRUNOZ3VCNGNfZ3kyQld1ZGwzUXdaVmpmNlExZHF0dldNMW1xRVJIVjNZUlpkbWVmMVJ6NFdkeXVn?oc=5",
+     "r": "Pikiran-Rakyat.com"
+    },
+    {
      "t": "LUAR BIASA! Atlet Disabilitas Kabupaten Bandung Borong 141 Medali pada Peparda Jabar 2026 - Galamedia News",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTWh1YnRBN05pcGlnc1I5NGRveURMZi1XNXJnU1JpbkhDbnMzdmp5dnJJUWppTWcyX2ppQ1d5MGtUWHp5RXFvbUNNa1J6ZlQ5dENQc25GWTlRc0p4aDV0TTVZMGtpM3FiRGxVU2Rwbml0S2NuOE5QanFwZmVPSXozVlBSbGU2NVZYWl9vT0FvZDNneVBHUGdfcktVQmNHdWhiNjlYaWlhanlJeGxBZEdORkVWem01dXNFQ3VicEg0NXRjSDFnQXRPbHRqN2ViTFEzeXFzYmhOTWR0eVhJUXBOT3ln?oc=5",
@@ -89,12 +95,6 @@
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUnYyZmZ6YXBfVXFiRmpjSHNGclBmR1h6cHBaWmtXWkM1SUgtRE9jWmlwOVpNeDU1QUFFZTZtVW4zTFl0enBGWnZNYVJJQm00NHdSUDFPOE5OSzFFeFhWNkZDWXp3azUxM2FUUGxDTlZQZ1ZFNWliSnEwUXRJNkZZUEhmOTBkemYzTndfQU9qOXVsZEkyOTdnbGc0am0xMjhzOWNKX2ZoT3JqeG1RX0Z0WU1LWjVRNDZVOHI0YXl0TEw3NGI5RTliaW1mNA?oc=5",
      "r": "Pojoksatu"
-    },
-    {
-     "t": "Bupati Bandung Tagih Kepastian Pembangunan 5 Danau Retensi ke Kementerian PU - Satumedia.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSklOUm1TOGJSTW1EdjJpdXdoLUoyTzBwYmoxSGZjZE42bnE0VlA4ZVBMSFJ3bFJ3MFpwbTBfbkNvd200QlZyaVRaRm1qQjh1VGc0Ym5kR3ItUFJvd0lwQTZyeXoyOV9xQnNzY2Y4YVlrc01JampEdnMzWmdvbFl0eUlwMktZRnpfdE13Q1Jpa0d5Mm56WDd3b3d2SUQ3dE1hY0lfZW4zVVIxdWpDNFQxeEJkQQ?oc=5",
-     "r": "Satumedia.id"
     },
     {
      "t": "Bupati Bandung Resmikan 57 Anggota BPD! Pesannya Tegas Kades Bukan Atasan BPD",
@@ -116,38 +116,38 @@
      1
     ],
     "w": [
-     11,
-     27,
-     13
+     9,
+     24,
+     16
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
      0,
      0,
      0,
-     0,
+     4,
      5,
-     6
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
      1,
-     7,
-     6
+     10,
+     6,
+     0
     ]
    }
   },
@@ -161,12 +161,6 @@
    ],
    "h": [
     {
-     "t": "Harga Pangan Naik, Wakil Ketua DPR RI Cucun Ahmad Syamsurijal Gelar Pasar Murah di Soreang, Kabupaten Bandung - Jurnal Soreang",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTEpqT1RZY0RHWlV3OGEzd0ZQdTExRi1PWEhYYmZnQVIzUkxRRUNFWGRYWG5YY21WLUhjREZBdXpZeElGb3JxZXIzd2o1cm9PN0VBU0JOWDVQNDYtVVRUTUVIZjBpakJyT3I5djJVNGhfWkU0elgtclQ4S2cwWGY4bzUxYmlTeXNHQmJNLW45LW9QVXI5N1VzcjRfTFFjYzZLdkpocXRndHVtcWtwQkREUGwwdzZZX0xmSlNsTzl1MUY5dFNOZlhabnBOSWROb1JnbThuai16MjFsOUVVYlpjTlVPaGdva29OUXhsaTI1UFcwUS14ZE5iZnNQYVJoQQ?oc=5",
-     "r": "Jurnal Soreang"
-    },
-    {
      "t": "Anggaran Infrastruktur KBB 2027 Terjun Bebas ke Rp59 Miliar, DPRD Khawatirkan Hal ini - Inilahkoran.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjFpT3ZQTVduZUMxaDNTVERQME14dC1zcGJxZW1TU2VRZDhsY203V2ZyYlZ1dG8wMHdyaGRQczU4UXF2Q1dkTloyWUtMUEhJcGtTZ2x3RktfNmtkNEl3VDdwUzJsUUJrQThHX01xcWVBdFp3ZzBpYi11b1lQd2dxMHlpOTR2Ykphc0xmU0FjQi1QZHNpWE1ldnc0em1EX2w4TWJYeGY1OF9hZ0RDNWFaQg?oc=5",
@@ -177,6 +171,12 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdlB3UFptTUdRQ1RsTVE1VnEtcTF4dmVrVnJMNVBYd2lZb2M1d3pET1FrTnV2Q1pyU0drVzV3dUdiWTNBMkFyTWFuNW10aVk5NENTc05tSDlCRVJiekVXUVEwZThVWkxUSVV2RGZPQXdFRmZHNkZZbzlBTDVVZV91enV0N1pUSFlfb0pmQUVncktPUQ?oc=5",
      "r": "Antarwaktu.com"
+    },
+    {
+     "t": "Dua Pria Ditangkap Tim Prabu saat Hendak Edarkan Tembakau Sintetis di Bandung - Ayo Bandung - Ayo Bandung",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR054ZjByN005amhuXzNHaWVqdDlOOEJ2bGlWR3ZhdFlfWWRhaVlCbFBkczNBQ2hVZENrNFA3c2pGeXBuakt0Skt1T0FfalFWMmRWNHVoVzM5bjhDc2RRbnBFalZLZ1ByMHdvbUdDWFBXVmxxSk5LdHNKcVBidjJBa3FpcE41WVFLY1d5elI0WjJzckZieFBsRW5UUGlGNGc2emszYnlsVWlwWnVCMUFxZXlLTFlCT2tvdE9Ya25uU1E5c01pMjZVbVdxY2jSAcwBQVVfeXFMUEdOeGYwcjdNOWpobl8zR2llanQ5TjhCdmxpVkd2YXRZX1lkYWlZQmxQZHMzQUNoVWRDazRQN3NqRnlwbmpLdEpLdU9BX2pRVjJkVjR1aFczOW44Q3NkUW5wRWpWS2dQcjB3b21HQ1hQV1ZscUpOS3RzSnFQYnYyQWtxaXBONVlRS2NXeXpSNFoyc3JGYnhQbEVuVFBpRjRnNnprM2J5bFVpcFp1QjFBcWV5S0xZQk9rb3RPWGtublNROXNNaTI2VW1XcWNo?oc=5",
+     "r": "Ayo Bandung"
     },
     {
      "t": "Banjir Bisa Bertahan 14 Hari! Sosialisasi Destana Jadi Peringatan bagi Warga Desa Sukamanah",
@@ -198,37 +198,37 @@
      0
     ],
     "w": [
-     4,
-     20,
-     3
+     3,
+     18,
+     1
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
-     0,
      0,
      0,
      1,
      2,
      0,
-     2
+     1,
+     0
     ],
     "g": [
-     1,
      0,
      0,
      0,
+     0,
      1,
-     1,
+     0,
      0
     ]
    }
@@ -274,28 +274,28 @@
      0
     ],
     "w": [
-     2,
+     1,
      7,
-     1
+     0
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
+     1,
+     0,
      0,
      1,
      0,
-     1,
-     1,
      0
     ],
     "g": [
@@ -303,7 +303,7 @@
      0,
      0,
      0,
-     1,
+     0,
      0,
      0
     ]
@@ -352,18 +352,18 @@
     "w": [
      0,
      10,
-     14
+     13
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
@@ -375,12 +375,12 @@
      0
     ],
     "g": [
+     2,
      0,
      1,
-     0,
-     1,
-     9,
+     7,
      4,
+     0,
      0
     ]
    }
@@ -395,6 +395,12 @@
    ],
    "h": [
     {
+     "t": "Foto : Banjir Dayeuhkolot Surut Sabtu Pagi, Warga Bersihkan Lumpur, Harap Tak Terus Berulang Halaman 2 - Kompas.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcVhYTnBDWFQ1QmhtQTJvcndJWmFXdXo2SEhrcXdja0hMZzBHZHlfcm9ZX2tiVXNBNkhoeEw3VXA2SG9oWDZRR29UUGxsMmYwTzkwYXB3cjM5WV9DVHZlU2JMWGdJN3hVVGE2NEY5S200d015YW5NQmM3em5KQ0czQkRWZXVFSXZ5VnJPVWl2a0M5MVdoaFFuXzNxQlkxb2tvb2U1SHNkUEwyTEhFQjJwVndBWmw5N29tMTc2Um9uUHM3LXpPbi1lN2tCanFEdVlw?oc=5",
+     "r": "Kompas.com"
+    },
+    {
      "t": "Dedi Mulyadi Salurkan Rp8,1 Miliar untuk Perbaikan 510 Rumah di Kabupaten Bandung - Halaman 2 - Pikiran-Rakyat.com",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaDlYSW54MnAzNE9pTUxUeS1hOUVNRHBqNXJGdmI3d0dzTHFTUU50aUlodEhoSGNPX2tMQ0p0R3k2emVjanZFdGhKY2dYdTJwQlZYMmFBUDhFMnVXRHN5XzRFS1dkV19YSVVlTW16MjlBNGljNFFmcGV0YTlRaFF1X2J5MmFpZW9FZnNzaDNMUU1vbXdsMVRLZkgxV0Q5dmtlb0hWcERMVUNtY3FSVHl2ZC1NN1UxOFJLUkxBNlo1Y0MxVjVsck9ZQWVkYzBQV0Q0X2h3ZEtGYTFOSWlpOXo4T1l4azdaTGRzZEdIeTc0dkpDR2xQU0R6UklqUEZBZHd6RWNUemplbnNyNGk2cmd1RzB1dnBIM0k?oc=5",
@@ -405,12 +411,6 @@
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUnYyZmZ6YXBfVXFiRmpjSHNGclBmR1h6cHBaWmtXWkM1SUgtRE9jWmlwOVpNeDU1QUFFZTZtVW4zTFl0enBGWnZNYVJJQm00NHdSUDFPOE5OSzFFeFhWNkZDWXp3azUxM2FUUGxDTlZQZ1ZFNWliSnEwUXRJNkZZUEhmOTBkemYzTndfQU9qOXVsZEkyOTdnbGc0am0xMjhzOWNKX2ZoT3JqeG1RX0Z0WU1LWjVRNDZVOHI0YXl0TEw3NGI5RTliaW1mNA?oc=5",
      "r": "Pojoksatu"
-    },
-    {
-     "t": "Banjir dan Angin Kencang Landa Kabupaten Bandung, PMI Gerak Cepat dengan Kerahkan Tim Penanggulangan Bencana - Jurnal Soreang",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYV9XNHl2SmFUQzRoTU9qZkRHdGtabjh4eGpCVzI1QWI2Q2UyRW5KS3l4ME5ETXhzMXhVNnNJNlcwajdCU1ZGTXZNTVVEdldqYmppajJpQzVxRmNPejFoR1l6bEZRWXJPUjBTOVFWNktTMUEzODZuZmNzNUl4QnNGMmtrRlo2VmhxX2NNdl9oV2VMSC1PRWNLMzFfQ2QzODZqYjlyOTdUOWgwNjR6dHRrT0d2RFQ0NUlyUENFdTEwYkJJLVJFbHFBb1oydFYtMXVnMlliRnB5OG9lejQ1UVM3LTVncXJadjNMSnFYd1pCWTFiQTRxclExY1BVelZFdw?oc=5",
-     "r": "Jurnal Soreang"
     },
     {
      "t": "Banjir Citarum Rendam Dayeuhkolot Bandung",
@@ -427,43 +427,43 @@
    ],
    "v": {
     "s": [
-     3,
+     1,
      0,
-     14
+     15
     ],
     "w": [
-     3,
+     4,
      5,
-     35
+     34
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
      0,
      0,
-     0,
      1,
      1,
-     4
+     3,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
-     5,
+     4,
      25,
-     19
+     19,
+     1
     ]
    }
   },
@@ -485,7 +485,7 @@
     {
      "t": "Pembelajaran Mendalam Bantu Kurangi Kecemasan Akademik Siswa - RRI.co.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDFEUzZLQ2tRaXBxSzV2QmhpOWVjQ3J4VFlZTENWbjZrVkNvTk5uTE1ZWlY3dW1SY0pnVm43T3dFS1NXSWtXeDZFYk5LMVJQLTJCU3U4SHp3TFFITnZqY1RBQjJydy1qWVdjQ1RUSV9hb1JOc09qWDZiZ3pmWWhRb3BxUFFhYTZtY0k3VTBIWkJsdnNnVENROFFjWnNSSTU0eWc?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFqY2xtRmNienlNeUNWNk1jRl9sRWhjblV0QlViR1RKZncyYUhTSjNqQmJ2ZU1KNzcxSkRabjFieV9hQ3R2UzZ4R0U1UlJ5cWFWVHM1U01lbDVVVzd5WEo1R2RPNjBMVzBOcFlfZHplQ0FMWG0xTnpxSnR0MmpteHg5UlR0SDV2WFBBSXhpQ2wzX0d0VVoxX042ZkFDQTRJ?oc=5",
      "r": "RRI.co.id"
     },
     {
@@ -510,41 +510,41 @@
    "v": {
     "s": [
      0,
-     4,
+     2,
      0
     ],
     "w": [
-     5,
-     27,
+     4,
+     28,
      4
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
      0,
      0,
-     0,
      2,
      1,
-     2
+     1,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
      3,
      1,
+     0,
      0
     ]
    }

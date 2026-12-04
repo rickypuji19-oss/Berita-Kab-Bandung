@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:27:27.684029+07:00",
+ "updated": "2026-12-04T15:48:41.489852+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,26 +8,30 @@
  "portals": [
   [
    "Tribunjabar.id",
-   29
+   34
   ],
   [
    "RRI.co.id",
-   18
-  ],
-  [
-   "Kompas.com",
-   16
+   15
   ],
   [
    "Ayo Bandung",
-   14
+   13
+  ],
+  [
+   "Kompas.com",
+   12
   ],
   [
    "detikcom",
-   7
+   8
   ],
   [
-   "TemaNews",
+   "ANTARA News Jawa Barat",
+   6
+  ],
+  [
+   "PPID Kab. Bandung",
    6
   ],
   [
@@ -35,12 +39,24 @@
    5
   ],
   [
-   "Jurnal Soreang",
+   "Radar Bandung",
    4
   ],
   [
-   "PPID Kab. Bandung",
+   "dialogpublik.com",
    4
+  ],
+  [
+   "Inilahkoran.id",
+   3
+  ],
+  [
+   "Radio PRFM",
+   3
+  ],
+  [
+   "Jurnal Soreang",
+   3
   ],
   [
    "Pojoksatu",
@@ -49,22 +65,6 @@
   [
    "Giwangkara",
    3
-  ],
-  [
-   "Radar Bandung",
-   3
-  ],
-  [
-   "ANTARA News Jawa Barat",
-   3
-  ],
-  [
-   "bandungraya.net",
-   2
-  ],
-  [
-   "Pemerintah Kabupaten Bandung",
-   2
   ]
  ],
  "topics": [
@@ -79,74 +79,74 @@
    ],
    "h": [
     {
-     "t": "Pemkab Bandung Berkomitmen Dukung Pelestarian Seni dan Budaya Islami - RRI.co.id",
+     "t": "TPS3R Padamukti Dikembangkan, Sungai Citarik Disiapkan Jadi Kawasan Ekowisata - Radar Bandung",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNME9NMnhxYkFrVW9OR1FReTNVUTJ1SnJYQjg1RGhZbDUzdnFXZUZld0Z0cUNNeDh0UElhVXVDeVBZTXhNN3c1UzBLZVRfR0F1MmNyTmVWOFU1OVN6U0J1Wm56UUxVdEEtYlF0SW03MlQ0eFhWZEdYTWZCdEFsYUNIRkc2WjNQN1FIVGs2amJ0QW9yWTdmZXBsSURuTTE2RXdBby0tY1RGWVRZN0pf?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGo1a2FHTlprUkszckR0SzRyazZaMTZHM1A1T2Z1TW9RUHlHYjhPZC1FbnhQTndzV1c4dExfcFR1UkVjNjlJaWtHS3M0UGZpY3dpYjFlOXI5cVBxV3d4TEVjRXN5dGdGTW9ucF8yRW5fLXNkVzliN2FPT2ZLUmZ1VTd2WENVaEFrbkR0WktUVDhkTUYxUDAxZi1GTWQ3RVhlMVA0VHRORXpEWm5kWjNydVhRLUVtaFHSAb8BQVVfeXFMUG1GS1IwZFRqZ21sckptRVJjQVpPQ1RqanQ4QXFUWlF2LUdnSldPUnpBeDU1b0ozVm9ZVEt2TVN3U3Biei1yM2xpdFl2UHlLa2ZlZG85M1B0OU1zUnd6RXpIblpCbkdHUVNDc3hsVFZqQlkxTU1XbjhfZFpacl9kTlJFWVNQTXQyX0dHcWlqdFJGR1NRb0VMODNpUXVSNlNCTkx6WVVzSjVsT0tPb1VHaWFNWnp2SERpd0tpYVdic00?oc=5",
+     "r": "Radar Bandung"
+    },
+    {
+     "t": "Pemkot Bandung Terima Kunjungan Pemkab Magelang - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVRfb3NfUXVEV0w0dTFoMWpLRC1uMThpTDUwemVFWmY5Z2NjRlNKUk54TWRvRlVOMzZSQWtjRDdlM0RmSjNBakpNeHY2SVdmUkZIcGtpU2xZc1U3bVJ5eUZjUFM1MXpTOWZvVF9rQUVnM3ptZlIxdmctNnpKYXZuQlVCN1hMcm5peWYxRVpzV3BNd2o3?oc=5",
      "r": "RRI.co.id"
     },
     {
-     "t": "Wujudkan Fasilitas Pengelolaan Sampah yang Layak, Pemkab Bandung Terima Peta Jalan Berbasis Bukti - TIMES Network AI",
+     "t": "Gaji PPPK Paruh Waktu di KBB Masih Menggantung, Pemkab Tunggu Kepastian Pusat - Inilahkoran.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHhLVHRBUUdjR2hoU2dib3lUb2M5cG5PRERuNEpWcDVRVU85T2sxOG8taDBSZFBMNmpxYmhaWUFSRDVwZUNfTHlYeC1fSHZwV3F6bGVuTmRsa3JnTmwyOTNCWHpsNWthZjhxZ3NTQ1JQQm9aTVRDcUJMMzdRTHBNeTNtd0pQX2hmM3JzLXU0TzdFUzdBa09QdUNWUmlwLUJJYTZrMTFNUkItTzZDTmNuVlVCeVpJM0k?oc=5",
-     "r": "TIMES Network AI"
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFJFaDdHakV2bXlLREhMV05DaXJpZ1ZlZE44WHZXM3pVeVp5NkF5WldhRUg3bUd3UFdCSFJvVFFmYUxHcFlpRkVDSUd6VmpFNlRQa0ZjTllGSjNWb3RLYXA1aWFYazcyYmZ4MlJqVGRtSTNxYWhwSzN0TENEUWgtY2NsOENNRmZmaS0xa3RPeHhRQmpUcGNWdEVJX3MyMHVoMlZnNjBB?oc=5",
+     "r": "Inilahkoran.id"
     },
     {
-     "t": "Wujudkan Fasilitas Pengelolaan Sampah yang Layak, Pemkab Bandung Terima Peta Jalan Berbasis Bukti - TIMES Indonesia",
+     "t": "PEMKAB BANDUNG DAN PENELITI SEPAKATI PENGUATAN TPS3R",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSjJmSnhmaG9sTXlhTDBCZm12ZWZXdEVOallPWjNGWWV4aHFlajVPVkRHZkFvNEhEb3BNd0JWZ05wNS1xRmdLREE1Q3VaS0tndEM5c0FOMmdCQW1RWWRyWlhNMi05MmpnMFAyenFKTGNTTmdlZGJWSVVXZW5idEVyb0cyR3p5S1pjNHRvY3NXUS0yZExqeDhTUkVhOTBaNWdlNTFqTGZ1R1JCZTF6RG9CREhOYnFQSGJmRHdEUGpMenJydU85SzlvUFJ5aEs0TEhqX2plb1V3ZEM0ci16VnEzR1UtMA?oc=5",
-     "r": "TIMES Indonesia"
+     "u": "https://www.youtube.com/watch?v=Tip-8b4Yj6A",
+     "r": "YouTube Bandung TV News"
     },
     {
-     "t": "Pemkab dan Polresta Bandung Gelar Deklarasi Anti Bullying - [Metro Hari Ini]",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=zS54YV3GeWU",
-     "r": "YouTube METRO TV "
-    },
-    {
-     "t": "Pemkab Bandung Deklarasikan Anti Bullying, Perkuat Pendidikan Karakter Siswa",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=jIAAZOliaNs",
-     "r": "YouTube Info Burinyay"
+     "t": "Moza D. R_255009111024_ Daya Dukung Lahan dan Proyeksi Pangan Kab. Bandung #demografiagribisnis2026",
+     "s": "pos",
+     "u": "https://www.youtube.com/watch?v=MQYj5c4eiR8",
+     "r": "YouTube ojaaa"
     }
    ],
    "v": {
     "s": [
-     0,
-     8,
+     2,
+     7,
      1
     ],
     "w": [
-     8,
-     20,
-     1
+     13,
+     27,
+     3
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      0,
      0,
      0,
      0,
-     0,
-     0,
-     8
+     1,
+     10,
+     4
     ],
     "g": [
-     0,
      0,
      0,
      1,
      0,
      0,
+     2,
      1
     ]
    }
@@ -161,6 +161,12 @@
    ],
    "h": [
     {
+     "t": "Pasar Murah Kang Haji Cucun dan Khoiril Anwar Hadir di Ponpes Sirojul Huda - TemaNews",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVMwd1A3eUt0aG5iVDgzY3N4T1dsNUN6clVCY21la2NiVEJBRXlyc0hNQUVza3gwckhvOGFPZTY3V0ZuVmIwdDRMV0dQMUZycWdyUnNENEdrNkV1UzR3UmJVbXVpQUZzSjk5Y1VmUVFyYjE1VzhPYkNfSVYwUk40Q21YRk5XX0NhOWt5RTh4WU1jR2FhT0pDZ3dMdng5Mlk?oc=5",
+     "r": "TemaNews"
+    },
+    {
      "t": "Kabupaten Bandung Sukses Jadi Tuan Rumah Festival LASQI 2026 - Giwangkara - Giwangkara",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONUlqdHFkNlE2dWNTUk5wNG1zVWlFbXBfTjdCRzdlRVJ1bHhGZDk2M3Y4QWUwOWd6cjJEa2xfVElSSGRvUGtqaFVlNUhDWUpGQWptMGh5WHJ0UGVFUU9DWW9yV0Q1UUhQVnRxc2NMeFJMcXNVQ2d5ZFByaUt1Tmd3OUQ1YzBSMXU1UDJxbHVBdG9LanV6MGV2MGl6V01lRFJ6cm1WSDFBaWhUZ2PSAbABQVVfeXFMT0RNTUJ2WE90VmpGaTlnRWl5OVI3aHJBWTFQS1NmSUZrUlR5OThqYjFHbTYteUZEaXo3VTB0cWdtLVk1THVYcENHSEVCbFYwV3N6TEMtNTRfSF9HUkxiaV9xNGdtTXFFY0pNdEhXWGxaTHZZS2d6bDE1bUNpT1RlV1pQMG5oSGpzMWRaaGwxejJ0WUI1eThkSGpDN20ybktCZk1scFhpRnlwUXd2ekdWWXc?oc=5",
@@ -171,12 +177,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMEtzNGdKTVJ0TkdYanpiVFh0SGFkSzVuRVg4SVFhZ1NGMXFqUjFPNjRHQ3VFLWlfWEJOcWJRT1ZxWjQxNkpWMlQ4R2poTFVZZC1XZ0lJNksxNVBaaUhTLVJMNlJqcGl6TmJwd3FCWUkwYVc4Vk84YlctWkg5QlB2LUlmVmJOUQ?oc=5",
      "r": "Aspirasi Jabar"
-    },
-    {
-     "t": "Kabupaten Bandung Berpacu dengan Waktu Cegah Krisis Sampah, TKD Berkurang Hampir Rp1 Triliun - Giwangkara - Giwangkara",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSzhuYW8wdjJwWFVvLXZ3N21hX01UUGV1SkJWWXVkZ3plUW1VMG5iWGlNTUh0Z3p2Q2J3aV9aeXhXVGZQclU4a3FjeXdrODVQLWxaNy1MZy1YWFJ4eWt3X1Z3XzdnSnAxU0o4NnpWbTBFeVAxTjdFd0MtN2VjS1c2a0VsYUpKR3JHQllXZXFDeWNZR2VoUDBKQnR5ZG1oM0cwTFNSc2tTeHU4ZmxVRmtzZnJqSjhQM1hwSDduWUVqZnZ0NXIySDBQM0c4ajRQT0IxNWhWV9IB2gFBVV95cUxNbk1Lb01JM29xSkdmT2hlT0V4NDZxWjhPRTlGYUFlT25kMmYtTkRmY1RfRElYei1xNDZEVUpEelgtOEJyYVQydFNndmdaelBiSnBBWG9RLWpfR2NqUjc3ZUt1UURvY1FGdGNtYXk0S2FHLWxPdDV5QkVNT0Q0am5EN3V0emZKU2FBc1lGYmRBYUEzcTBDMUhtb2JnZExPak5HOEhiVFJNSVc4cDdSRmF6bTl6QjdfZ1RELUZCLXFOMk1MalQtbmpxU3RvdGJTRWl0UEpla3NwQUg3UQ?oc=5",
-     "r": "Giwangkara"
     },
     {
      "t": "Rudi Purwanto Resmi Gantikan Nardi Sunardi sebagai Camat Ciwidey",
@@ -194,41 +194,41 @@
    "v": {
     "s": [
      1,
-     3,
+     2,
      0
     ],
     "w": [
      5,
-     17,
-     5
+     14,
+     1
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
-     0,
      1,
      1,
      1,
      0,
      2,
-     1
+     1,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     3,
+     1,
      0,
-     2,
+     0,
      0
     ]
    }
@@ -243,21 +243,21 @@
    ],
    "h": [
     {
-     "t": "Harga Kedelai Melonjak 50 Persen, Saeful Bachri Desak Pemerintah Cegah Mogok Produksi Tahu-Tempe di Jabar - Jurnal Soreang",
+     "t": "Satgas Citarum Harum Soroti Ketidakharmonisan Pengelola dan Tenant Kawasan Industri, Evaluasi Dokumen Lingkung - jabarekspres.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXR5ekZFbUZqT09zcVZuUW1DelRVNWMxbnlMS2RiRkRKcUtaUzduTk5nNGxtTkZtMHV0QWo0c3UzWkp6eV9YUmoyMU5tUlRlbmhubEY1LVc5d3otbE9fSFNfdGpNckFGYkFfOFNXcU1WYmYxSXlwNDVYZjF5TFNBOVhoZUVVbTI4Y0loMGlqV2lqdldoblZ0LVB1TXB5ZkxIZk9kM085ZzZXd0RaNmFMRXJSUFRvelQ2a1ZXd21WMUplcDlIN3pHWXVoNGFoamZ5TjBwaUNVdWNpdExpRHVBRnN0QmpEdlVD?oc=5",
+     "r": "jabarekspres.com"
+    },
+    {
+     "t": "Harga Kedelai Tembus Rp 12.000, Pengrajin Tahu Tempe di Bandung Terancam Gulung Tikar - Kompas.com",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTW9IUEwyNG9IQzhJWkxKNzFvMUNKaUFTRzVKOVllbEZUcUVFYWRQMHJmd1U0UTBmOXdSUFotM19FcUVtNDNSb1lFZlAxbGxEZThFUC1lUjE0N0w0VDJYemxQQlVkSmUzd1U3TUJJcDQyMDZOOUt4bVZhRTQyaU5xc0JRekx6MEhMNVhlbTU1R2ItcGRKc1pjeEJmb3NPMG9DeWlJMFFXY3A5UFJOSy12VGptTDRRSTRRMVhzeHpPTTQ?oc=5",
+     "r": "Kompas.com"
+    },
+    {
+     "t": "Harga Kedelai Tembus Rp12 Ribu per Kg, Produksi Tahu Tempe di Bandung Anjlok hingga 30 Persen - Tribunjabar.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcnk0LWJDZFFmSFRJNGtCQlZ2OHgzTjhwMjVUTnNBaU0xYlV6ODVVMHlNQUlxUGRWREdQdTdaejVVc3J6a1BNTEl0N1NZOFpLY1VwVWxMY0VuV0VhUFU1emRqWFdqTHdPdGZDalNlb1V5ZW9PdWpTdGxJNnk0aEdBRzhtcGlRbW9kNDE0VnZ3WldmOUVVQVVmRVNheFQ2UFZrYjVtYm9uakpSY1N4d1lraUxvaGw5dUJhaDhXR2hpT0o1RUxFS21TcVVXS1drQ1dWdm14VkIyNTVJYi1oRGlYUGYzZkdfQUQ2MjNEalZHR3dMSjA?oc=5",
-     "r": "Jurnal Soreang"
-    },
-    {
-     "t": "Menyemai Harapan dari Kebun Stroberi, Kisah Perjuangan Leni sebagai Petani di Ciwidey - Biz Kompas",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzJGWTZhMmRMSk9qbG5Db0tjNXhlcUkxTllwT3Y2Qzk2aVFLUUd3SUMyVG5LdlZ2dmkyZlRxQ3RHN1FsZS0yWm1RVVZJZjRnWmZtNEZQSm5QTDZUSm53VUZObEtfZ1ZlX1JMN1ozRi1vMm5kMUxBSlNIdFRNcjE3bUhhc3F0R2VUbzB3QVJJR2lTaFNYazd5V1ItOE9sQ1FqOHdXbWEySTdZb1lyd1VfSUhUeVQzRmJxbEdKbnNDckcyRFE?oc=5",
-     "r": "Biz Kompas"
-    },
-    {
-     "t": "Kedelai Makin Mahal, Tahu Susu Lembang Dilema: Naikkan atau Pertahankan Harga? - Tribunjabar.id",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1NmT3pic21pRWRGbHdlcmtDckgtSzg5T2FibUdYazliQnUxQldGdjdiYk1kQUpmU1dVakJJYjJKa2Fvd3ozaEdWLXc4SHM2SjNfZWdjc0UxSVl3NlNSRnNib1JKcWRRX0hGa0Y2WWFBeEw5QmY1ZnY2UlByOTJVajAyZUZXRFZFSDVoMDlZbW8wN3hraTdibGVwXzNJOUVPNUhINDd4S0xFR0lmbFNIdmNfM1BMRVllczgtbHUtZFdVc2lz?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcU5nYmQwQkZlWUROYy1meldZYkUzWC1FMjBWbi1rSlRfSEIwRXZ5R2VvMXFkQkpyWE5GYjRJTWlIdUdER3JkaENJeUtNaEk3YV9NeERHSkJXNWM3M0hMNmVmVWxnNlRQRXRqbk5LbkhHdExhTXdSMnNCY2V6YVFxZlM1LWtGTmd6U25iNERvMUpjZzNUcTFuZXZ2X0llYUo1Q2xsTDRUUHYtQWtoN0FBcVF1OEdZTkxDQjRjQzVCUzVtLTQzNEtobUhnMkdpTzJxdFNOWV9URkJWM1otb2pNdw?oc=5",
      "r": "Tribunjabar.id"
     },
     {
@@ -274,28 +274,28 @@
      0
     ],
     "w": [
-     3,
+     5,
      14,
-     3
+     4
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      0,
-     1,
      0,
      0,
      0,
      0,
+     3,
      2
     ],
     "g": [
@@ -305,7 +305,7 @@
      0,
      1,
      1,
-     1
+     2
     ]
    }
   },
@@ -319,22 +319,22 @@
    ],
    "h": [
     {
-     "t": "PPPSIH-PTKIN Gelar Kuliah Umum, Prof Topo Santoso Bahas Urgensi dan Aplikasi Penalaran Hukum - Tribunjabar.id",
+     "t": "Mahasiswa Papua Gelar Aksi Damai di Bandung, Desak Polisi Usut Kekerasan dan Pembakaran di Kendari - Tribunjabar.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSEw4M01yRnJOcGl4ZGJwV3VlUDJUblNuMXVLaEZFOE12UVpoTjAwdXNTRlBWOEJzRlFOUkc4SkRsb3RzeDZtYUY0TGR4X0doM0FhbXExLUt6bVdpZ2RrWlNvOXhfZ0pMSFhLamlacmJlTDVpMUxNekktSnpoTDdMYkpfeEFPUUJROUVOQXVMX2lHc2lpV2R6c3JGbnNmanQ5WVRZM09XakJ2YUY5ZFhFYXItR24tY3g0ZF9TaGJQV2JzTldRMGhvSEFrMm02UjBWNHRxa2U4VEFxdw?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM3hQR2F6NmlhM1BtVy1INFoxeE9FaG5XaXc1RTVybDZGaGZYU0NqSFJLUDhlSksxR3NLMFBOY0tRNzZlNEEyQ2wyWWdvOEdmWmxMYnZ0RWs5cThzYzhkbTcwOVNNRkUzdmYzRkZscGJzQ2ltYmVGSGtydDRkcnprTV9lUEViVER2V0NEOFhIWjNyN3o3R0tKX1lPNzZCT3dLU1JUYjdWRHVzSDdjanBPd0oxT3J5LXFOYmFwaVF5em1ERXhNSm5IcFNwSXgzbjZ6ZUVLSkNGWjdNZG1ITml0RHdR?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Muncul Kabar Dugaan Perundungan terhadap Seorang Siswa di Pacet, Polresta Bandung Lakukan Penyelidikan - Pikiran-Rakyat.com",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQWV9TbS1rTUt6LVNPZ0dSNVBHNUgxRkRXN015YkE4Z3VNcWNCUGZvUTFYeTJwcFJhS3JueGxXUHc4bjRWem5mS3FDM3dpLURDdDJZOE1jRnlXVDFsY3BPemlfTTdsOUJrdGRVdTA4Tjk3SUJGM01xWC1CbzdibEJyNk4zN0ZZa0l5dTNoTGoxb0dLMEhzNUJ2ZmRKT2VRaDB4OElyWWlKX1RDeEZGR1Qta1lSN0tpc0piTFpHMjZFNlBCRTJNOElzOGVEVXlyamdSNnlOSkNyMDlWWlB3M0tZb3l0bWNtMEllSU9Cem9qa3dkeXNkVjFNZnktWHAyWnZvU09oR2w4TVIwTk5HQW1tVHljU3loN0F0R1hSTEZTeEE1YW1VSWw0VnNNOURJeS1tM2ln?oc=5",
-     "r": "Pikiran-Rakyat.com"
+     "t": "Pemkab Bandung Polresta Deklarasikan Penolakan Perundungan di Sekolah - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYTZfaWRQTkJSdmtwc2F2NnZNaEtIRk9EQWJEMVQ1dWkwb0RPazBNR0hfNzY2aTlQa3c3SHRGUnVUY2E3aHJDVmNVWUM0blE4ZEk0V2pvaE41cVdxRFgyTlVBMEN0TG5STFhnTFVOdTVvWm1zS21UZ1RjYmJzaFI4VU5sT2V5VjNYS2N0eEhEbWotMlJ5NklrT2hRdlVmM3Z0ZkdDdjFTXzA3UUhfZWc?oc=5",
+     "r": "RRI.co.id"
     },
     {
-     "t": "Polisi Selidiki Dugaan Perundungan Siswa 14 Tahun di Pacet Bandung - detikcom",
+     "t": "Polresta Bandung selidiki dugaan perundungan siswa MTs di Pacet - ANTARA News Jawa Barat",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRklPMWVwd3phMW9lMTltRVRSaGtjWXMyX0dmMUlNRTdkWGpWWFFQRXNuVU1sbUZxVWp1LUk2cU1sYUhNYnYtalJ5TDd0eVRDUm41OVdSYlliUzhVUnRjcXE1allaSnM4NnRHdEY5Sk5RWUhrbFc4b3hCbTJFYWhMcThxc0txX3V5WHBDdk45dW13eU51REVhX3dqSngwUS1VTTJLQ2Z0Q1I1VHNZa1lmX0NjaEoyUEV6dDZpeTZ3a1_SAcYBQVVfeXFMT0t0QUhtaDhTbEhnczBJRll3bXYzUFR3M2M5Z0ptbHBGSmV2RGo3X3djLXRnbU4xQjFPeGxfN2RrWk9BMkFGSjZfVFB4M1ZNOFJ0YTRSWk85LWVYY0ZMdzVxOGpmSERWeVNlSVVNd0c5OF9tY1VQbG9HT1BUMzFmRlRzemw4LW9ybW5nX29qeFB5a29rRF9nNmtZUjJCaFFZOGM2RFo3VVJnVWUyMUtlZDFDbE5QR1IySFA4WENHUHl1N2k4ODVB?oc=5",
-     "r": "detikcom"
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDhzaUVtT3dQbmVoak1iRXVtQm42b1hNcTNBR3BhVnFYQ3JTOUZscG1LbHRxUGJDSG1BRTZOSmtYUVplRE5jUGJQYnU5bnNGWEtJVUNBV0FPYWhDdEJjZVNpVnpDeURQOElhVXhHX1VVWkJvNWlMSEpKOVd2aUxCOVk4YUc4N3p1NE9xaWdZMHNMVE1YZlY1TXA1N0pyQ29HTEJKdGprdDhSd9IBrwFBVV95cUxPY21ub1hTRXRXc1B0eG5jZTdHdDRoWjZiNVFKSGNDSDVsWFFsdUVEc083cFB6ci1QV0FhZkNNNzYtWmxUcnloekxfYUxnd1RBMDRUTWVvVjlwNGF3N3NoZkV3MWlSejdkdVRFSDJzakZkTk82S2VHX3N4bU50aFByekdNZ1R0ZVJzZ1liNmZSYWdJXzdYYk5ZVW53dmx3RFpsVHh3cXhNcmo4YXBnT3hj?oc=5",
+     "r": "ANTARA News Jawa Barat"
     },
     {
      "t": "Aneu Nursifah, Ketua Divisi Hukum dan Pengawasan KPU Jawa Barat",
@@ -351,19 +351,19 @@
     ],
     "w": [
      0,
-     14,
-     23
+     17,
+     20
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      0,
@@ -377,11 +377,11 @@
     "g": [
      0,
      0,
-     0,
-     5,
-     13,
-     3,
-     2
+     1,
+     11,
+     1,
+     2,
+     5
     ]
    }
   },
@@ -395,22 +395,22 @@
    ],
    "h": [
     {
+     "t": "Antisipasi Bandung Macet Akhir Pekan Ini 5–6 Desember 2026, Ada Festival Belanja hingga Nobar Persib - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTnk1bjc1dVV0bXNFeV9kdU9QbzFQVExlM09lS1N0R1lHaFdaZFpuV1gtV3RGb2hQaHZtTERza21CS0dFQ1MyUUQ1eWVZQ19xTHowN09UTGNNa2dTTHM1a1dmUHdKd1hEc2o5VDhfeDlmVENMS0E3a014eHYyakt1YUNSamg0TlEtOWpLWlJUZGhud3NydmlXcHFGcVNrNFRTUG5qVEQyNmpCSU5oQU03c0hEUUJQZ0wtMl9JNnRiZm8wemZWcHNMd3NnNjNIajZLY2oxRTRMYmhwd0N1WVVxLXdfZFk?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
+     "t": "Banjir Cimindi Tak Kunjung Teratasi, Tiga Daerah Harus Turun Tangan - Ayo Bandung - Ayo Bandung",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZXJhbEFxNnEwZm9wZ3ZnVGphWE5xWk1GUnNmREp0UE5oZkhoVmVyeVg3VmpESHhGQUUzUWxvQ253T19Jc3JLWjdNQzlOaWNGYXgyUUE4UmtSVnVYSlBzVmxfXy1VeTNiNVhnWXZ5alRpZ3dxNV9kS0U3NU5oQklkNUlFUEJPTDU2ek9XT051a2xTd01mYVJpb1YxX2JIb0tvS3FsQ3o0QzUzY3UyRUNIdDNjOVQtbURa0gG-AUFVX3lxTE1yczF1a2JYVHZveHRuWjVfbmRJd3FjQmNLQVpJSDFMVWlFcF9JUW1wMmpvLXNvZ0w1eDdXSENHQklQZnN2WXdLd1VTWXEtT1pveC0tSmgwSU1CUVBqMFRBTXBiekJ0djl3Ti1vdDJOSTJfV3dKNkV0eFVKZFoyYjYyRlVNeXRtendMS2w1dF93djRCQW5BdDlJX2RHOFI0NFY3MWdqUS1xVkljdjNwVDlzTDB4aDloNlU0ZkN2cEE?oc=5",
+     "r": "Ayo Bandung"
+    },
+    {
      "t": "Ikhtiar Jajang Rohana Atasi Banjir di Bantaran Cikapundung - detikcom",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFM2RTQxY0g5QzdSLXJ5OEl3UXhBZHdpQ3hVMWQzdXU2LW1JaGNUQVJmVHIwODUwQmhkV3RaN0JWRGRCOGl1MEQyXy1feVBrVk1wREZidHVQb0NHOXBSdVBFM3h0TzNGMlVzeG9qbm1aRmo5ejgyLTJoTHRKVVp1TzRjZ04tdGoyeXlpSDV6MVRxcGN6TlUyc3VSZmE4N0Y2OVg4RFVn0gGrAUFVX3lxTFBnd1hVLU5OTTQ1SUctMXk3YW5henJGdTRoZ0hKWGZBaWJaOFNUV1BId0pyeTFYUWlNaDRaLWcydThKMkNzVG9LMUV5Rlc5QXhXdk9kRmxJcnE3UU1YRUY0T3hGRlpTTl9IUG1PWXF3SlItbko3amVhVzJnUEJSN3FOQUJHcVJ0X3Axa25hWElEN0M2U0NsQjAweV85YnlmV1ItZk9pNV94cEVhQQ?oc=5",
      "r": "detikcom"
-    },
-    {
-     "t": "Angin Puting Beliung Melanda, Pemkab Siapkan Dana Perbaikan - RRI.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZUUDZ1UFpNOXhCSjVWczFkZGsteU9rUGFCcEd3RG9sdG5hN21aT0FnX2RYajdpbTRDUkQ1SE0zMmN1SlFUSlkxY1N3Y24tUXBPbThKdDlZNVQ5Sm9pRVd3OGREajJyakVqdV9mY3I4VzV4eDJEQ1Myc0s5X2p3TEN2aVRCMUFFUm5sR1pWX0xuOElLaTVyTlNaLUs1NkJQekUw?oc=5",
-     "r": "RRI.co.id"
-    },
-    {
-     "t": "Viral Lagi Tarif Parkir di Jalan Braga dari Rp10 Ribu kini Tembus Rp15-25 Ribu Bikin Resah Warga - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOEpuSHJGN2xBX0x6aG9IVGowTU9ZZ3lUa0NzSXE2OU9EbHJoMUFJVG9kZTRqSDQ3RHZVa245d0VHMWxJUktlMUtIMjNmYjRYYW5nYU1wLWg2Z21qaW1ldGxSVmhfb1pJX3NKYlI3OHNibzFnX0FRUXFwakRLQWMzeEVUV1hzVl9wcDJxVHRVXzQ4Q3d4dXh1VkRTcW4tYkoxbXBLczdsckZoQ1VIWnlGRDU2aTB2Y0hPMHB6NDNuQjUzdV9wVDhKdlVYdkRtdHRvdjVXMzlYcnJDSEhCTHZ6U9IB5gFBVV95cUxNWmpIeWN6Y3hEWlBucnBtYVQ3RmxWeGstczFWQU9Rd1gtN2Q2Z05SMUVPN1BLWGZGbnQ3QWQzM1VZUkxNVVFVXzQ3Y3NxVHMxRnk4M0g2emU1azRPRmJZRlJTSnZ2WFl6aTNrMERFRXFVb1BFQ1Vxa2Fxa1BLOEYzZlpldXcxamFJLVNnVllkd3liTjREajVlRnpoeC14ZGxpSDNZTm9nQ2IzbWEyM09tWmVnMGtUWXdZY3dmZ21qU1pkelU2N3RiZEJqWXdjakJ2eGJlUGxXUUV0bC00LVpKdERGU2dTdw?oc=5",
-     "r": "Ayo Bandung"
     },
     {
      "t": "Ibu Kota Kabupaten Bandung Pindah Terus, Gara-gara Banjir! #Shorts",
@@ -433,36 +433,36 @@
     ],
     "w": [
      2,
-     5,
-     19
+     4,
+     17
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
-     0,
      1,
      1,
      2,
      0,
      0,
-     1
+     1,
+     0
     ],
     "g": [
-     0,
-     5,
+     3,
      2,
-     10,
+     8,
      8,
      5,
+     2,
      1
     ]
    }
@@ -477,22 +477,22 @@
    ],
    "h": [
     {
+     "t": "Perundungan di Sekolah Harus Dicegah melalui Kolaborasi Bersama - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzZ6b2F4TXprN0lzN2t2RURRaGNwQlR4ZGFjSlZKQU53VzZTNzVFQURKX2dycmNzYmR0VHpLVHJUUHF4RzJsdkcyQU1QNTNSZkdQMmFCVlVRbHFZLW9XR0JtVmlMNVhTejlUbmV3ZVZmYVVvc2ptcFNGcTZrb2tzRjVNaGJCM0d4NWpfOFRWWVI5T1VMODBKMjRBOWlSOXZ5UkdqbTJB?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
+     "t": "Pemkab Bandung memperkuat pencegahan perundungan di lingkungan sekolah - ANTARA News Jawa Barat",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPekFYZzRoUG1iSWg3TVA4YWJzSkM0UVBNaXY2UTc4SGE5UEVxbTFXdHBsOTdSZXdpVHVmbWlUM1kwR19IX1hKcnB4dHh1Z0xQQ2l0UjZjMWNKUjFQTm1GdnREd1FhVmRad0FHVWtMaGwyVmZyX0d5NE5GdGVwa2dIeDBsVHQ3eWJpSjlaSWpvSlpESTQ2eHJMSkNZa0otdzhBT2UxdXJBUHVQNmw1Z0VldDJuQnd3R2N60gG4AUFVX3lxTE96QVhnNGhQbWJJaDdNUDhhYnNKQzRRUE1pdjZRNzhIYTlQRXFtMVd0cGw5N1Jld2lUdWZtaVQzWTBHX0hfWEpycHh0eHVnTFBDaXRSNmMxY0pSMVBObUZ2dER3UWFWZFp3QUdVa0xobDJWZnJfR3k0TkZ0ZXBrZ0h4MGxUdDd5YmlKOVpJam9KWkRJNDZ4ckxKQ1lrSi13OEFPZTF1ckFQdVA2bDVnRWV0Mm5Cd3dHY3o?oc=5",
+     "r": "ANTARA News Jawa Barat"
+    },
+    {
      "t": "Kawal Makan Bergizi Gratis di Bandung, PSM Gandeng Komisi IX DPR RI - TemaNews",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG9jM2ViMjdnaHFndHB3TTNNYUMxZVJ4QVZGaDZKOVBEQzJJZkp1cFY5T09CaW95bG5jMEotMlRmRmQ1M3pwYWREczNuWThCRFEtaFVyQTEyc2t5aTlBZzFBa2JodVctN29wQUxXbmNlRkZUcTgta0pYMHVOekJPd0F3T0FiNkp2eXBrRzhvOXZBd0NV?oc=5",
      "r": "TemaNews"
-    },
-    {
-     "t": "Deklarasi Anti Perundungan atau Bullying di Satuan Pendidikan Kabupaten Bandung - Mudanesia",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWF9xNkI5Nl9rRHAyMXlCR09jZTVkakJBUk9LZVlwakVfRzllWlNuTGoxcl9YblNLaXFPdW5WWU1NdHRDRE8wTS1kS2U1Y3V0QWlOSkxGamJjZDJ4emljMXI0UU5uNDJjSWt1ZzdRN2tja3kxMmp1ZjFIenlGUGdiLTB6ZGVXeXViazl0Z09aNmMzbVVuQVFCRUExQ3pZNXRDRXBLVFo5emV6RGwwRzlCX0xxdmx2cllhajBPeTBTMlV3ZndiRXhoa01ZQlhtNWV3OGRhcw?oc=5",
-     "r": "Mudanesia"
-    },
-    {
-     "t": "SMPN 26 Bandung Minta Gaji Guru Viral Distop, Kolega Komplain: Tak Mengajar Kok Gaji Cair - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaWJvN2RPNmxYNGZ2QUpMMFUwN2RkT0xLWUNTUGJzN3Z5bGFkc0ZFMTJvUEMyQ1lpdWJhbzQ4VndvZzEyZlhmMW82UUlxQXppd3lva1JXd1U2VWZkMzlEZUZGZlVnenlrOTV6R054djc1Mkd5ZndBUDZCeHl5ejVEeDdxVEFvOWN2cjB2djlIOVAyeXdsTWhsSFFLNnpidXJmZnBhSThCTFI0TS11WjBsTUVLcGZNbXlqQ0ktUmlvWlB0eEJPTkpCZFg2RXJjVjhGblRLUA?oc=5",
-     "r": "Tribunjabar.id"
     },
     {
      "t": "Pemkab Bandung Deklarasikan Anti Bullying, Perkuat Pendidikan Karakter Siswa",
@@ -510,42 +510,42 @@
    "v": {
     "s": [
      0,
-     11,
+     9,
      0
     ],
     "w": [
-     4,
-     18,
-     2
+     3,
+     17,
+     3
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      0,
      0,
      0,
+     1,
      0,
      2,
-     0,
-     2
+     0
     ],
     "g": [
      0,
      0,
      0,
      0,
-     0,
+     2,
      1,
-     1
+     0
     ]
    }
   }

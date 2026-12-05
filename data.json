@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:38:53.598606+07:00",
+ "updated": "2026-12-06T06:40:02.212685+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,7 +8,7 @@
  "portals": [
   [
    "Tribunjabar.id",
-   38
+   39
   ],
   [
    "RRI.co.id",
@@ -28,11 +28,11 @@
   ],
   [
    "detikcom",
-   8
+   7
   ],
   [
    "PPID Kab. Bandung",
-   5
+   6
   ],
   [
    "Giwangkara",
@@ -47,6 +47,10 @@
    4
   ],
   [
+   "ANTARA News Jawa Barat",
+   3
+  ],
+  [
    "Pikiran Rakyat Koran",
    3
   ],
@@ -55,15 +59,11 @@
    3
   ],
   [
-   "jabarekspres.com",
-   3
-  ],
-  [
    "Galamedia News",
    2
   ],
   [
-   "Ketik",
+   "Jurnal Soreang",
    2
   ]
  ],
@@ -116,9 +116,9 @@
      1
     ],
     "w": [
-     16,
+     14,
      22,
-     0
+     1
     ]
    },
    "trend": {
@@ -136,7 +136,7 @@
      0,
      1,
      1,
-     12,
+     10,
      4,
      0
     ],
@@ -145,7 +145,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0
     ]
@@ -167,16 +167,16 @@
      "r": "TemaNews"
     },
     {
+     "t": "DPD IWOI Kabupaten Bandung Kecewa, Audiensi ke DPRD Gagal Tanpa Kabar - Media Purna Polri",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORjFhQUh1N3RXOWU2cU5kOVBzUzhUWGhUa2pVVkVJdXlvYUFSemd6T3NaWTRXREl3a3N1bEpPRFdvNWhINElLZWYwSkVQUnFEUWZKWnZIMm9UM0phNnBtTXpidHF1Q2p1MXNsVzl3U044NFRla2ZuUk9QOE9ZazRIMXRJbEdOdkcwWXlmY01YNnlWdWZIZmZ6c1VEaDNqNFlqMlNiU1I0TmlBM05Y?oc=5",
+     "r": "Media Purna Polri"
+    },
+    {
      "t": "Pemkab Bandung Terima Apresiasi KLH atas Komitmen Pembinaan Program Kampung Iklim - Giwangkara - Giwangkara",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0FOZkJuUnMwRWowVm5DWG51RnZ2QzlWaHNMa2NaSGZjVEFXN00xYm5wMXFtVzhRRjlaZ1dzMmJrbW1ycGRBc0lSSURwMEhRYWFrVVRlVGJqQ1dCUnlYazlZSGs5cnRiN0c0ZlY2eXE0SUNkYXBVNFZYZnVjU2RpbW5lQk5OZENLaXlGX09XUTNGWVVScEhWc2tZdW41ZmpZTkpkZE1MZ2l2TGI1MlB0TVR5TWxJR242NHdZak53TGRIT3N5bmo00gHMAUFVX3lxTE1OejhSZEdoWVFfNHVLMlh2Zk5SUERGbER3TUZXVXlydGFabGotSnhjUXhiV0tQbTN2U01fTjZQYkRyMzFUX2dreGx1TWlGY01VS0lWdmdVMk9HUk5IdW10X290OE1fS2Mwal9SNk4teWpkWGRLeXktLTgtTmdGYzYzcDZHSEZnWmdmeDhFcWRmcVpVTGFDZkdnOHdJSzNoQ3g1UzFZNEtUc01UTmUzYl80OVJCTDA0Z1M5ZC1CbnVodXpTcVljLWxYWGV1RQ?oc=5",
      "r": "Giwangkara"
-    },
-    {
-     "t": "Pasar Murah Kang Haji Cucun dan Khoiril Anwar Hadir di Ponpes Sirojul Huda - TemaNews",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVMwd1A3eUt0aG5iVDgzY3N4T1dsNUN6clVCY21la2NiVEJBRXlyc0hNQUVza3gwckhvOGFPZTY3V0ZuVmIwdDRMV0dQMUZycWdyUnNENEdrNkV1UzR3UmJVbXVpQUZzSjk5Y1VmUVFyYjE1VzhPYkNfSVYwUk40Q21YRk5XX0NhOWt5RTh4WU1jR2FhT0pDZ3dMdng5Mlk?oc=5",
-     "r": "TemaNews"
     },
     {
      "t": "Dialog Forum Tokoh Masyarakat Lintas Sektor Tingkat Kecamatan Pacet 2026 Bersama DPRD Kab. Bandung",
@@ -199,8 +199,8 @@
     ],
     "w": [
      5,
-     12,
-     2
+     13,
+     3
     ]
    },
    "trend": {
@@ -223,12 +223,12 @@
      0
     ],
     "g": [
-     1,
      0,
      1,
+     1,
      0,
      0,
-     0,
+     1,
      0
     ]
    }
@@ -268,8 +268,8 @@
      0
     ],
     "w": [
-     5,
-     20,
+     4,
+     21,
      4
     ]
    },
@@ -287,7 +287,7 @@
      0,
      0,
      0,
-     2,
+     1,
      1,
      2,
      0
@@ -346,7 +346,7 @@
     "w": [
      0,
      9,
-     21
+     19
     ]
    },
    "trend": {
@@ -369,9 +369,9 @@
      0
     ],
     "g": [
+     4,
      6,
-     5,
-     2,
+     1,
      2,
      6,
      0,
@@ -407,15 +407,15 @@
      "r": "Ayo Bandung"
     },
     {
-     "t": "Menyikapi kejadian bencana alam yang terjadi di Kabupaten Bandung. Bu...",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=WpWEYmHccZw",
+     "t": "Penampakan banjir yang merendam kawasan Desa Bojongasih, Kecamatan Da...",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=eUsRcUFfAjc",
      "r": "YouTube ADALAH KABUPATEN BANDUNG"
     },
     {
-     "t": "Kapolresta Bandung Kombes Pol @tri_suhartanto2004 melakukan pemantaua...",
+     "t": "Menyikapi kejadian bencana alam yang terjadi di Kabupaten Bandung. Bu...",
      "s": "neu",
-     "u": "https://www.youtube.com/watch?v=luxAVAo0o0o",
+     "u": "https://www.youtube.com/watch?v=WpWEYmHccZw",
      "r": "YouTube ADALAH KABUPATEN BANDUNG"
     }
    ],
@@ -428,7 +428,7 @@
     "w": [
      2,
      4,
-     12
+     11
     ]
    },
    "trend": {
@@ -451,12 +451,12 @@
      0
     ],
     "g": [
-     4,
-     7,
+     3,
+     6,
      5,
      1,
      3,
-     0,
+     1,
      0
     ]
    }
@@ -489,27 +489,27 @@
      "r": "Tribunjabar.id"
     },
     {
+     "t": "Magnet Cilik dan STEM: Tumbuhkan Peduli Lingkungan di SDN Ciptakarya",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=OVVgO9bJFWA",
+     "r": "YouTube Chanel Rani"
+    },
+    {
      "t": "Pemkab Bandung Deklarasikan Anti Bullying, Perkuat Pendidikan Karakter Siswa",
      "s": "neu",
      "u": "https://www.youtube.com/watch?v=jIAAZOliaNs",
      "r": "YouTube Info Burinyay"
-    },
-    {
-     "t": "PESERTA PROGRAM ANUGRAH PENDIDIKAN SAWALA CENDEKIA  Hj. EUIS HASANAH S.Pd. M.M.Pd SMPN 2 BOJONGSOANG",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=I-t-djl02LM",
-     "r": "YouTube Euis Hasanah"
     }
    ],
    "v": {
     "s": [
      0,
-     9,
+     10,
      0
     ],
     "w": [
      4,
-     18,
+     19,
      3
     ]
    },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:14:00.953556+07:00",
+ "updated": "2026-12-07T10:55:21.550677+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -16,7 +16,7 @@
   ],
   [
    "RRI.co.id",
-   16
+   15
   ],
   [
    "Ayo Bandung",
@@ -31,7 +31,7 @@
    7
   ],
   [
-   "PPID Kab. Bandung",
+   "jabarekspres.com",
    5
   ],
   [
@@ -47,20 +47,20 @@
    4
   ],
   [
+   "Pemerintah Kabupaten Bandung",
+   3
+  ],
+  [
    "Ketik",
    3
   ],
   [
-   "jabarekspres.com",
+   "PPID Kab. Bandung",
    3
   ],
   [
    "ANTARA News Jawa Barat",
    3
-  ],
-  [
-   "Pemerintah Kabupaten Bandung",
-   2
   ],
   [
    "Galamedia News",
@@ -79,46 +79,46 @@
    ],
    "h": [
     {
-     "t": "Camat Pameungpeuk Mengucapkan Selamat dan Sukses kepada Pemkab Bandung Raih Penghargaan Kabupaten Sangat Inovatif di Ajang IGA 2026 - TemaNews",
+     "t": "Banjir Bandung Raya Jadi Sorotan, Jabar Siapkan Penghijauan 4.000 Hektare - news.fin.co.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUMzNDZZYm5oV2NsSzVSZGVwWUF0UEtMTzdhSDNJb0J1WFQwX0p2ZXcxTTdFRWhXMHRUdElteUpLZGZkNDdZUDhOTGtPYzJQVTlCSHVGZzVraWI1MkFfbUZEdFg3YUxETzV0X2c0TXRxRlAwdUMtdGxfMndiVEhHcXUycVp2V2YzSUhjeGZuUzBRenRNeUhraEhUTG1HbXd5MHRsb05Scy0?oc=5",
+     "r": "news.fin.co.id"
+    },
+    {
+     "t": "Layanan di Taman Hutan Raya Ir. H. Djuanda - Pemerintah Kabupaten Bandung",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS25SNmZjX2Jyb0F5UGJLam91WGV0NEluMlZENjkzZldaZXBmSy1FdWtzV3hyaEI2SjhpWHhTZExDZHc4ZFBrU080T1ZoWUQwcEVvbzlTMFdCOTRFUUFNSVk2Q3ktbGNWdWpiZWQ1VlVUMS1VcnY2NGs3Sk93UWJrQmo3TTJ0U1gyMno0U19ZYnZvSmZYeGlPbndncUpFWlI1QzNpNHFSeWJ3b1Vrc2pDRGo3WGVYQl93Qm5QcFVNOTFEMWhqX19Od2JWcEgzNUY4X1JNMGlmUkItNDlSencxb2wwWjA1WkpFRGZj?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0Frc0ZNaDh0N296SllyNTFScjlWMXZWODRUa2J6OHdZTE5FeV9ROHlaZTZFd0ctRWVVblQ1OVo5RHdOcFZqVi1QbThjMG1BS3F4TG1xYndkaTlibkRuYXFpUS1WNHRMLTgzX1YyT2FQeDEwUWdFYW5hdHV0Y3BRY3V0VWxTRnFjSTV0di1KZkhGSEFTN3N5enhiVjBidDg?oc=5",
+     "r": "Pemerintah Kabupaten Bandung"
+    },
+    {
+     "t": "Pelantikan PD HIMA-HIMI PERSIS Kabupaten Bandung: Ini Pesan Camat Pameungpeuk - TemaNews",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjF1cEJ6Ti1aRnhBSElJcTRzSTRLS3Nna3dqNlRVZTdPdEgxQVdaT0VoM0l5emdxbHlQWURUdXRMZnZTb09yZjNJcDgxdHZaSEhnVC1iODlHZm5nYl9rMHlnSjRRczRKcUQ2cnZrSkx5c09FVmZKSFI5QkpVVl84SEFwQlVUMm5SNjdQbFpSQWRtejRldDk3UjZvZzY5cENpdnc?oc=5",
      "r": "TemaNews"
     },
     {
-     "t": "Camat Pameungpeuk Mengucapkan Selamat dan Sukses Atas Diraihnya Pemerintah Kabupaten Bandung sebagai Pembina ProKlim - TemaNews",
+     "t": "about soreang residence #adrianadampropertynetwork",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWhLRFdOUGlsbWZTUXV4d0VOdDlFbzhTNUs3Y0FzaWRVRnpoTmo3T1B0SHlzdnN3XzlJam5KelU1Y2RkSFl4bll4UEVDODNXNm1feVJCZkRhajFpY21YNWNUc1Q4UmpwT0QxbDZKcm5lLUpNTS1kV0lCek9OTWs3TXMwUTdmMEdhX0ppYUFBSXBGZWhSMXZqLUdmMHU5VFo4T3lGRHRsYlZ4QUYwSGhEV3Z1YktmMXVnLVA0OWtSb3pCR1ZYNk1EMXVkLWVhV3N2T29nNFROYw?oc=5",
-     "r": "TemaNews"
-    },
-    {
-     "t": "Camat Pacet Mengucapkan Selamat dan Sukses kepada Pemerintah Kabupaten Bandung atas Piagam Penghargaan Pembina PROKLIM - TemaNews",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMVdfZndCNW5ENHB4Y1UwZF81S2hCa3BLMV95bDIzTmNNcGFyc09GVXU1X2FDaVBkUHFRa3A5bHlKb0ZmTlV0TzgxcjEtY2NpbjVLZ2R3cXdoR09wVTR1UEdaU2gzOWpTbGpUNm9tSHEzQ0dIQzh3bENMZFNjbFNIMTB6SHJwNXVRNWhrMGZ4TzJMaG9FNmdqdmVteUNWZ2phMFFpMkFSdDkycFlQNzN1Q2lEUDV3bi05OU00Rk5oS1l6Mzk4dElvT3d1VjdrMmswbU9QcEV3YVAxQQ?oc=5",
-     "r": "TemaNews"
+     "u": "https://www.youtube.com/watch?v=n1TKDjFK51s",
+     "r": "YouTube Adrian Adam Property Network"
     },
     {
      "t": "Pemkab Bandung Dukung Pelestarian Seni Qasidah Melalui LASQI Nusantara Fest ",
      "s": "pos",
      "u": "https://www.youtube.com/watch?v=DRkPjVLMUDg",
      "r": "YouTube Ths Chanel TV "
-    },
-    {
-     "t": "PEMKAB BANDUNG DAN PENELITI SEPAKATI PENGUATAN TPS3R",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=Tip-8b4Yj6A",
-     "r": "YouTube Bandung TV News"
     }
    ],
    "v": {
     "s": [
-     3,
-     6,
+     4,
+     4,
      0
     ],
     "w": [
      15,
-     20,
-     3
+     19,
+     4
     ]
    },
    "trend": {
@@ -135,10 +135,10 @@
      0,
      1,
      1,
-     6,
+     5,
      4,
      6,
-     0
+     2
     ],
     "g": [
      0,
@@ -147,7 +147,7 @@
      0,
      0,
      3,
-     0
+     1
     ]
    }
   },
@@ -199,7 +199,7 @@
     ],
     "w": [
      4,
-     16,
+     13,
      4
     ]
    },
@@ -345,7 +345,7 @@
     ],
     "w": [
      0,
-     6,
+     7,
      12
     ]
    },
@@ -369,10 +369,10 @@
      0
     ],
     "g": [
-     4,
+     3,
      0,
      2,
-     6,
+     7,
      0,
      0,
      0
@@ -407,28 +407,28 @@
      "r": "jabarekspres.com"
     },
     {
-     "t": "Banjir merendam kawasan Dayeuhkolot pagi ini. #adalahkabbandung #band...",
+     "t": "Ruas Jalan Majalaya-Ibun via Rancabali juga terendam banjir, Rabu (25...",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=nPhDbmX0SdQ",
+     "u": "https://www.youtube.com/watch?v=8OuVrFLsjd0",
      "r": "YouTube ADALAH KABUPATEN BANDUNG"
     },
     {
-     "t": "Kenapa terjadi banjir di Bandung dan sekitarnya❓Simak penjelasan dari KDM dan BUPATI BANDUNG‼️",
+     "t": "Reboisasi 4.000 Hektare! KDM Tanam Pohon Cegah Banjir Bandung #Shorts",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=9KJ52UdlgIM",
-     "r": "YouTube Catatan Airin"
+     "u": "https://www.youtube.com/watch?v=4AVJ7iorlqg",
+     "r": "YouTube Kabar Jabar"
     }
    ],
    "v": {
     "s": [
      0,
      2,
-     7
+     8
     ],
     "w": [
      2,
      6,
-     9
+     8
     ]
    },
    "trend": {
@@ -451,13 +451,13 @@
      0
     ],
     "g": [
-     1,
+     0,
      3,
-     1,
+     0,
      3,
      1,
      7,
-     0
+     2
     ]
    }
   },
@@ -471,22 +471,22 @@
    ],
    "h": [
     {
+     "t": "Tekan Perundungan di Sekolah, Akademisi UPI Dorong Pendidikan Maskulinitas Positif bagi Remaja Muda - Tribunjabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQzVJT2NFaTZhMmh3OUpfVU1CNEpybXNoM2VOeTFqYlZFYWN5RGQyZHkzZ0lDWEVYcUx1dzAxdGhLeVBzZU1JU2p1dVB5RE1jNUlraEo0bEpzamYySmFjMERSTlMzS3gyeWExUVNYN3QxUmlrdlpydUpJQThkdlJ3a29wQjh6ZXRLZkN1SEVGSDVZVFkzdDg4Uk03eHJZTENKaWxPUHFWWHM5bE9LV0dkcFVqR01hYnZUR3RuMzRkUXFqNG9zc1hQWVVEcmNXdmZ2UGlkbTRCX1ZaWUFSUEZHUnVmRQ?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
+     "t": "Pelantikan PD HIMA-HIMI PERSIS Kabupaten Bandung: Ini Pesan Camat Pameungpeuk - TemaNews",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjF1cEJ6Ti1aRnhBSElJcTRzSTRLS3Nna3dqNlRVZTdPdEgxQVdaT0VoM0l5emdxbHlQWURUdXRMZnZTb09yZjNJcDgxdHZaSEhnVC1iODlHZm5nYl9rMHlnSjRRczRKcUQ2cnZrSkx5c09FVmZKSFI5QkpVVl84SEFwQlVUMm5SNjdQbFpSQWRtejRldDk3UjZvZzY5cENpdnc?oc=5",
+     "r": "TemaNews"
+    },
+    {
      "t": "Akses Pendidikan dan Peluang Masa Depan bagi Siswa Sekolah Rakyat - Mudanesia",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUW1DXzZoZzFveHJMX2JsMl82NlRBcTZieDJmZ01qV0Q3OW4tWFVWZS1zM09FQkxfWTNKUG5SRDJFcVJ2YWVXeGEwUlFZdVpSODU5S1Ayb2swd1JBNmZILXNjem1WOF9xNVlWWVZycUYtaHppSGFFQm43N2tmQ0ozXzkwZ3JPZDl2VDAwY3l1N3JRQ0VfQU95ZEVEZUtMd1ZUMWRsRTlXQXFJTUg1RE1ReXRvUVZiQ2JpVXdIOWdrUUdSVTlPbUhxbnRhOXF6b1k?oc=5",
      "r": "Mudanesia"
-    },
-    {
-     "t": "Pemkab Bandung Siapkan Tiga Sekolah Rakyat - RRI.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSndOd0s1ZVJkSUt5SGtnMjJiMGFvekNxLV9idWJLendoT2dSNERLU1RINk9HZUVyWkN2aTNMZFc2Qk5aeG0yUllIOFRxeHRFcEVYNUJ0d2EzZDRIcC1ScHlBMFdZblZJZlU3VTR6STFQNXNfSkh3b3lHYjJQWUtwVm80VnlOTWJqRFE?oc=5",
-     "r": "RRI.co.id"
-    },
-    {
-     "t": "Ratusan Siswa SD di Bandung Jajal Bisnis Kuliner, Jajanan Tradisional Ludes Diserbu Pembeli - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU1JzQjQ3SldiSHFmWkFxaWJDdTVjX1BqeEUwdU1qUlZqMHZxZmh3R1JHUEpJcnFad1B6QTVTTS1KWFZtOE54Y3hyYkkzTC1fYkp4RC1uUDBEWXZnX3QzU2JVZlVzdk5VbUtsaGtad01EVDA5Q1EwN19yN0NpdHdJY0I3aVVLNWNzdHRISHhtWkFadl9nLW9naHBMUGx4RGFqLXpJbG5ucXR4UkdzWklsNGJvMlVqZHZfMW1aRXJkcWVnTDhnaUxKR2Fvb3RsRDVSWURzRkFuaDA?oc=5",
-     "r": "Tribunjabar.id"
     },
     {
      "t": "Orientasi PPPK kabupaten Bandung gelombang 3",
@@ -503,13 +503,13 @@
    ],
    "v": {
     "s": [
-     0,
-     8,
+     2,
+     6,
      0
     ],
     "w": [
      2,
-     18,
+     20,
      4
     ]
    },
@@ -524,9 +524,9 @@
      "Sen"
     ],
     "p": [
+     1,
      0,
-     0,
-     2,
+     3,
      0,
      0,
      0,

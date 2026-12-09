@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:04:02.675439+07:00",
+ "updated": "2026-12-09T08:33:13.954348+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,35 +8,31 @@
  "portals": [
   [
    "Tribunjabar.id",
-   27
-  ],
-  [
-   "TemaNews",
-   20
+   28
   ],
   [
    "RRI.co.id",
    19
   ],
   [
-   "Ayo Bandung",
+   "TemaNews",
    12
   ],
   [
-   "jabarekspres.com",
+   "Ayo Bandung",
    11
   ],
   [
+   "jabarekspres.com",
+   10
+  ],
+  [
    "detikcom",
-   8
+   6
   ],
   [
-   "Kompas.com",
+   "Jurnal Soreang",
    5
-  ],
-  [
-   "Pemerintah Kabupaten Bandung",
-   4
   ],
   [
    "Giwangkara",
@@ -51,7 +47,7 @@
    4
   ],
   [
-   "Jurnal Soreang",
+   "Pemerintah Kabupaten Bandung",
    3
   ],
   [
@@ -59,12 +55,16 @@
    3
   ],
   [
-   "PPID Kab. Bandung",
+   "Kompas.com",
    3
   ],
   [
-   "Pikiran-Rakyat.com",
-   3
+   "rmoljabar.id",
+   2
+  ],
+  [
+   "opininews.com",
+   2
   ]
  ],
  "topics": [
@@ -79,9 +79,9 @@
    ],
    "h": [
     {
-     "t": "55 Tahun KORPRI: Mendigitalisasi Birokrasi, Memanusiakan Pelayanan, Ini Tulisan Menggugah dari Prof Engkus - Jurnal Soreang",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTnNzNW03NVg2NXhuVEo4UjFzTDkxMXZqTUl2TXR2dTZzcEQyQ2lqdXhQTEZHYnBBYkRYcTRsc05jMVFTUEVXVHRudFh5a3FUdGV2QnhRTXZNTmZPUlBTcmZMSDFkTjJzVFpQOE1EYUdQeWNmZmRzVHBVT1hzdi0tTHBha2NHdTNvWldTMElZWWlZOTFSSHpORWJjQXlFYlhUUnJZOVh5b0VVRVA5S1IzNGJCcWtSV09QZy1PN2FoRmRySDdjTVl4WUdUamtvcFluVlBOMzhOYTkySXZxcXhNVVd2cno3ckZMc1VoNF80TWdCZFNn?oc=5",
+     "t": "Resmi Dilantik, Mohamad Iqbal Siap Bawa Kadin Kabupaten Bandung Perkuat Dunia Usaha dan UMKM Naik Kelas - Jurnal Soreang",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWU02ekVvdG1NRENoVHZwenpCTnlkSU12VkUxdVhTd3lhRnJpV1lJUldpRGlEUVVJUEg2a1gza2tzUFVsUEx2UTBhd0lucFRyd0I3TEROTGhoaTVpdHU3Mmk5dUFjOG0zOG0zX3BkNmgwcDdmN3UxUTdxaDNXZng3SVNNQkpuZHJkS1JoaFJTRS1lNXZkZFBKZ2RpUjZ6YjV0RE53Vld3aG1zYm5aYVJFMzBYNGl3MXBfcjZyVFdWTVh1X1BjLUF4OTJ3QVJRSWQxWVRMOV8wLTYzNFVuZ2NXa3B0WHRzcG1LYkxmelRTSVQ?oc=5",
      "r": "Jurnal Soreang"
     },
     {
@@ -91,10 +91,10 @@
      "r": "rmoljabar.id"
     },
     {
-     "t": "Pemkab Bandung Terima Penghargaan KPK, Bupati KDS Sukses Perkuat Komitmen Membangun ASN Berintegritas - Galamedia News",
+     "t": "Komitmen Bangun ASN Berintegritas, Pemkab Bandung Diapresiasi KPK - RRI.co.id",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObktfbndYSzBLZU5YSV9ZQkRjOUVnaUU1NEFGV2c1SVVKUkpXWGZtdzlGaWZyRmliaHFKeFdmRENXY3oyX010TU95V1hUYjlGRG5OYmdYTGlOVTU3aU1pWFJ3RFZoVkZ4U0lmQWx5TnNUdE1wUk5GaGROZzl4ZGdlanoycFI2OG1TajROZ3FtSURoRHJDdVBRVmFlcTVpTkpRNzN2eWxTeFNPWHRpTEdrTDF1WDRpLWlSS3pJajVwbTMtWDdkTHhtNFVoZkkzMWFWYWJtRmdIVkJteEM3ZXd5Z0tQN1ZxSUNyWlFHdA?oc=5",
-     "r": "Galamedia News"
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOell3LVlkLW5janRqSWFSOGNBSWRfOUVKNlc1T2FZZjZDOWtJT2d0TFE3VTJ3Sk9GWjBkVkFGaXhheU9MdkFhUUdlR3BGLWRpQmM4djRObjNUMGFWeEN5TkxOZFUxemtoRk1nR09MaGYyeElJbnhJSUxJV2d3WjhEbHI4eVIyNzdSWEN0WFphZ0FoWnJpeVd4ZTBoeTBEUzlRcDU2M0NlR1lBNUR3T0Ntcw?oc=5",
+     "r": "RRI.co.id"
     },
     {
      "t": "Pemkab Bandung Komitmen Tegaskan Bangun ASN Berintegritas Pemkab Terima Penghargaan dari KPK ",
@@ -116,38 +116,38 @@
      0
     ],
     "w": [
+     20,
      21,
-     22,
      2
     ]
    },
    "trend": {
     "d": [
-     "Rab",
      "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
-     "Sel"
+     "Sel",
+     "Rab"
     ],
     "p": [
      0,
      0,
      0,
-     0,
      1,
-     11,
-     14
+     9,
+     15,
+     0
     ],
     "g": [
      0,
      0,
      0,
      0,
-     0,
      1,
-     1
+     1,
+     0
     ]
    }
   },
@@ -161,22 +161,22 @@
    ],
    "h": [
     {
+     "t": "Anggaran Rp3,05 Triliun Dipertaruhkan, DPRD KBB Ingatkan Pemerataan Pembangunan - rmoljabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHVMXzFDMWdCRmkyZjd5QlJ1Q1FlaElQMDd6b24xVTdmbGJkR0F3ZTlvY0RXdjJmZVdmbjdJYm5pdTBxTmcwSVY4X1lEYkNxWWZsY1VvRWUybFZ4ckRMTUxqMTRjWUFjZUpfTnhmNFk0OHF3TXhkSVhCQ2c4R3BVaVhMT1NxZk9vYWRWQ3lnUEJta0RhY3RHRld5c1QxMTUyTmZzeg?oc=5",
+     "r": "rmoljabar.id"
+    },
+    {
      "t": "Gerakan Pangan Murah Jelang Nataru 2027, Hailuki Bagikan 100 Voucher Belanja untuk Warga Kabupaten Bandung - Jurnal Soreang",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSzAtckJYam5fQ2p6ZlJkekV1WnJsZXREWXIxTHFNSFlGYld2OGJyVWFUckJJb0c4NHFQaVU2VUozVGx4d1FyRFl6cktzaGR1eVk1VGpUZUg5UWRzdmpTdmpFaVRFNnA5c1VuREpWYkFNdU9fRnhyMmdLUG9pSF9VUW1ZVlppMXhOazFETXFUOS1iQ0dyWTJUS3FacTRvVGU3cHRGYjVlS1BNRG5kNEJnWm9MN2pMbGU4cUppb3NXRENlQ0xmRG5CX1BfdTlNRDRTenRRTFhqTTBlcnFxRlZHNjA0Z1Z4bFlrWGVqU1FSdFljejE2OVgtMlVEZw?oc=5",
      "r": "Jurnal Soreang"
     },
     {
-     "t": "Ketua DPRD Kabupaten Bandung Hadiri Rapat Paripurna TMMD ke-47 di Mabesad, Perkuat Sinergi TNI dan Pemerintah Daerah - DPRD Kabupaten Bandung",
+     "t": "Jelang Nataru, Hailuki Bagikan 100 Voucher Diskon di Gerakan Pangan Murah - Koran Gala - Koran Gala",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRDlVSEZPemU3MUFpU3NHRWJHRWxaX2I4cU5DT0dQYzc1QzllUk83c3laMUN5ckJoYzJRSGhZcXpDaEV3anZmR0lzLVNYMlZDQUdXSVVGaUstb2Q2TWhHMENiaUE5OXpYczZ2TDJhUm5EdVM4NDJQQ2VNWDRNYVowTXZIeEdrSHN6Mk44NDg0WVdQQUhEZ2czU1I5ZGhqVG1VQ1ZzVkFPdWRjRkNxdzcyWlhCdWQ0SXhpYk83MDZtZG16ZEVWQ2ZGU2lsR2NkRGFaVUpvRTBXZl82dkdqWGhEX1VveHpJTm5W?oc=5",
-     "r": "DPRD Kabupaten Bandung"
-    },
-    {
-     "t": "Antisipasi Lonjakan Harga Sembako Jelang Nataru, MA Hailuki Bagikan 100 Voucher Diskon - Ketik",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTNCQmlrMWFqSXFGa1F2SDBTb1haa3c2aVVZYk94WnhSSjBlNC11TEpsTFpXcEdTbWUyT014VmR0MGdNS213QmpoVjhyVnlTSnNnbnY0WklHZkVLdENOQjRFMjRMWjVUTjJkUTc4dENlRDEydUhoSENpRTAyTXM3eWdZd292RVgzYVJXN05oSWFad1BQcGtrYnVIRnhET0YyOVU4dXhMSW9PUFXSAasBQVVfeXFMTi0zQkJpazFhaklxRmtRdkgwU29YWmt3NmlVWWJPeFp4UkowZTQtdUxKbExaV3BHU21lMk9NeFZkdDBnTUttd0JqaFY4clZ5U0pzZ252NFpJR2ZFS3RDTkI0RTI0TFo1VE4yZFE3OHRDZUQxMnVIaEhDaUUwMk1zN3lnWXdvdkVYM2FSVzdOaElhWndQUHBra2J1SEZ4RE9GMjlVOHV4TElvT1BV?oc=5",
-     "r": "Ketik"
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY21UcGFvdlJ1ZDFyR1hfQ1hFc2VKZ0VKbDY4eHBHZW5jbms1SXpMRVQ4dVZzYTJydy1ybXRzTmFXeFdMcTQ1ei1pdXlGNXZoOGZjN2J1T0xSU2dhbXZHMjdMamdmYWtELXVMM3BqVjJ5YUtLMy1jUGFHZFpFZG52V0VfNXQ3b25KbXNFLUxmYUFKSW1QdjhhbmZqU2hhckhQN0JfOF9tZGFsWlBZYS1GWVRKU2dGSnZUdnI4WDU1Y9IBxAFBVV95cUxPWnhnZFBZTTVWRExUVGpOQndHLUhyLVE1cDh3bDVWSG12SFMteE9oSGFEMlNFNHRiLU9WZFZDZzhzNkV2UkRPdjlZMGsxY3pKbFNlRmFFSnhGWVlMajNDTGZXVTRUaHhLNlZXWXBmZ0ZOZmlWZmVFNlQ2am1ta3M2TFhhd0p1a1NpNjZLcTBmNzR3TkJValhPWlVtcTFrRTFiUlNnNUV0MGJ6S19Lc2RYMFVVR295V3hNeWYyT1czaUdKMmpQ?oc=5",
+     "r": "Koran Gala"
     },
     {
      "t": "Hj. Renie Rahayu Fauzi SH., Ketua DPRD Kabupaten Bandung Fraksi PKB Gelar Senam dan Pasar murah ",
@@ -194,39 +194,39 @@
    "v": {
     "s": [
      0,
-     6,
+     5,
      0
     ],
     "w": [
-     6,
-     20,
-     2
+     5,
+     15,
+     0
     ]
    },
    "trend": {
     "d": [
-     "Rab",
      "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
-     "Sel"
+     "Sel",
+     "Rab"
     ],
     "p": [
-     1,
      2,
      1,
      0,
      1,
      0,
-     1
+     1,
+     0
     ],
     "g": [
-     1,
      0,
      0,
-     1,
+     0,
+     0,
      0,
      0,
      0
@@ -243,6 +243,12 @@
    ],
    "h": [
     {
+     "t": "usai Mogok Tiga Hari, Harga Tahu Tempe di Pasar Cimindi Bakal Naik - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDk2a2pVOE1zMnRHVWk2TUxnc2o5VDN2V0lLS0lnWElwb2N4MTd0RFlvS1diSEtIUlFRbkRTX0dsNzloZnNfQ0NOM2I4Ymw3eHVPVUh6V3NMQ0NuQ3J6NEFpQkowSUZnOEFvaTVMVTdnUk0yVk5va191VVoxXzBBQzZPRy1LdmZkWnF4Y010Wm0tdVcxbE5CUGwwMkdlU0EyY0lsendpclRTQm0x?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
      "t": "Hari Pertama Mogok Tahu Tempe di Pasar Kosambi Bandung, Harga Tahu dan Tepung Aci Melonjak - Tribunjabar.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPakRsdkYzWHhlMUVNRGwwbXZxZUhrZGhQUXFhVVpyNG96WlBqUF9lcXZzTjJySk1SbWZTVklaMjYzMEJOY2FHb0NIRzc4bE5yTWE1RDRfWUdpMEx0TUx6MVhwdV9kSHU2VVNVNEp2Y3E0Wk9BN3U1TUZRcnhQWHhiVjhUV3hVa3NSNzdqc0VZMXJvSF9oTE1aQUljODk3UHRMU2FBNnVsbFMtUW83TW1kVXk0S3pablBPTlZDLUFQZjl4VlRia0g3YTQ1TDBQMzdqXzJ3Y2VTdw?oc=5",
@@ -253,12 +259,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVpwLURzSFlWTEQ5cHB4TTRqOG5ubFdWUVYzSkFsLWd1cEFWbHRsdW1TVS1RcDZGMEJFdWpZNWFaY3hXbGRhWDdHcEZkT3BPcXVGRVloRE5XNFRHM3BkOGY5VE5Wcy0tSUZzWEpXY2lLdHJfLVJhQ2w1M1hTMC1IcUhKcFB5UDJwZGJ2SndoczdfM3VPUkJjSVpXZEdWbnN4cjRpX1k3cG1BMnJCUW41VkxSVmNld2gzcHgzY2RSQk1hZnNlN19aYzAzYzFFNkhONTQxWFd5TVFpV2sx?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Harga Tahu-Tempe Bakal Naik Usai Mogok Produksi, Pemkot Bandung Waspadai Penimbunan - Ayo Bandung - Ayo Bandung",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3pQeFlVVk5aRE5xNHhxVW16dWhoaGdhNzNJTEpfeFlmT0R1SmMwTTk2bURkT3dFNGp6WHlwdlZwU0NyTTBsVkRvOWViaUw4bGtObWp4ZC1YeS0xTUNtbUpQQzV3aG1TVHE2NXA2dHhIM2FOWkRGMEVKS2Frd0k0QnJkUEhUaFZpdXFzVUpzVGphSkxjMUVBTmx5Yk1WY2pQSHVXV2h3eXBDQks2Q2VUakl2TnNualdvcGZON0FhdXkzOHYzQy05ZUZmdENOZ9IB0wFBVV95cUxQQ3RxMXNKMEU2eVp3c0t3QXdPT1h1YUFTcUNrdDRqQ0dadlBkWjNSck5fSVl3V3dSV1ZfV09Gd3ozU0NGZk9OVlNNMnpXZm5WeXlodTYwSGFkcjVPaUEzdllHd2dnYWdoZGxZWEpGYzA4LVhxWTlMTWZjamV3WWtHU0FnZ1pUdkdPdEJ0dXpDR0kzUmFsR3lTRzl1b3pFdkZ2X3hPY1lsb2p6V3VET0UwWmYwYVZXd0dxcGxvUTBLYmwzLV9TVlJpRVc4V0xlV3lXUlZn?oc=5",
-     "r": "Ayo Bandung"
     }
    ],
    "v": {
@@ -268,34 +268,34 @@
      0
     ],
     "w": [
-     6,
-     23,
-     1
+     5,
+     22,
+     0
     ]
    },
    "trend": {
     "d": [
-     "Rab",
      "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
-     "Sel"
+     "Sel",
+     "Rab"
     ],
     "p": [
      0,
      0,
-     1,
      2,
      1,
      1,
-     1
+     1,
+     0
     ],
     "g": [
      0,
      0,
-     1,
+     0,
      0,
      0,
      0,
@@ -313,6 +313,12 @@
    ],
    "h": [
     {
+     "t": "Geger! Mayat Pria Tanpa Identitas Ditemukan di Baleendah Bandung, Polresta Rilis Ciri-Ciri dan Barang Bawaan - Salatiga Terkini",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSWxHS1JwZXhLLXFtMDV3bXkwZkxxODlSVG5saHZnb1cxSHgxUU5NbXBlbEtQblJCNW9USFlJc2NrcmlfZHJldzZfWmtYX0JfZVZRWFdNVlcwMnY3Y3psTmdGQWxaVkFiU1NCcVBJUjl6Um14MFpoc2dVNXJBLUg0SGplcEdScUFoTG8yYklxdTFVVk1EaWE5THRMUzJOMUhrYU5IdWZKY3d6WUtnQXhPalJkV21zQTQ3WldKaDJBWU5jTzA1OFRrMFRKeWptRDE0WV9XcDFDVWQxYVNxdm1hWTY0RDkxRWpxbGF0X2llTjZEQU5Vd1FxWklmcUg5dHE3ZXc4?oc=5",
+     "r": "Salatiga Terkini"
+    },
+    {
      "t": "Kejari Bandung Tetapkan Dua Tersangka Korupsi Kas PT Pos Indonesia - Tribunjabar.id",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW9ua3hUMzV5aUxxNFR3NHd1RDNJVlJPMHp2bURkaUdzQ0F4Z0Z2bW9sSFBvQlZpa3ZESlFKa0txYWhGRXozMUVCT2hoQnVLV2pTUFJOT1VoLUVuVnhqQWd2X0k1VkhJajhQR0VBVTRQNXhFUmlJQkJITy1kYmNwX3Z3RGNWX2pVMDJKWnpHM3dNWXg3MF9RMVBGVkRMZjdnYzI0QW1vTkZXWFF3STQxbU5MWkVwUlFO?oc=5",
@@ -323,12 +329,6 @@
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDRtZWtKQ1B2VmNXY3lXQ3VlemxWOUF1YjNnamtEM3llNXlxMElWXzlSdjFGcWNJSHNBNG9fOEZDRmxtMkQ1TXNUQTRCMG83LUFaT3hDbVE2TXgwWXA0aFBuZ3FXOVhtNHFvQ1dLYUpyQ2lFRGdLUUkwUHo1MlNwNnZMcHhhOVplcU5BemJWakhNOVQ1T2t1U1FPZHBtTzdkdDAxZW5MemJBd2gxVEdwaWpQckVJbFHSAb8BQVVfeXFMT2E3V1Z3VmVwc3A2dXdWZlduc1Rqa0lMcmlwRUtCWDhHWEp2dTVOVzBlU1BDSUdDVkE3cDJ5UUVXNVY4ZEJSMW1mUUNyYXE2V29HQWdQTVlsZDJaTEJGYlRiQ3BjWEFIakRLSmdvUGI4VTFLano0RFVFQmVwSmV3UWtIU1BBa2ZoYnh1OUUzUG4tZlZVTjZ1ZEVQRjZsNTJ6SWE0c1pZaG1RZkNSeUdta1hxUWZrYS1pN25zQ1JuWkE?oc=5",
      "r": "Radar Bandung"
-    },
-    {
-     "t": "Jelang Libur Nataru, Polrestabes Bandung Siapkan Sejumlah Skema Pengamanan - jabarekspres.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSld3NVZiSXNnYTBJd3d3ZlJweXpISE9PcFpMSnp2MXVEWlc5TkktYTBrZFNnWEFYaFlHVUExQzBNcXJPNDRyS29pMkpRRTM3Z2o1ZEkxOEgxam1VRnNXdklFc3VHUHNvY2tGQl93SmlHaFRYSEVyZWotVS1KLW5ZeHBWakhsbjZsekVMOEpuR2M2VVQxTHZXWHJqWXRMMGYxM194dHpmOS1lQ2dWdmNUZjBaUjN4MVJB?oc=5",
-     "r": "jabarekspres.com"
     }
    ],
    "v": {
@@ -339,19 +339,19 @@
     ],
     "w": [
      0,
-     8,
-     11
+     7,
+     16
     ]
    },
    "trend": {
     "d": [
-     "Rab",
      "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
-     "Sel"
+     "Sel",
+     "Rab"
     ],
     "p": [
      0,
@@ -363,13 +363,13 @@
      0
     ],
     "g": [
-     0,
      1,
      3,
      0,
      0,
-     3,
-     4
+     4,
+     8,
+     0
     ]
    }
   },
@@ -422,36 +422,36 @@
     "w": [
      2,
      8,
-     9
+     6
     ]
    },
    "trend": {
     "d": [
-     "Rab",
      "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
-     "Sel"
+     "Sel",
+     "Rab"
     ],
     "p": [
+     1,
+     1,
      0,
-     1,
-     1,
      0,
      0,
      0,
      0
     ],
     "g": [
-     3,
      0,
      4,
      0,
      6,
      5,
-     2
+     2,
+     0
     ]
    }
   },
@@ -465,22 +465,22 @@
    ],
    "h": [
     {
-     "t": "Jaga Situasi Tetap Kondusif, Polsek Soreang Laksanakan Pengamanan Aksi Unjuk Rasa DPC Jaringan Siliwangi Indonesia di Kompleks Pemda Kabupaten Bandung - jurnalpolisi.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTzFtdzFkWFIwalJSZzJmNVBhVHc1eWJGeEhGeVh1czdPeE9uU2dPakRWMlR1cHlibm5aOV96SG45Uk5CUkVPUUN4NU5Da2IyenlTQ2hrSWdsR20xbkRPYlRWNjIyRWNxNnI5Z2E2d1dxdFhiN201R3JuUnNqY1ZjMnRMV1c4NU5PODAySTlvbGNSY1o4OHN2SmdHclA5YUdtRkp6YWRXTFM1eVo4MUdNUm5nU3ZtdGRqSE1UeDM4YklsU29idXlrN2dLVkZiVzlmMDRDU0EyR1RwMFhSUjRGYWlGWG00T0dzV3RVMGVzNXZjeWVLWW54SjFQNzlET1Vyd2I4TlBKck4?oc=5",
-     "r": "jurnalpolisi.co.id"
+     "t": "Saat Mahasiswa Berprestasi FSH UIN Bandung dan Marching Band Gelar Bakar Semangat Kampus - Jurnal Soreang",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb1RaME5ycDJuNFFfNzFyRG83OGZZTHhXX3pIemx4V3BFVE1ESFFsY084X3p2bFFfT1kwQjdDbzRWMVlrdVZNcUMwVklHSFdtVjYyMXlaZ2JIMURvTExnbUozZ1h2dTVmc0YzRWJVdGRlSnhuVTRTbENmbTZTbGlXUl9Sc1ZvbVB5NDY4UnBYYUl0cHJfc1NTa0E1T1pDWEl4VnRsXzlqUkE3NlRrMVdMbWFvdUluaHh1em8tR1ZucktKbmx5LVdDZGdlZlc5eDU5aUdnNHYyTU5uQzg1cXoybHNmUQ?oc=5",
+     "r": "Jurnal Soreang"
     },
     {
-     "t": "Perkuat Sinergi dengan Instansi Pemerintah, Kapolsek Soreang Sambangi Kantor Dinas Pendidikan Kabupaten Bandung - jurnalpolisi.co.id",
+     "t": "Tidak Ada Lagi Rawat Inap, Puskesmas Cicalengka dan Rancaekek Ubah Status Pelayanan, Ini Jadwal Terbaru! - Ayo Bandung - Ayo Bandung",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWjFxSXdYRnFYV2pVLXJWUVFXR3Ztb0FKTm0xTldNZzJkWU1hRk9OQWkyU3gtZTh1ZWFWNm5uR3ZhZEVyTk5NaVlYN2JIMVBpcUhOV2owY3pvSjE5QVF1ZlV5NXR1RkhpTFJkRXdFdmRYSTQwNUxpRHl3MTlTWk8wRGh4WkhBcVR1TU5TUlFEZE42SEtEWktkNDNBZzhjdzF4UGJDaE91UGt6LThOOXRGTUY3WnJQbm9Qc1lTRTA4LVVoSFhPTGNsdTkyX3kyelVickE0OQ?oc=5",
-     "r": "jurnalpolisi.co.id"
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckJoWXUxXzFZZEF5bGF2SzAySzE4UTM2dlFqSTZEZUpsRVdrOWpocFY0WkRmQVhGbFllWV9tNVQ4TkM2NWlqRFpFUzByUlFZbVY0dV9fbUY1YUFZbjd6WHM0TG5UeXdZODdVaDhRZzdzQURra0UtQm8wMGxDbFNNUHh5X1BYQ2lTa2JTam51NVN4YzB2UlpEUTlqamNRSUJmY1dPNi1UYm5QS0F2dk1kbng1RzRvVmZiaFZqSktGZlg4c3JCbUY1TlVXSDZHVk5tc0VfUHQwY0hUZndBZG9Mc0VHSGJDZjDSAewBQVVfeXFMTXBlN1B1d3pOYTlKbDVEQTU0dFlsSG1KcmE3TkFxaEJudDhDdUlkcy1oQTJ1aW5fWHVTazNraFI0ejMyY0tKaFRTLVdjWTRud3A0cGtoNWo5ZEduVXR5eGI5d0tZZTZoVFREeTBfTlNVeWk0a2liSVBEMmFORWJKa2hTMGMyZV9ydlFTSVJaWWpsR0pJcnhheGtpc3Y2cW5fcW9qVFJ5aDJJcXp5aFJyaGZXbWRpUU1QcVE1Nl9tRGpYMTkxNmwycE40dU9ZTE1nblRIVUliSEN6TWJNNjY5bWZzRDNTc2ZWbGhDWWc?oc=5",
+     "r": "Ayo Bandung"
     },
     {
-     "t": "Perempuan Berdaya dan Berdampak bagi Masyarakat, HUT ke-27 DWP Kabupaten Bandung - Mudanesia",
+     "t": "Pemprov Jabar Usulkan 8.672 Guru PPPK Paruh Waktu Jadi Penuh Waktu - Pikiran Rakyat Koran",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazd0VFZHcDkzREl2eTNZZEhKZ05DOXRBMVdDUVpENEE4WGR0MDA0Nl90aGR6dkk2MFNUM3ppejZ5MUs4X0xnSjFhak4zS0htWWd2bjdpTk5iUzNnTFpCRk5KWDJuTFduNW5FNmlTLUdSQzVkX1ZLb25VOU9xS0h3VU9QYlVrRC1lY1dMaFhBWU5ENXlIR3V6MzRyRGZsV1NvcUo2SFRFV2JMMFAtZXhCT19YSVBnemJ1UV9reVg1dG5CaG9mTURBMkpyaHpkZVplRDNNcQ?oc=5",
-     "r": "Mudanesia"
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLXlDSXZyUEdCd2xHNWN3U1lhMmowS1hjaENoR25ONDNCY2hhVHExYzdjWGVkNm1nSDUtbE1MYXdYZ2pGZ2xraTM2eW9rNnNhOTd0UHhVVkVvMmJVbThSOVVvX1dGQnBSbEQ2bXBFTldJZjRwbjI5WEtKR3VJVmxKT09US1JnT2JqUUNaajY2UE8zMzhwWnZIZUNBdVhKV1AxekFfbzUxRmYxd1ZrRmI4MnRvdTkydXZYR19oVVlsN0FPUQ?oc=5",
+     "r": "Pikiran Rakyat Koran"
     },
     {
      "t": "Kawah Putih, keajaiban alam saka Kabupaten Bandung! #education #shortvideo #animation #BOCAHJOWO",
@@ -498,37 +498,37 @@
    "v": {
     "s": [
      1,
-     7,
+     3,
      0
     ],
     "w": [
      4,
-     23,
+     16,
      1
     ]
    },
    "trend": {
     "d": [
-     "Rab",
      "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
-     "Sel"
+     "Sel",
+     "Rab"
     ],
     "p": [
-     0,
-     3,
+     2,
      0,
      0,
      0,
      1,
-     1
+     2,
+     0
     ],
     "g": [
-     0,
      1,
+     0,
      0,
      0,
      0,

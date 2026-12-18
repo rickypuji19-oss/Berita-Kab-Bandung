@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:40:11.808122+07:00",
+ "updated": "2026-12-18T08:07:08.187467+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -7,19 +7,23 @@
  "method": "model IndoRoBERTa, gratis",
  "portals": [
   [
-   "Ayo Bandung",
-   22
-  ],
-  [
    "Tribunjabar.id",
    21
   ],
   [
+   "Ayo Bandung",
+   21
+  ],
+  [
    "RRI.co.id",
-   19
+   16
   ],
   [
    "TemaNews",
+   14
+  ],
+  [
+   "Pemerintah Kabupaten Bandung",
    13
   ],
   [
@@ -27,31 +31,23 @@
    13
   ],
   [
-   "Pemerintah Kabupaten Bandung",
-   10
-  ],
-  [
    "detikcom",
-   9
+   10
   ],
   [
    "Pikiran Rakyat Koran",
    8
   ],
   [
-   "ANTARA News Jawa Barat",
-   6
-  ],
-  [
    "Fokus Satu",
    6
   ],
   [
-   "Inilahkoran.id",
+   "ANTARA News Jawa Barat",
    5
   ],
   [
-   "Pikiran-Rakyat.com",
+   "Inilahkoran.id",
    5
   ],
   [
@@ -60,6 +56,10 @@
   ],
   [
    "dialogpublik.com",
+   4
+  ],
+  [
+   "Pikiran-Rakyat.com",
    4
   ],
   [
@@ -79,22 +79,22 @@
    ],
    "h": [
     {
-     "t": "Lurah Padasuka Kecamatan Cimenyan Kab Bandung Melaksanakan Tupoksinya Dengan Baik Dan Menjalankan Anggaran 2026 Sesuai Arahan Pemerintah Untuk Dinikmati Masyarakat - Tribuntipikor Online",
+     "t": "Raih 84 Emas di FORMAS Jabar 2026, Kabupaten Bandung Pertahankan Gelar Juara Umum - TemaNews",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNcTVCd3VkUDdLSEpVMVFHNTBQNlBkLS1CazREN3loZGViS0lSVU0xTk5fWk0wdk5lazRqNWdMbnhHSUZyTDFwaEw0T2N5VWhqbjdVLVQ3ejFCbEtDYUlpb3lOZjRsVnBEMVZsSENFWDVEMGZIRmlnTEFOVTdVdElEVEdodVc0YmNyOS1BQy1iblFvSmNWdWEtQmg3WkdMdTdveWFab1dkZjJXYTBsc1VqOUd1YWJ6RWpNX2pHaXRJRm8yQ2h6bENRN3d5RklIVjFIMVVjOTNaaXkyM3FwUndEaHcyejFlWVg1b2h6NjdzRnRZdW1Wb2Z1WTdBWmNHdnlOMUpkQnFjbFNZN2QxMWltTFd4eDFKemRoNVRQVlVFVW9GVFdKTFFmeQ?oc=5",
-     "r": "Tribuntipikor Online"
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDdPa2ExRHV4UEQxQUpZTkpzYTlxUFdSYVgxYmhqeUMzczFOQTZxODZDcURVb2diMzZLc1owSEVqVWc1WVZTMy1ubzlSd0NaaUtHUUJFZnJDTmVSeGlvS0VRczhIOURsQVVvOG44M1RjNmZvN0Y1RERfS2tXQ3BQcW9XOW9lUDdydGdhVzN5Mi1hcjJGV3hTVlhEeS1sX19wcWdjSDJxaw?oc=5",
+     "r": "TemaNews"
     },
     {
-     "t": "BUKTI KELULUSAN - Pemerintah Kabupaten Bandung",
+     "t": "Bupati Bandung Siapkan Peninggian Jembatan dan Perbaikan Tanggul - RRI.co.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KS0tTaHh2VzdvMDRiQlA5ZjVDbXI3d2NWdkl2Q3prRFJYbWlPVnJtbEs2N012RGxIeVc1VEpQSTdXN2RFcU93QnlLdDlFZHQxUzlsOFVucHFZTmZCSWtQTWs4SHRLNGZhckZPWTVING5nUkRfcjItZg?oc=5",
-     "r": "Pemerintah Kabupaten Bandung"
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUI1bGF3LV9yRG9DclE2bTdMNGFFekdvTVBtd0hjU1lZSVpFSTE5UmR3a0NkNnRWZXM2TTUwMUpIRnlNY2UzbTBCSWtyOXVSZnZHSFc3NDZHV3FmbWl0UFBwQjJ6OFhQc24xbldxaHVXSW9yZk03TVhnWnVkOXc2aVZmN244Y09GMC00Tk9JQzVRM0JFLURPNHR5TUNqcmtyRnQ0dGthRktKUHc?oc=5",
+     "r": "RRI.co.id"
     },
     {
-     "t": "PIGURA - Pemerintah Kabupaten Bandung",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40bF96WHNTYWJqYS1PczNkZ2JfYjI0ZzZVS2tNOVpKeVg3U1pKcVBBTWNEYTN4eExaVUtGWWlpcXhpWjNKVmIzYmlKNXAtNndQbXZ6cHZtenpHOEl3MzF3aG4zbndLVF9KQnc?oc=5",
-     "r": "Pemerintah Kabupaten Bandung"
+     "t": "12 Stadion Terbesar di Jabar, Kapasitasnya Tembus Puluhan Ribu! - detikcom",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeGtocnhlLWhPbkFCbGhwZUJVVXFlM05PWEh5SEJzSlF1SFE2SzA3Q01Xb0YwSDd0VV9PMG9QVEZpTUE5SlFKSEJROEZKYS1XdmhHSXZEZWNXU1BlS2VDcnRGWTU1dFBmdU9pVGJHLXdTTTBqODd4WE56YTZWTi00OUNTRE00YUpweW0zbEQ0YnlPNXduVWNQQWVCMHdGRi1lWkNOdWFSeHRSelhqUnfSAbMBQVVfeXFMT3p2RExfb0gyaDQ5QzJaNlNLQTJWNUd0bHU5NF85MDhlNXRid3BfbDRVSkZ0ZnZLTWZCdkVqTzdIQi1HbG1DYlpheW55TThjMHUyMVUyWW9zNFljTlllcmxyaXA2M0pUZjkwWEx2ajFnVnZWUEJETi1FOGZseHFLV0RsSHRBRnVDVEkyZ3hIQktKSHlEdGZ6VjhjVzJkZTIwbEItYlJicy1rWU1rVzlodE1BTlU?oc=5",
+     "r": "detikcom"
     },
     {
      "t": "status  tanggap darurat kabupaten bandung.pemkab minta bantuan ke BNPB & gubernur #kdm #bnpb #shorts",
@@ -116,9 +116,9 @@
      0
     ],
     "w": [
-     10,
-     26,
-     8
+     11,
+     29,
+     6
     ]
    },
    "trend": {
@@ -138,14 +138,14 @@
      1,
      2,
      6,
-     2
+     3
     ],
     "g": [
      0,
      0,
      0,
      0,
-     3,
+     1,
      5,
      0
     ]
@@ -193,7 +193,7 @@
     ],
     "w": [
      6,
-     29,
+     28,
      6
     ]
    },
@@ -274,7 +274,7 @@
      0
     ],
     "w": [
-     8,
+     6,
      10,
      5
     ]
@@ -293,7 +293,7 @@
      2,
      0,
      1,
-     2,
+     0,
      1,
      2,
      0
@@ -358,7 +358,7 @@
     "w": [
      0,
      21,
-     11
+     12
     ]
    },
    "trend": {
@@ -386,7 +386,7 @@
      0,
      4,
      5,
-     2,
+     3,
      0
     ]
    }
@@ -401,22 +401,22 @@
    ],
    "h": [
     {
+     "t": "Prakiraan Cuaca Bandung Hari Ini 18 Desember 2026: Waspada Hujan Petir Siang–Sore dan Banjir - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeVZYV1M3MEdUbzhfWXBEOEhsczA5ZVVpZldRc0Y5b1prekhEeERqMy03RVZmaW9LZWhXXzA3UmJFQ0dtN3lQblVjZm1IZ3EzdHNzMWxKOFE2dDkyd0RWNVpqRkMzb0xuTzZHcmgzd3BqV2gwWlBjLVlxbkhnUE9NNVRLQ08wN0w2YlgtRnJoMnFWRzVLWUdieGJYSGNidnRadTFsUW5qWER5T1ItbGVURjZfWTVVcGExRkljWnplSnZQd2ZiUWo4Y0hBLW41enJSaUNhcDI2UzRQdw?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
+     "t": "Bupati Bandung Siapkan Peninggian Jembatan dan Perbaikan Tanggul - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUI1bGF3LV9yRG9DclE2bTdMNGFFekdvTVBtd0hjU1lZSVpFSTE5UmR3a0NkNnRWZXM2TTUwMUpIRnlNY2UzbTBCSWtyOXVSZnZHSFc3NDZHV3FmbWl0UFBwQjJ6OFhQc24xbldxaHVXSW9yZk03TVhnWnVkOXc2aVZmN244Y09GMC00Tk9JQzVRM0JFLURPNHR5TUNqcmtyRnQ0dGthRktKUHc?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
      "t": "Musdes Perubahan APBDes, Ciptagumati Alokasikan Rp162 Juta untuk Jalan - RRI.co.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGNJRlA2WlhyVVJPQzdmQnhmSlVCb19nREpqVFhuQnNMUGhTOTNhc3NHQ1NkMVU2UXNXX2JIQmZCemZFc3ZBeVU2Wkd5UWZscUlkNG9FTkV2Y2pxM1YzOUxfZEM5S2V5VEp3TmlxWU5WVm92WXFLcXV1VDc0N2lDbU5ocHpIWmFUZEFzbjBITnN0YzVDel9RNGRkM1JhWURZcGVtQnpOUkdIU01Ibjh0V3R3?oc=5",
      "r": "RRI.co.id"
-    },
-    {
-     "t": "BPBD Catat 4 Kecamatan di Kabupaten Bandung Terendam Banjir - detikcom",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXhyeERDSDZ0ZlFQODJEUlVtVGlPRmVQRWpHdVA4bkpPYUlpSFoxOFhqSldMVGxQMzBwVGJ3LUkwOUZpSnhrb3FZZU9ES3NzUHpGOFBIb0NEZ0FkSWtxa2RtZjRZS0llOTRiZ1VMcldJYVFRd3E2NktDY1dsTUJHTWxveUoyOV93SU4walBTRlBoRWhkVm9WVENfZ1U1S1NZTEVwWWg4QdIBrAFBVV95cUxQajN4SG9oTnktMlZ1SnJ3bnB5Z1drdnl0cHVOQVhId29jaDBiWkpqZmVPRHZ4bE1IYWd1M0txVG15UnJveHRpZXFGTDNONDFnSkhTdE5WWE1vUGdSNzR1NDVyRnllLXhJRVByOHZyRy1hUE0yY3JPZWc3dzJhbkRZNFByblJ1TGszYV84R0F5eUhSRUhrR0pULWxuSl91bVdFRUtFWm9vRUpHWllV?oc=5",
-     "r": "detikcom"
-    },
-    {
-     "t": "Lima Rumah di Batujajar Terancam Longsor Susulan, TPT Ambrol 12 Meter - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalMwTGlyQ1JTQzRBd2dXMF9wOGVxVUxZbHV2bUhKdHY4bFNqYmxlTURjNld1QUV6Yl92RG1zLUNwSkFYVWcxa19yQ1UwZnQxaS1rbE1kY0swQ0lOc0xGMkx0NmhUeWNCQmxva1FyeTZTLXdQbUdrOXNBZG9SRVh1T19kc3A5TW50ZUttYUFZaVZIMmFwMFo4ekdCcVJiMHo2UlpyZDJJRnFTTXRPc3ZyVXdmMGNTalNhX2gw0gHAAUFVX3lxTFB3bFVJX1U3T1BIRU9ldC14X1RjYldaODJyRWUwbUhJUHpyT2NpRzlTMFpQWG11di02TUoyNXVZMnFvbUxCcnl0ZWo3eWFfS3lKckx6enpyVVZoVjFVUnhNaGVRcU5GdUpPZkpCZ1FiSkxaQUg2aWtJRnQ1c1Q0X2phS1VoZjBfVmtWRjREVkJFcW5wSEw2SnQ0VDlneWZQVF9MeHRBd3ZQOFVHWm5DV3dNVkkxMVFGajVwbUVfc1hOVA?oc=5",
-     "r": "Ayo Bandung"
     },
     {
      "t": "Hari Ke-4 Banjir di Aspol Cibiru Hilir, Air Masih Merendam Permukiman",
@@ -439,8 +439,8 @@
     ],
     "w": [
      0,
-     6,
-     31
+     7,
+     27
     ]
    },
    "trend": {
@@ -467,9 +467,9 @@
      0,
      0,
      0,
-     13,
-     32,
-     0
+     9,
+     31,
+     1
     ]
    }
   },
@@ -521,7 +521,7 @@
     ],
     "w": [
      8,
-     17,
+     16,
      3
     ]
    },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:15:47.589528+07:00",
+ "updated": "2026-12-19T10:19:21.588279+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,15 +8,15 @@
  "portals": [
   [
    "Tribunjabar.id",
-   31
-  ],
-  [
-   "Pemerintah Kabupaten Bandung",
-   21
+   29
   ],
   [
    "Ayo Bandung",
    21
+  ],
+  [
+   "Pemerintah Kabupaten Bandung",
+   19
   ],
   [
    "Kompas.com",
@@ -24,27 +24,31 @@
   ],
   [
    "RRI.co.id",
-   17
+   15
+  ],
+  [
+   "TemaNews",
+   11
   ],
   [
    "Pikiran Rakyat Koran",
    10
   ],
   [
-   "TemaNews",
-   9
-  ],
-  [
    "detikcom",
-   8
+   7
   ],
   [
    "bandungraya.net",
    6
   ],
   [
-   "jabarekspres.com",
-   5
+   "Galamedia News",
+   4
+  ],
+  [
+   "Radar Bandung",
+   4
   ],
   [
    "Bedanews",
@@ -55,15 +59,11 @@
    4
   ],
   [
-   "Radio PRFM",
-   3
+   "jabarekspres.com",
+   4
   ],
   [
-   "dialogpublik.com",
-   3
-  ],
-  [
-   "Jurnal Soreang",
+   "Giwangkara",
    3
   ]
  ],
@@ -79,22 +79,22 @@
    ],
    "h": [
     {
-     "t": "Isra Mi’raj 1448 H, Bupati Bandung: Nilai-Nilai Salat Harus Tercermin dalam Pelayanan kepada Masyarakat - deJurnal.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ055cFBTM212ZzVJZnc0eUF5VGtYb05rTDFyVkhpNVo5NjRJMEp5UTJrM3hQVmtNUUJyVGdkNHJKOGtydDhUQXhEVkw3R1VoMUl3XzBOWmhPdlJaR1UxUWVSVXJEbU9wR1Y1VkI5aDhtWlRZYVdCa2ZxeXRIa25aanRwckFnUl9uN1R0bWota1VIdG5IaTFXNG1NTmpJalIzYVM5REVpcGd3Yi1xVGdSaTlrY292RkhNQlpTZXpGN3dDM0thQXpYTVVn?oc=5",
-     "r": "deJurnal.com"
-    },
-    {
-     "t": "Pemerintah Ajak 333 Warga Nagreg dan Cicalengka Konsultasi Publik Jalur Transmisi Air Baku TPPAS Legoknangka - TemaNews",
+     "t": "Peringatan Isra Mikraj 1448 H, KDS Ajak ASN Kabupaten Bandung Implementasikan Nilai Salat dalam Pelayanan Publik - Gerbang Patriot",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUjRWTlFmZmEzN1g3ek5tUEtsM19UWjdMQ1JGQzYxX2RBSVNITFRab25xV3VPU2FRV0JtVGlKRklZN1lscl9ldzBPeDR2cXRPRlZycVVHeTBDR3NqRkFxSW9VWVd4Y3l5QThXUmhlbnRDM0NhQXptX0Q4bUlnRk1ucWtJbjFlWm5vb181RXhBR0lYUmlQZzVQN05PcDFrWUF1clFBc1loVmVJSDFWYkVWZGtJbmt4Wk5mSVM5UnIyZGppeDBrRjVUc3VBSG8?oc=5",
-     "r": "TemaNews"
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWFDSTJQbFZQQWg4MXNpVGh0QkU0Q2Zic3hfa2xudkd2dnQ2LVp6bWNBMnZCREFOVnVRdEVHV1htV3c0X2dvTXgybTl6TUJkSG5IczA1SzRRQ3dtdDViTlViQTdxMWNSX2E1ZVBuc1Z5ZHRXRmlCcmZ1VkpMRWJEc05kUHUwR2pVNnpWTWJJcG5vQ3lmV2wtSTZObGl2LXpuNXEtV3dzTmNfUi13QWx1THpQSVlmMUVaQ3hNbnVodFI0WmhVOTI4d3NIcTBXTFBrZ0w3N2Vya0FZUHBZd05CNUtMOFM?oc=5",
+     "r": "Gerbang Patriot"
     },
     {
-     "t": "Emma Dety Apresiasi Dukungan Semua Pihak atas Keberhasilan Kabupaten Bandung Juara Umum FORMAS Jabar - Giwangkara - Giwangkara",
+     "t": "LUAR BIASA! Kabupaten Bandung Berhasil Pertahankan Gelar Juara Umum di FORMAS Jabar 2026 - Galamedia News",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVVVWNkhkNWZicmdXVUJrZmZQMlJoQVJRNkVoZHFYMGhEb05wZUM1S2xQNl9Ob0Q1N3JEOVZ1b3lNRmFsX1VjNTE4UkprZmhDNGw5U241LWxHeXRySlJRZWNvaEVBSzhUX19zRW94bW5uZG1OZUl3dkJiUV93ME5Td3hxS2dXTDY3Yl9aVFQyUENXb0dDcU1KZEVERGlwWkEta0lwTVRyS1o5MVkzSnNISlk5b20yR0hBYnA0ZzI5OEFaUDVRRTFTV2RwS3VRZEdiQlZ4SEZ2Q2NUcDlTWWxPc9IB5gFBVV95cUxNS2FBTkhsLTIwa3FoMjNVSUItT285N2dZbUtLb1liZXRxYWxfR0F4NEhIb3lleGNJT2tJa0VzYXNuMTBXdWVvMVotYjliR1ppbFVMT19mRGgtb3Vkbk0zNzBnNTAtNHl3c2JwVmNRaFVzYlNEaGlUeW5wd0pZaFVPRXhadTAzRS1FSW9lYWZSb1hpMHVwQ0lWQ1NWeWkwY3hsMFBaUVh4c2I4cmJOS0htODVRWGk2RWhZVEpxM0hVdkxXNTBVdEZ5eHZPbzlXME9PZm5zU01NcmJPc1ZRaFlBNmxHbHlCQQ?oc=5",
-     "r": "Giwangkara"
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS0R0ZFJIR1ppTDZpb29qdG1BYUZWUGdTcGNtdVpwakNfeUlnQ1Q4bHhHZnpPeTBwdWVvTUJoS29xOHRUc3JKWHoxeWxQTHFUOGNfdUtSWk5UR05qbDlobkxxZWcxcmViaFNURVJkc0llTHk0Q0Rla01hanVzbFlDUndiZDZ0dk8teWRQV3VjZHZDcXhnVXktcll1a1NFSFFmODBJWHVWLTR4dV9DOHNWZHlMejNNT1JZaE44cHNqM2JlQWlfNk9ONjhjR0ZYN3RTcENrY3JiaW1RLXhzMy1hbg?oc=5",
+     "r": "Galamedia News"
+    },
+    {
+     "t": "Dua Tahun Beruntun, KORMI Kabupaten Bandung Pertahankan Takhta Juara Umum Formasprov - Satumedia.id",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZld0Tm5SRk56Z0ZmTUVfVlBQMElWQzczY1M1WGZ5X0pGQndoZmVNOU11bWZ3S2pUSWVvODRHMnFueHg0RUNyZ1d2SkI3MEFuSXlLYVNCdThJN2p1dU9zdXozUU9PbXY2dE1LWEQ4clBvTnMzZnZUQkxib2U2WFc4Qlo3NWtLTW9jbG1FeE5BaXFBb1R2SXdxNW1VQWtjUDJZazNQc00xaWllMUx2UzBCVXczdmQwekpmZ1RZdQ?oc=5",
+     "r": "Satumedia.id"
     },
     {
      "t": "PEMKAB BANDUNG INSTRUKSIKAN PENINGGIIN JEMBATAN DAN PENGERUKAN SUNGAI CITARUM GUNA ATASI BANJIR",
@@ -116,7 +116,7 @@
      1
     ],
     "w": [
-     12,
+     14,
      31,
      3
     ]
@@ -136,17 +136,17 @@
      0,
      1,
      0,
-     4,
-     7,
-     1
+     1,
+     8,
+     5
     ],
     "g": [
      0,
      0,
      0,
      0,
-     2,
-     2,
+     1,
+     3,
      0
     ]
    }
@@ -193,7 +193,7 @@
     ],
     "w": [
      8,
-     25,
+     26,
      6
     ]
    },
@@ -208,8 +208,8 @@
      "Sab"
     ],
     "p": [
-     2,
-     2,
+     1,
+     3,
      0,
      0,
      0,
@@ -249,9 +249,9 @@
      "r": "VISI.NEWS"
     },
     {
-     "t": "Banjir Tahunan di Sapan Bandung, Warga Bertahan meski Rumah Terendam: Bukan Tak Mau, Ekonomi Hancur - Kompas.com",
+     "t": "Foto : Banjir Tahunan di Sapan Bandung, Warga Bertahan meski Rumah Terendam: Bukan Tak Mau, Ekonomi Hancur - Kompas.com",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOExwQUItRHhGLTRheWY4Y3BwRkUyd25yVGlOZW8xaXkyczJkUXBxSjNkS0h0MENKZ2NPb2lCZXd1Qnh2UW1JMTdTSDgtcm1GTS1pSzIwWFB3RTFVa2luTS1mcl9aSVFpekozX2xIMTdVQXQyZ0RiVFRIcGRUUVFwMzBBb2dQd0hqZExlV1I1QVVTV1ZuMUg5U2pLYXVPS3c1a204bE9TYlRaeTItMlJNR25GLTF6cmFTZ3Q0aDliVlRSUGl1?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdlhsYmNwcWNKNElzY05yR3Q3b191d3VHVTU0QUpvaURkTm4tcmY5aUV0UWRGbE5zVUkwU3Robl80YWlrbjhkZzFnekF0S3RUd3RLdUEyWjhlMEN3OGxDWjhZR1RNZWQ3VmxZZFlDVTFNUDlOY3RyR1ZXT2JfN1NWVm80NXh5Ul9aSTNGd2ZOZGNVOWlWQWtNWmN6dGliV1RQZzcteWdfbEdtcEhadnJlSU00UTZYeWJCdmU5WC1OdDRtLW1kQWc?oc=5",
      "r": "Kompas.com"
     },
     {
@@ -274,9 +274,9 @@
      0
     ],
     "w": [
-     5,
-     10,
-     5
+     6,
+     11,
+     6
     ]
    },
    "trend": {
@@ -295,7 +295,7 @@
      0,
      1,
      2,
-     1,
+     2,
      0
     ],
     "g": [
@@ -304,7 +304,7 @@
      1,
      0,
      1,
-     1,
+     2,
      0
     ]
    }
@@ -319,6 +319,12 @@
    ],
    "h": [
     {
+     "t": "Dari Kapolresta Bandung ke Jenderal Bintang Satu, Kusworo Wibowo Dikenal Dekat dengan Media dan Masyarakat - digo.id",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1VKbFV3dWVqeEdtLWgtT3NneXRpV1NPSTdiQUpRd01yc281R01TcUNFUlRUVWdfa0FqOWdTTUVwNHRWa3VhX18zS2lveWZGekM3ZTlwU2ZaNFhtU2RYdXpMT2xCbzdybVN3Q0E4M3N5aXlDbVZtMEt6c0kxVEpSbnBmeGRQX21CVURCNVB4MEVRVEpOUlR6dW5qR2FKVFI5MDMxd1V3WjdGS1RUSnd2eTA5S0QyNDFpeUZacWJGXzdtNDdrZVZZLUNxOEc0QQ?oc=5",
+     "r": "digo.id"
+    },
+    {
      "t": "Tabligh Akbar di Mapolsek Majalaya Polresta Bandung: Muhasabah dan Doa Bersama Untuk Majalaya Aman - Jurnal Soreang",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZDRUXy15TjdwVUhfY2l4TXQ4UkNqclZJSTFqQnlKSjNmUzRmUUQ1QzdMZXk2a21ndkNHSlliVnZIanA3M01xZWhJaFRyZ2w5Q3lKMGM4RjZ0RFVzZHZmaGgwNUx0aXVtOGZGQmd0dVRVV2tfdlBqU2s3Rm1VcUEwUkJkdVh1V0Z6b29JUVZIZVVhS2I4UV9rdkhQRVpnX0dCR1h3YUJvd2VVRG14RHBKQ1h2bm1JeWJHVi1kQks2Q0MzZExrV205d3hacFJTZ1YzOGxOLWk4Rk9VOGRiclZSNVExUmJ0WFk?oc=5",
@@ -329,12 +335,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGFmcDFiTnF0LXBlSHh6ZE5udHA1SUNQd0JTUllLNjR6SmtPV1F3bEMzdWtTNHZNWm1WRGR5eUt3bi1QenJqV1pRY2JRX3dFT2tzc3FzZ0F0SVRzdXVwdVQtM0xaaUNzNEdSbXlvWG16bXhmS18yOEVEMWJaekhuLW5fZG5uX2pKemJIa05oQ1RoaGJRTm5MM0RyNUhMRkZUYVR0QmZnYkV4cHItT1E1d21jUHhHZ3RpQ0lPdXhNYjQxckMza1E?oc=5",
      "r": "Kompas.com"
-    },
-    {
-     "t": "Langkah Polisi Cegah Parkir Liar-Getok Tarif di Lembang - detikcom",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRTN5cU1SQlBCWDBhZGRiNERWbThsbHpUYzFhZjNuUzhWZ0dORDdnY1BEVm1mb29pb0szWUVMR0wtSnpQR2FjVW5SdWxJZDlmck5iNWZ2OHhDOGxfS3FJZnBFZHpxbzhQakVqYXloNDdoZkR5RFBybEJPUHdvN21fVjVVaTNCX1prOFZkRzItMVhmYklGVGhPdXEtX2F0U3hCR1HSAacBQVVfeXFMUFBQcUZlRWU4ZDJwbUR3RWItdzZHak9idmM3c3Z5NmcxVkpJZWdtY2t2TkdNcWdrS2Y3enhjenRUWTFxTm9iVGlMMG1NQmotRkJWdEVtZjZKODNGSHNydGNzeUxZZWZvRUFPZlVncGRKcHp5Z3U2bWVPX1ItNHpBMUxsb2QwRUFRMkhyYnlVM3EzVUxYTHJSa2RzYXJNVVVtZE4xanU3Snc?oc=5",
-     "r": "detikcom"
     },
     {
      "t": "Pisah Sambut Camat dan Sekretaris Kecamatan Cileunyi kab Bandung ",
@@ -356,8 +356,8 @@
      2
     ],
     "w": [
-     0,
-     20,
+     1,
+     21,
      11
     ]
    },
@@ -378,7 +378,7 @@
      0,
      0,
      0,
-     0
+     1
     ],
     "g": [
      1,
@@ -419,28 +419,28 @@
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Pengendara Arah Ciparay–Bandung Diimbau Ekstra Waspada di Kawasan Cikarees",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=RXGsTZ_56wk",
+     "t": "Banjir Parah Rendam Ruas Jalan di Gading Tutuka Soreang Bandung",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=fmp8oXREGsU",
      "r": "YouTube Spirits.id_"
     },
     {
-     "t": "JALUR ALTERNATIF MENUJU MAJALAYA UNTUK HIDARI BANJIR SAPAN",
+     "t": "KABUPATEN BANDUNG BANJIR PARAH, INILAH SOLUSI JITU KDM BARENG BUPATI KECE #kdm #viral #jabaristimewa",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=VsmvCDCDfh4",
-     "r": "YouTube Adalah Kabupaten Bandung"
+     "u": "https://www.youtube.com/watch?v=5Z-u77Se7bQ",
+     "r": "YouTube Shofiyah Channel"
     }
    ],
    "v": {
     "s": [
      0,
      2,
-     14
+     12
     ],
     "w": [
-     1,
-     4,
-     37
+     2,
+     3,
+     34
     ]
    },
    "trend": {
@@ -459,7 +459,7 @@
      0,
      0,
      0,
-     1,
+     2,
      0
     ],
     "g": [
@@ -467,9 +467,9 @@
      0,
      0,
      1,
-     11,
-     38,
-     1
+     9,
+     34,
+     2
     ]
    }
   },
@@ -483,6 +483,12 @@
    ],
    "h": [
     {
+     "t": "Banyusari Raih Penghargaan Anugerah Pendidikan Sawala Cendekia 2026 - dara.co.id",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFVyUjR2dWpHdXdaeU9aaXRRNDloMURFN1k3WnBCSVVoT3poY2kxMnZreUpJeEJPVW5NSWh5Y3JJVmdDZ0pkQnA1X3JqVDVYUkxqaHI5eHZXemM2RUhDNlZzdGRTc1h3ZDhfVDRIN2hRM3RPS2pka1IyVmNZbXJmaHlDV1p3cWw3SnJWeWlEM0xTWUp3MW15Y3VSUU5pR3NYdUZUa1RQbTVGdXpS?oc=5",
+     "r": "dara.co.id"
+    },
+    {
      "t": "Berita dan Informasi insentif guru Terkini dan Terbaru Hari Ini - RRI.co.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BRkZOdE5Xd0R1UE1ISE5SSmJQdktyeEFkck5aRUQ3Zks0S19VZzhsRkdUamZBU0tKc3NUSmVQSVdJVUs0VUloOURJREJ5WERnbDNmcmxlZFMwLU40?oc=5",
@@ -495,32 +501,26 @@
      "r": "RRI.co.id"
     },
     {
-     "t": "Ali Syakieb Mendorong agar Program Sinergi Lestari GeoDipa Memberikan Manfaat bagi Masyarakat - Galamedia News",
+     "t": "Workshop Clay FKPQ Kabupaten Bandung",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd3lIenBwZG5TNXhZUUtzbUFUUmduTjFGcmExalY1UFh4QmllRF9LMXdycE5pS2Q1ZEVlTGVQRElrcjhtZlotbWpRV0RqdURBZjFzUzcxZTlMbDZ6aWtkZmVxZUVubERkenRZcTlIN1RfYVlkTHAxTm0zdlJNX3BTTjAzdDJOVEF4dTJsLUtvMkY3WlJpZl9WRDhfcXhGdlhRd1pCbXRMcnpRZV9nX3Y0TURyN0tsOHNqN3JRS0dtNGVHdzc0bmI2b1RWREF1N3JkVkxGbGxzWU13ZDdqM3FEQ1ppTQ?oc=5",
-     "r": "Galamedia News"
+     "u": "https://www.youtube.com/watch?v=y24XIxWLMHI",
+     "r": "YouTube UT Channel"
     },
     {
      "t": "APBN Kucurkan Dana Revitalisasi! 4 SDN Ciwidey Berbenah, 27 Masih Antre",
      "s": "neu",
      "u": "https://www.youtube.com/watch?v=uVpHqmb1-ow",
      "r": "YouTube Info Burinyay"
-    },
-    {
-     "t": "SDN COBLONG_20207825_VIDEO_REVITSD_50% Desa Margamekar Kec Pangalengan Kab bandung Prov Jabar",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=oyUsz0KYGRo",
-     "r": "YouTube SDN Coblong Pangalengan "
     }
    ],
    "v": {
     "s": [
-     1,
-     7,
+     2,
+     8,
      0
     ],
     "w": [
-     6,
+     8,
      18,
      3
     ]
@@ -536,12 +536,12 @@
      "Sab"
     ],
     "p": [
-     0,
+     1,
      1,
      0,
-     2,
+     3,
      4,
-     0,
+     1,
      0
     ],
     "g": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:58:24.847769+07:00",
+ "updated": "2026-12-21T01:10:29.536743+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -7,24 +7,24 @@
  "method": "model IndoRoBERTa, gratis",
  "portals": [
   [
-   "Kompas.com",
-   23
-  ],
-  [
    "Tribunjabar.id",
    22
   ],
   [
    "RRI.co.id",
+   20
+  ],
+  [
+   "Kompas.com",
    19
   ],
   [
    "Ayo Bandung",
-   18
+   19
   ],
   [
    "detikcom",
-   9
+   8
   ],
   [
    "TemaNews",
@@ -39,7 +39,7 @@
    6
   ],
   [
-   "dialogpublik.com",
+   "Galamedia News",
    5
   ],
   [
@@ -47,11 +47,7 @@
    5
   ],
   [
-   "jabarekspres.com",
-   5
-  ],
-  [
-   "opininews.com",
+   "dialogpublik.com",
    4
   ],
   [
@@ -63,8 +59,12 @@
    4
   ],
   [
-   "Galamedia News",
+   "ANTARA News Jawa Barat",
    4
+  ],
+  [
+   "deJurnal.com",
+   3
   ]
  ],
  "topics": [
@@ -79,22 +79,22 @@
    ],
    "h": [
     {
-     "t": "Cemas Tanggul Jebol, Pengurus RW 10 Aspol Cibiru Bandung Minta Bupati dan Wali Kota Turun Tangan - Tribunjabar.id",
+     "t": "Buka Musda X Persis, KDS Ajak Perkuat Kolaborasi untuk Pembangunan Daerah - Galamedia News",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNUp1eTdYNHhHa1pnRGYwMWk2dmd0QlZNYTItVGx6OWczb1ZGUEcwVVVzMzN5cnlUamNINWY4THpTSy1UOGFseUMtbXpIR2Zia1JyOTRvM0doX3QxNEdwcmRtY0RObG9hSDZtU3VlUTVrZi04UjBGajdIbTJWUEM3akt0eXFXLUFWa1NTQy1FbkFFWFh5VTVWZ1lsaGIzZDg5UnE1aDVQYmRyVGdsOTNNVVNtdl9SMkp1N1ljYkhaSlVacmw2b0xv?oc=5",
+     "r": "Galamedia News"
+    },
+    {
+     "t": "Bupati: Musda X Persis Jadi Momentum Evaluasi Organisasi - RRI.co.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORlY1aHJTbmtfdEtMNkdLYWRzMDFuWTNVd3NMY1QwNmw2RDNaT0pkYlhLcFZSTDhfb0RvRUN1VUVTVVBvbndjWGhkVV8zMC1xd3lvVHdfdUktTWJHdTkzNHVjQjJrS1Q2TnZfUDlqd2Z0Y3dvWGtxckh3TnVtUXlrWnVJU0I0ejBZUDNDR0R5Z0xMREZ1N0ZtN1Z6Q2dudVJzSW9HV2pLdE8tY05CLXVmaGhpUXdQdXhfTTgwU3d5ZnN2cnkyaGhnZmozS3RVenVPMWh6RXpqdER0RFhDa1Rv?oc=5",
-     "r": "Tribunjabar.id"
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS083STVRMTU3RGdRaFpQUFU0ZU1vR09UTFp3MUlSeXBzOUlDSkNTeFZHYUVZQ1RyLTRYdFE4YXJrbTRXdFlubHFac0NpcGpGcXJ3ZGhBbU0wNjYxLWZiYVVhNHEzRFdMQjRqaTNvTDh6OTk1T3VGT2syOFlDTFdzOXRIck1sSW9CcHJMSVJjSU9fQ3hSSXlEaGl1LVNDdWM?oc=5",
+     "r": "RRI.co.id"
     },
     {
-     "t": "Musda X Persis Jadi Momentum Evaluasi Organisasi dan Penguatan Kontribusi untuk Umat - jurnalpolisi.co.id",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHpyNloyWFB4MnhzbVNZc1RBaEJ0dEdtbGhGQUhudjBOZlFSWlh1dTFhbmpaTUFQb0tQeEtVbEduSHZURW4ySlRFc1pxSmF0SXNXTG1LaDB4cWY3QkdmRm9qTV9SQ2hIT1piZEJBQTh6dVA2LUhKSk1lSGVEOTdqRkUzanVIeEU2b2pORG9LQkdZektlY2p2OU50cXRJRWk1dWFwbkJRQThtOUlac201YjVn?oc=5",
-     "r": "jurnalpolisi.co.id"
-    },
-    {
-     "t": "Bupati Bandung Apresiasi Peran Persis dalam Kolaborasi Dakwah dan Pembangunan Daerah - deJurnal.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdXRIQXdVUU5sSFZybWlobzJNbzVGTVl3RTJYbmlBb3Rqem9PSnpjTURIRDJkWjZLQThCdkpPbVp5VmV1Q25Sd3JxTi0ybVp0MENfMDNwTm40VzJNbjdNNTV3RVJUNmJEci1UQ0kyUlpaaGZKRXFJNXc2NjF0bUwyVnJiRk0zZlNtZGVRQW9Temx1QnNib25iLVpNQmdZeVJWU0dxMGQ4ZjIwS1I5eEFvNndIUGk?oc=5",
-     "r": "deJurnal.com"
+     "t": "BPBD: 5.083 Jadi Korban Banjir Dayeuhkolot Kabupaten Bandung - JPNN.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmhjQTdDTXY0aHZsNTYwUGtPdC1xb1NKYVN0S01TTFlEOWNLNmJmb010aDV6MktPZUJ4dmJGQTZGMUhrb3JuYlVpWWpsNVRmYi11NndSYTVuMUUzOUExY2ZIVnY0RHY3NkdibjVvSkkxc0N5UEs5b2FpY1ZOTU5iM05FVHNKQ1hiLWlyOTN6dk9vQV9oMTNYQ1MwUVJFYzVvaEE0?oc=5",
+     "r": "JPNN.com"
     },
     {
      "t": "Lagi Banjir, Kok Sampahnya Dibuang ke Air?!",
@@ -118,36 +118,36 @@
     "w": [
      21,
      26,
-     3
+     4
     ]
    },
    "trend": {
     "d": [
-     "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
      "Sab",
-     "Min"
+     "Min",
+     "Sen"
     ],
     "p": [
-     0,
      1,
      0,
      0,
      4,
-     8,
-     9
+     7,
+     10,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
      2,
      2,
-     1
+     2,
+     0
     ]
    }
   },
@@ -199,36 +199,36 @@
     ],
     "w": [
      7,
-     29,
-     4
+     27,
+     3
     ]
    },
    "trend": {
     "d": [
-     "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
      "Sab",
-     "Min"
+     "Min",
+     "Sen"
     ],
     "p": [
      0,
      0,
      0,
-     0,
      3,
      2,
-     2
+     2,
+     0
     ],
     "g": [
      1,
-     1,
      0,
      0,
      1,
      1,
+     0,
      0
     ]
    }
@@ -280,36 +280,36 @@
      0
     ],
     "w": [
-     5,
-     11,
-     4
+     3,
+     9,
+     3
     ]
    },
    "trend": {
     "d": [
-     "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
      "Sab",
-     "Min"
+     "Min",
+     "Sen"
     ],
     "p": [
-     1,
      0,
      1,
-     1,
+     0,
      2,
+     0,
      0,
      0
     ],
     "g": [
      1,
-     1,
      0,
      0,
      2,
+     0,
      0,
      0
     ]
@@ -363,36 +363,36 @@
     ],
     "w": [
      1,
-     20,
+     17,
      11
     ]
    },
    "trend": {
     "d": [
-     "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
      "Sab",
-     "Min"
+     "Min",
+     "Sen"
     ],
     "p": [
      0,
      0,
      0,
      0,
-     0,
      1,
+     0,
      0
     ],
     "g": [
-     0,
      3,
      4,
      3,
      1,
      3,
+     0,
      0
     ]
    }
@@ -407,75 +407,75 @@
    ],
    "h": [
     {
+     "t": "Banjir Akhir Tahun Terjadi di Sumut, Bandung, hingga NTB - Kompas.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVQ2enYxY045a3d5TlhLYzBDYlNyXzNyOWRhV3JVOVlxTEF0a1MwY2oxVWt6cjRVRHFQLUl2clc1S21la2puNENjc2tvaHAxQVkyVTd6VXBaV05GcTJjNzJmUTZhY01xSEFQQ0ZVYWE5MVFJdk9YUUJlaGZTX29hTmZBbVZaaU96MXNWSFpwcXF5U2NNMzJEM2tOeEtWZTVPV2RGQ3dOMWVxMFE?oc=5",
+     "r": "Kompas.com"
+    },
+    {
+     "t": "BPBD: 5.083 Jadi Korban Banjir Dayeuhkolot Kabupaten Bandung - JPNN.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmhjQTdDTXY0aHZsNTYwUGtPdC1xb1NKYVN0S01TTFlEOWNLNmJmb010aDV6MktPZUJ4dmJGQTZGMUhrb3JuYlVpWWpsNVRmYi11NndSYTVuMUUzOUExY2ZIVnY0RHY3NkdibjVvSkkxc0N5UEs5b2FpY1ZOTU5iM05FVHNKQ1hiLWlyOTN6dk9vQV9oMTNYQ1MwUVJFYzVvaEE0?oc=5",
+     "r": "JPNN.com"
+    },
+    {
      "t": "Anak Jalanan Bandung Unjuk Bakat di Semarak Budaya, Ada Pesan tentang Harapan dan Masa Depan - Tribunjabar.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLW41SFRvbVZHMEthenlMQ2c3SzFJblBXakdDWHkycWlWRUtha2pQX0JfWnFNcVMwbEJFSFA4QUhRNFRKMklGcXljQmNoOFFOemVGYUtTUXpQWjlLMUlRT3o3NnFENUp2eFpubUdIdmpxV1VpY3ZiS2hMQjc0V0Fhc0JrOUY4SzlEV1RSTjJjMkpnUnp5RmhEVmxxUE5zbGFCd2tvb1VXdFFxRTJFWjdIMncxZW95c3lPZjZlZjNEaHhialFhMkVkNmFtaDg0QVZXQm1DRFF2QVZuUQ?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "BPBD: 5.083 Jiwa Terdampak Banjir di Dayeuhkolot Bandung, Tinggi Air 50-150 Sentimeter - Kompas.tv",
+     "t": "Tambah Parah Banjir Di Dayeuhkolot Bandung 😭😱 #viral #shorts #bandung #dayeuhkolot #explore",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXg2NGIwQktsdWhXYzk0NFVKLUhVZFhRcWlNNkk1b201YWs0anVzYktZeEM0c3FPdEtSaVNjV2RJWmRYZ3QxUzZhbGUtaFNVYWF6bmVzSWxIcjl4enIzSERqY0FBbG53bnZqN3R2VFAzZktBR3hsaS0tMExHX3hiN3hiU3pRZHRIYjFGVTdqa2hrdUg2WXlWWjNDQU5IVUJyM1lOY3QxOUtnRFhINEVEOHdJQnlQYU9hUXRJdDdUb9IBxAFBVV95cUxOMV9KeUdkRm5zY09zX21UUHE4Wl9BN1NQSllBek01a0p2NlJIWjlYcmp4YmFSQUdXWk9OQ2I3M2V1ckpVamYxcUNaUlJ2QUtPRjl4WWEweU9KMDl1UVRXQVJ1a245WGI2Q3lNTEpwbGt5OHlzSkRWckV3ZmpGMjFrZF9Ba0tsNFZSRzlrTlphTC1MT0MwcURGNnhlY0x0V1VQMTQ0bjZVLS1XZlFtN0hCNzR2RWpMeTFvaXBUOHl0YzVLcDNP?oc=5",
-     "r": "Kompas.tv"
+     "u": "https://www.youtube.com/watch?v=Nku0ZAPfPoA",
+     "r": "YouTube saepul wae"
     },
     {
-     "t": "Banjir di Dayeuhkolot–Bojongsoang Masih Tinggi! Ratusan Warga Mengungsi, Akses Jalan Lumpuh Total - Radio PRFM",
+     "t": "3.000+ Rumah Terdampak, Banjir Kab. Bandung Meluas",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS2V3cENTUklqRjdCdmhXS1JCX3pYQnp3MlBSOTJHMjA4amJYLVM2TUVRSmRYdjlXaGdicUM5Rk9HODFOaU83VHl5aEs0V1N3cFV0OVRzM0hObXpRYW5JallGSmJUei1pazlQT3hjOURCMWJ1LThQdHZDYW5idHlvaTJvdHhrXzRIS2pRSmlsUW50N0NJczBqaVNlQU5hd2trX183THNUUXJUODBrTVJRbzFDMDZJUmJqVE5mcDlTRkNYbUwySzk1dThraDZ2NDlfdmNSTVoyelBkaDA0ejhncmgwaFN1ZjRtRS1uSHhB?oc=5",
-     "r": "Radio PRFM"
-    },
-    {
-     "t": "Banjir Sapan Mulai Surut, Kendaraan Nekat Terobos Genangan #banjir",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=3QQSXKNliak",
-     "r": "YouTube REPUBLIKA Jawa Barat"
-    },
-    {
-     "t": "Info Pagi Banjir di Dayeuhkolot Kab Bandung........Seperti Kolam Ikan Anggota Dewan Kab Bandung !!!",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=aqhaUyyEIXI",
-     "r": "YouTube Anak Motor Matic"
+     "u": "https://www.youtube.com/watch?v=ZddFUtHcfDA",
+     "r": "YouTube Aku dan Duniaku"
     }
    ],
    "v": {
     "s": [
      0,
      0,
-     17
+     18
     ],
     "w": [
-     3,
+     1,
      8,
-     29
+     30
     ]
    },
    "trend": {
     "d": [
-     "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
      "Sab",
-     "Min"
+     "Min",
+     "Sen"
     ],
     "p": [
      0,
      0,
      0,
      0,
-     2,
      0,
-     1
+     1,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
-     7,
+     4,
      13,
-     26
+     31,
+     0
     ]
    }
   },
@@ -521,7 +521,7 @@
    ],
    "v": {
     "s": [
-     2,
+     1,
      8,
      0
     ],
@@ -533,28 +533,28 @@
    },
    "trend": {
     "d": [
-     "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
      "Sab",
-     "Min"
+     "Min",
+     "Sen"
     ],
     "p": [
-     1,
      0,
      0,
      4,
      1,
      1,
-     1
+     1,
+     0
     ],
     "g": [
      0,
-     0,
      2,
      1,
+     0,
      0,
      0,
      0

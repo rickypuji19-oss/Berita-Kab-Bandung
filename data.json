@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:10:29.536743+07:00",
+ "updated": "2026-12-21T05:02:22.573657+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -12,15 +12,15 @@
   ],
   [
    "RRI.co.id",
-   20
-  ],
-  [
-   "Kompas.com",
-   19
+   21
   ],
   [
    "Ayo Bandung",
    19
+  ],
+  [
+   "Kompas.com",
+   18
   ],
   [
    "detikcom",
@@ -31,11 +31,11 @@
    7
   ],
   [
-   "Pemerintah Kabupaten Bandung",
-   6
+   "Pikiran Rakyat Koran",
+   7
   ],
   [
-   "Pikiran Rakyat Koran",
+   "Pemerintah Kabupaten Bandung",
    6
   ],
   [
@@ -59,11 +59,11 @@
    4
   ],
   [
-   "ANTARA News Jawa Barat",
-   4
+   "deJurnal.com",
+   3
   ],
   [
-   "deJurnal.com",
+   "opininews.com",
    3
   ]
  ],
@@ -117,8 +117,8 @@
     ],
     "w": [
      21,
-     26,
-     4
+     28,
+     3
     ]
    },
    "trend": {
@@ -144,7 +144,7 @@
      0,
      0,
      0,
-     2,
+     1,
      2,
      2,
      0
@@ -281,7 +281,7 @@
     ],
     "w": [
      3,
-     9,
+     10,
      3
     ]
    },
@@ -363,8 +363,8 @@
     ],
     "w": [
      1,
-     17,
-     11
+     16,
+     12
     ]
    },
    "trend": {
@@ -390,7 +390,7 @@
      3,
      4,
      3,
-     1,
+     2,
      3,
      0,
      0
@@ -446,7 +446,7 @@
     "w": [
      1,
      8,
-     30
+     29
     ]
    },
    "trend": {
@@ -472,7 +472,7 @@
      0,
      0,
      0,
-     4,
+     3,
      13,
      31,
      0

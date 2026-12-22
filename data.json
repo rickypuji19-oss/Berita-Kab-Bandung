@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:28:30.174201+07:00",
+ "updated": "2026-12-22T08:08:29.157571+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -12,38 +12,34 @@
   ],
   [
    "Ayo Bandung",
-   23
+   21
   ],
   [
    "Tribunjabar.id",
-   20
+   19
   ],
   [
    "Kompas.com",
-   16
+   18
   ],
   [
    "TemaNews",
    8
   ],
   [
-   "detikcom",
-   7
-  ],
-  [
-   "bandungraya.net",
-   6
-  ],
-  [
    "Koran Gala",
    6
   ],
   [
-   "ANTARA News Jawa Barat",
+   "detikcom",
    6
   ],
   [
-   "Pikiran Rakyat Koran",
+   "bandungraya.net",
+   5
+  ],
+  [
+   "ANTARA News Jawa Barat",
    5
   ],
   [
@@ -55,15 +51,19 @@
    4
   ],
   [
+   "Pikiran Rakyat Koran",
+   4
+  ],
+  [
+   "Kompasiana.com",
+   3
+  ],
+  [
    "Ketik",
    3
   ],
   [
    "dialogpublik.com",
-   3
-  ],
-  [
-   "Pemerintah Kabupaten Bandung",
    3
   ]
  ],
@@ -79,45 +79,45 @@
    ],
    "h": [
     {
-     "t": "Selamat dan Sukses! Pemerintah Kabupaten Bandung Raih Penghargaan Daerah Tertib Ukur Tahun 2025 - TemaNews",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkJTWUo1RzJ3T2VRRi1TUWtNemExeGNBcUg2OTBwZmpUYUd6WU5WckNsalFiWWY1VGFjdXdOdmZ3eGczRWJMREFiR004eVFhNzFoV1pjUFR2aVZYazBkcmZvUXB0R3ZUb3AtLWhWekgzVU95XzVhbmRqSUlzOTh4T1B6d2tOQUZETUFRMHViTENNa1ROdkRHdzM1VFkxMUZERUZGak93RmxQRTNXcWY0ZmM3S3RVV0Vnd2c?oc=5",
-     "r": "TemaNews"
-    },
-    {
-     "t": "Merger OPD, Bupati Bandung Minta Saran Para Kadis - RRI.co.id",
+     "t": "Kabupaten Bandung: Sungai Milik Pusat, Jalan Milik Provinsi, Salahnya Milik - Kompasiana.com",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeG9OaDJvZzNSZFBraW5NV1puUUVCdEx2NVItZ2NDMGg2ZElQazNVUndZVEJTbE1ud0R3bkJtYWFSU2NzWU9RZXJZaUdMRnNDYlJVUWFEcDVnSGJZTTdkeERHazBHLTBtTXVZNHFyTVlLMEs4Nzh0bHVvbG15RTYxb0M3YUp4YTdKcmdsMDI5Rll0aExGVjVQYQ?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ1A4WWtUTjh5ek1TTm5oSkNma056a3JyNDVQQ040ZkNBMHFKbjI4YVNuNlFHZTN2aE9UTXROVE5DWVU3SUdkV3VlTGx2dzJlUE10SmtTc0puME9sYVBnV0ZTUVZuWEdSZk9rbzczR3haVmtPbkp1RWhlMV94MkhQU1YzbjYxYTFOUUJGRE5fZ1RHZmVNWXkySUNEbUVBZmFVSWxid1ZCcFlUbkd1dW94S2p4N2RPeG1pdUVtY0JiY0lyZkYzdDRBQ1BsRzZ0dm9ndUNrUWRB?oc=5",
+     "r": "Kompasiana.com"
     },
     {
-     "t": "Integritas lewat Tindak lanjut Exit Meeting BPK RI - RRI.co.id",
+     "t": "KDS akan Lakukan Perampingan OPD di Tengah Tekanan Fiskal dan Pemangkasan TKD hingga Rp 1 Triliun - Galamedia News",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLS0zeHZBdHpvMWstSWJ1MEN6eU41THdMQm9SdTBiSldnZms1YlpPcE5RdHd1UzdVMDIxWC1iOVZkVXV0dUxRZm45aDZ1dHdWQWJmV19QMFJCOVBZMWt4SkFYdE9qMU80MnlzelBodGt5ZTBrZlhjb0lEWmlFelVUQzNLTVpXLTQ3OXRCMWpzbGdzY1ZWLWNPcWExSHk5bGVYYUpv?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV2ZwZXN1NnlWM05DT0ktSElEcGd6b0xvdGx2V09WUXVreXBINGVTemttdDBNS2pub2s5VnVVUTF4WER2V1FIZW9lWXo4NU1WbmI0SU5aYWFTejFkbDZpek9NN3hwNl9XNGI3SUZZQ2ljeXRkRWZxMDZqT1NObTFMU3dMTGtnbnJNS1REa3U4bUgyWWNzeTV0UWdoTkQxRWxzYmxGRnBVTUN3cVNOVGdrNmtwTkgycTk3YzBWVURjN3E1UC1rdHZRMUJReVg3cFJtTzh3aUkydzRSUW5YM3IzM1kxZjR0Rm9a?oc=5",
+     "r": "Galamedia News"
     },
     {
-     "t": "Lagi Banjir, Kok Sampahnya Dibuang ke Air?!",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=t8iqlNKI87g",
-     "r": "YouTube Repe video"
+     "t": "Lantik Kades PAW dan BPD, Bupati KDS: Jangan Sampai Ada Masyarakat yang Tidak Makan - media investigasi mabes",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMXlVOGlNQUJOUlJpZ0hvLXNjVHlCbEktelkyN0l6dnBnamZsRERWODAwNU43eEYwVWNlWENrcWExQU9yS3pVc2JTcWNoOVlMTldoLUtWdzJ2S3V3V0pURjhsazhVZkYxb0trNmp2WHhHbWZDcUtVS19wZzVvdUFlN05LdVR1cTBoTWc1WVZSeEVwLVd3OHBDZmNlTS1wdmlmTnhOU1V6c0JsTE5JUHM1TW9DQVdNZjZ0UDNhMEJaYmJMb2JxYnQteg?oc=5",
+     "r": "media investigasi mabes"
     },
     {
      "t": "BANJIR DAYEUHKOLOT BELUM SURUT, AKTIVITAS WARGA MASIH TERGANGGU!",
      "s": "neg",
      "u": "https://www.youtube.com/watch?v=B6umbSWAhZQ",
      "r": "YouTube Ulas Bandung"
+    },
+    {
+     "t": "Bandung Hujan = Mangkuk Raksasa Dayeuhkolot Banjir, Gini Solusinya? Airnya Sebenarnya Mau ke Mana ? ",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=E1HYuWdyAlc",
+     "r": "YouTube MetroMinds"
     }
    ],
    "v": {
     "s": [
      0,
      0,
-     4
+     3
     ],
     "w": [
-     16,
-     27,
+     14,
+     28,
      5
     ]
    },
@@ -135,8 +135,8 @@
      0,
      0,
      0,
-     2,
-     7,
+     1,
+     6,
      7,
      0
     ],
@@ -146,7 +146,7 @@
      1,
      0,
      2,
-     6,
+     5,
      0
     ]
    }
@@ -200,7 +200,7 @@
     "w": [
      6,
      27,
-     4
+     3
     ]
    },
    "trend": {
@@ -224,7 +224,7 @@
     ],
     "g": [
      0,
-     1,
+     0,
      1,
      1,
      0,
@@ -261,27 +261,27 @@
      "r": "RRI.co.id"
     },
     {
+     "t": "OUTLOOK INVESTASI KABUPATEN BANDUNG",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=-OEUTnydHmw",
+     "r": "YouTube DPMPTSP KABUPATEN BANDUNG"
+    },
+    {
      "t": "🔴LIVE Disparekraf Kab. Bandung Matangkan Kesiapan Destinasi Wisata Hadapi Libur Nataru 2026/2027",
      "s": "neu",
      "u": "https://www.youtube.com/watch?v=ut91B2pGN0M",
      "r": "YouTube Radio PRFM 107,5 News Channel"
-    },
-    {
-     "t": "RAKOR LKPM Periode Triwulan III Tahun 2026 & Pemantapan Strategi Pencapaian Realisai Investasi",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=C0C_23qOB1Q",
-     "r": "YouTube DPMPTSP KABUPATEN BANDUNG"
     }
    ],
    "v": {
     "s": [
      0,
-     5,
+     6,
      0
     ],
     "w": [
      6,
-     11,
+     13,
      3
     ]
    },
@@ -363,7 +363,7 @@
     ],
     "w": [
      1,
-     16,
+     14,
      10
     ]
    },
@@ -407,6 +407,12 @@
    ],
    "h": [
     {
+     "t": "Dedi Mulyadi Ungkap 3 Biang Masalah Banjir Bandung Raya, dari Alih Fungsi Lahan hingga Sampah - Kompas.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVVqYk9aU1hmRElMWk9UMm1TeDBSVTU4eUN2ZXdWbFMxMjZ0ZjU1UjlLSFdKVV9OODFQNzR6UkIySjdOT0VEVjAxdV9jN3ozQzdzWHZscTFYUXVmTFF4cy1lXzBLNjM4YUNrVVBGczhFejBPcG9YdWQtR1JjLUx6dW5POUQ1cW41di1LaTR1aXo5QW5kWUZUX0hpTFIyY1JBa1hfc1lMd3AxZk5SVXFBSHdjbGlwTkRUUDlqU3U1WnNzOEE?oc=5",
+     "r": "Kompas.com"
+    },
+    {
      "t": "Banjir Terjang 7 Kecamatan di Kabupaten Bandung, Ratusan Warga Mengungsi - RRI.co.id",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1JJbmkxZDd6UnRGMmJOZTlfTU9UZ0Q0ZGJsdXQyOEFQam9rVWYzZXJ0TWRBWUFmUkVsRFpkUWtHUDNxRFY1TDJxZHlZYUs4and3U2NkTHhBMFpoSEtTTGhmdjd4Ty1qOFZiWjZyNDVLekpZdWVtazJSNVhROTFIenRNNy1uS3BORlNlaEt6Z0hqdkdEeTU1bThlSlo0YmR6d1EtT2ZDRkN5Zw?oc=5",
@@ -419,34 +425,28 @@
      "r": "infobdg.com"
     },
     {
-     "t": "Basarnas Kantor SAR Bandung Berangkatkan Tim untuk Evakuasi Warga Terdampak Banjir di Bojongsoang - jabarekspres.com",
+     "t": "Sungai Citarum Meluap! Bojongsoang Dikepung Banjir, Kondisi dari Udara Terlihat Luas!",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM29WLTRPaVFtbGIwM3g1T2htUEY2Y091M2hUMUEzNzJQQXhCamhMSU4yRzVzTVIwTkxEbHpaalJod3g1Z3l2MktrZkxrWUptUC1CMEx1c19ZVFRIMm9naWw1Y3N1U0JJYmJ5d1BlSm1acnBrYVphRlJYcFhEN0NWWUdjdFRBdi1rZU1kcjl0QzVpVFc3Zjc4V1NvbFVkLVFGU2ttUENLenNQNENBNUNiUW1zVkZqT0MweUlLRnJMMlg2MFEtejlGZGoxWDg2SUNZalFoZzByb1M?oc=5",
-     "r": "jabarekspres.com"
+     "u": "https://www.youtube.com/watch?v=lex3ZyMlhp4",
+     "r": "YouTube AZZAHRA VLOG"
     },
     {
-     "t": "Perjuangan Warga Lansia di Pengungsian Banjir Rancaekek #Shorts",
+     "t": "Banjir di Rancaekek Beuki Parah, Warga Ngarepkeun Pananganan Pemerintah #Shorts",
      "s": "pos",
-     "u": "https://www.youtube.com/watch?v=EBE6tdfYL_k",
+     "u": "https://www.youtube.com/watch?v=GD7mFOjeFzs",
      "r": "YouTube Nandang Saprudin"
-    },
-    {
-     "t": "Jln Dayeuhkolot Kab Bandung Hari Ini.........Ketinggian Banjir Sampai 1 Meter !!!",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=wvrbN6ElCdU",
-     "r": "YouTube Channel Campur Aduk"
     }
    ],
    "v": {
     "s": [
-     2,
+     3,
      1,
-     14
+     11
     ],
     "w": [
-     2,
      1,
-     41
+     2,
+     37
     ]
    },
    "trend": {
@@ -474,8 +474,8 @@
      0,
      0,
      0,
-     55,
-     0
+     46,
+     2
     ]
    }
   },
@@ -526,7 +526,7 @@
      0
     ],
     "w": [
-     6,
+     5,
      17,
      2
     ]
@@ -545,7 +545,7 @@
      1,
      4,
      1,
-     1,
+     0,
      1,
      0,
      0

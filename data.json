@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:10:42.449053+07:00",
+ "updated": "2026-12-24T04:45:11.752498+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -11,31 +11,31 @@
    28
   ],
   [
-   "Kompas.com",
-   21
+   "RRI.co.id",
+   20
   ],
   [
-   "RRI.co.id",
+   "Kompas.com",
    19
   ],
   [
    "TemaNews",
-   15
+   16
   ],
   [
    "Ayo Bandung",
-   14
+   10
   ],
   [
    "jabarekspres.com",
-   11
+   9
   ],
   [
    "detikcom",
    7
   ],
   [
-   "bandungraya.net",
+   "Koran Gala",
    7
   ],
   [
@@ -43,15 +43,15 @@
    6
   ],
   [
-   "Koran Gala",
+   "opininews.com",
    5
   ],
   [
-   "Pikiran Rakyat Koran",
+   "Pemerintah Kabupaten Bandung",
    5
   ],
   [
-   "Pikiran-Rakyat.com",
+   "bandungraya.net",
    4
   ],
   [
@@ -63,7 +63,7 @@
    4
   ],
   [
-   "Pemerintah Kabupaten Bandung",
+   "Pikiran-Rakyat.com",
    3
   ]
  ],
@@ -79,75 +79,75 @@
    ],
    "h": [
     {
-     "t": "Kepala Desa dan Anggota BPD Harus Meningkatkan Kualitas Pemerintahan Desa - Mudanesia",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHZCZmVqckRkcjR3dlZwZ3hGaGZXNU9qdW5QcEY3Rnk5bVBQTEZZbUhFWjRtYW96RU93UmJ3bVpseTdOZWdDenRPX0FZaVFWRkxBdmFMQWNoblNkbktoMWtqN3hfd05UdnptOHFOckw2UkVSLWl2eDQ5cDBsdW9EWm5sdURhdUZXUFVWZkZqR3BXQWo5V3NxYmhxLUZfdmVVLURfUkVhQ3l5M0RXUHVzT3ZVclJibi1WVmQ4X0VreTAtam0tYjhtNUdCN3M?oc=5",
-     "r": "Mudanesia"
+     "t": "Bupati dan Wakil Bupati Bandung Kompak Tinjau Lokasi Banjir. - opininews.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUxjX1JzQ1NEZ0RZR0J4TTh6ZXUwRkZQNVRaZjF1TmNjcU1WbVZkLUN4bmRsTWFNN3IyYndjX2NYWFdad0tQTTF2T09rT3FpQkN5azNINzhKUFZjWnNEdVNxQmNnZVZtRnVsS3U5ZUpFU2lKZlFLZk5wMjV1WkVfVkNFRHdtWHlhMW5hVHdUNGNhMENUS0I5cEg2aGo1SkFwV0dsNEJuY0d1bkdqT3c?oc=5",
+     "r": "opininews.com"
     },
     {
-     "t": "Soroti Banjir Berulang di Bandung Selatan, Ketua LPBINU Jabar Desak Pemulihan Hulu Citarum - NU Online Jabar",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWk1nMjlnS3l6a3Y4dVo3NW5fS0UtZHlTMTUwSHVKbDZCN0dlSE1hWWVacGVxOGlJLW10SnVCcnB2SFFFdUhYclNVMGpEM1JnNGJDN2dVNlVXNmRWUUZjR0lRWUotUWNwa3JyZnVJd1FxaGUtS2t0LW1mdy1XZVQ4eXlqeWpZalY4UkY5VWJoNkVmdFdyVzE5elZXbUFHZDk3OEdvWmhoLWRiQURZOW1FVHRxb3BFaTF0QmVjYXpfMGxvejd2WTFTeFd4ZTN3Ylo2WUHSAdcBQVVfeXFMTWtPZkJ5YUpDZ0VPQXhRWmt5UDd3dFp1NzZ5bU1zX210TEd1RVk1dVI3bGFwRFdTcmhwbE9yYzhydDE2X21tSlRkMFNzalR2bWE4NWRvTmpJa204WlB1TWxqS0J0emRNR0ktOUhCUmFTWW9FWERyVW5UR0RCeFZ2bFpyemZDb2hKZGV4Z3BHbjRaOEtsUGRVa1BfRXBTeFIyYlozX0E0X2RjT3l2S2FRQjk0UVhTRzNQMkFzMVJzRXp5c2NyTUozQUV1dDltUC1PQ3dfY3lTVVk?oc=5",
-     "r": "NU Online Jabar"
+     "t": "Pemkab Bandung Perbaiki Irigasi Leuwi Kuya yang Sempat Jebol - Tribunjabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW1tVUtRajRlSk5zcVBQeTBVVEVIemszaENQVnVjRHNicmgwT2JoTjktdVlWNW5wRnhBekhkZGdISndmczhlOEtVMzZLT3lCZ2I2QmZxb3RtSXNDOTVuZmJDT0JnV0NCVmtmY1pybFdueHR6Z3d1V0NuOXJPaTN2bFZCSUNKNFcwS1BnQlVkeEFZWmlIeFJWMTRmRUhaeFN6bG11NzRha1NnZ1VQNWVMYg?oc=5",
+     "r": "Tribunjabar.id"
     },
     {
-     "t": "Pemkab Bandung Pastikan Pemenuhan Kebutuhan Dasar Warga Terdampak Banjir - TemaNews",
+     "t": "Tinjau Banjir Dayeuhkolot Bandung, Kapolda Jabar Temui Warga Terdampak Banjir - TemaNews",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX1I4WjI3N3VVeFA2Q3ZJTkFFbDlkc2pkQkhtemQ4Q1Bpb2s0dDZfcG15UzVBMmkydkY3X0dCMzdxVWR3dlR1YmJfaTB0bjVGNFNYTWRQYjdKOE1fVXFsajdUSEdzYmFVRFRKZVpIRHJjMW5nUkR6eWR2RnRHQkt2Um5SNXRweHFoSE5xd094TDdTVzA0OVQzS3dDOHg?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZWxuaEItWVRtbHZHTXJYUEU0Slpmb0pkX0VaVFdyc2xDZVdBWDZKRmxIeTl4cEdCREZDMmN3WjgyMkxxdy1SLUE1UmxEUkpKRkFkd2FoUEphd2d5Z25iYTFKeUJ3bnRyV3J1OFhvTkR6dlhHQ3lmdUZ3X19XVFNYdkZGVXV6SnVCSDdaTy1HdXNHOGpzYzZuQkpFXzdVWDQyUXc?oc=5",
      "r": "TemaNews"
+    },
+    {
+     "t": "BUPATI BANDUNG RAIH STAR-CF 2026, TINGKATKAN PENDAPATAN DAERAH TANPA NAIKKAN TARIF PAJAK",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=LwUU_Al6j-g",
+     "r": "YouTube INDONESIA MEDIA"
     },
     {
      "t": "Banjir Tegalluar Jadi Perhatian, Pemkab Bandung Benahi Saluran Air hingga Sungai Cipamokolan*",
      "s": "neg",
      "u": "https://www.youtube.com/watch?v=vIU0WzKczRM",
      "r": "YouTube Persjava-TV"
-    },
-    {
-     "t": "50 Meter Tembok Selokan Roboh di Kutawaringin! Bupati Bandung Dorong Pengecoran Permanen #Shorts",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=--wtB74kZEM",
-     "r": "YouTube Kabar Jabar"
     }
    ],
    "v": {
     "s": [
      1,
-     0,
+     1,
      5
     ],
     "w": [
      10,
-     17,
+     15,
      16
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
-     0,
      1,
      0,
      0,
      0,
      6,
-     4
+     4,
+     0
     ],
     "g": [
-     0,
      1,
      0,
      1,
      1,
-     8,
-     10
+     6,
+     11,
+     1
     ]
    }
   },
@@ -161,74 +161,74 @@
    ],
    "h": [
     {
+     "t": "Hilman Yusuf: Pertanyakan Pembangunan Villa di Papak Manggu Diduga Penyebab Banjir. - opininews.com",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNE5TWVh3RGtRN002X0pjSldOUzNmUFVaTGZabnptNXRZOUlTZUZfdjg3UXRDRnRDMHdhYUgzM0xQbk41b1hPWmRCOTQ4S1JTdzNib2ltY2RXX3BiZ0J6UWt1N1ZqcTVuYmhmZHBYUWtRNTUwMm5INUJsMUE4eXpYb0ZUcVRKYW5oTlI4VTE1YXowdmxsMUdkT09vNndvcVY4aW8yWmxCZE1sXzBVN2xtN21RTGVMVnRNeWFqRmJCb3FVRWRUQ1pnY0dsOA?oc=5",
+     "r": "opininews.com"
+    },
+    {
+     "t": "Kepedulian Sosial Renie Rahayu Fauzi Terhadap Warga Terdampak Banjir - TemaNews",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmhTeEtFdVM5Vm9GTFo2Und4YUM4OWxvRkIydjJ3bTVuUExjcDNrWXlfSHh0ZFZHV2RkVHVtdUFsYThObXNVWGVQQmRlWE1XYzJ0VnZab2hMR2JiM2ZyUWpDNEdScnhWeGptOFdBR3BWaFNYY25EcWU1MjBLRnpGYW5rSXN1cEN5Qi1NZGlYV0k2b1lqdWdN?oc=5",
+     "r": "TemaNews"
+    },
+    {
      "t": "Bertepatan Hari Ibu: Camat Solokanjeruk bersama Ketua DPRD Muliakan Perempuan Lansia - TemaNews",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2FicDNhc1FmTkU3WjNQbEdqVjdwSVhheEtUWW5kTENVRHBkc3FfRnU4WXo2T1pfa2JIUzEtZUVnNUh1WG5PNENkSEZJRjgzNjNOS3JQcVlCbEMxc2kzdWdSOHVQY0ZFQUxhSlBRa2k3anR4dE1vNkRDZU1JRFZuR1N5alVTYWpfYkFPdkxSTG1RTzREaGpEelVzMTYyNWtya0JYWHhNYjdzR0E?oc=5",
      "r": "TemaNews"
     },
     {
-     "t": "NasDem Mulai Panaskan Mesin Partai, Pasang Target 100 Kursi di Pemilu 2029 - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdEt5a1JiV3lvNExCU000MGYwWGI2NHQ4XzJGMHBjTlk5dExEZXdtdndhU0hydE9FNzExSnVWbkgtZ0QtVFhrNE1qV0VmWWdVS2FITG5pOTVzR25BSmloNWp2cU52VGI3MWpnTjl2MWFXNlJHeFJ3aGRkeFI4ZldqcnpGQ1ZibWdZVXhObkJFM3ZHZzZGVE9VMEwtUmM4MnRsZ180RnZleUdqSXpvaThhUTUtMDNHeGEzcTQ0Vjg3UldIZw?oc=5",
-     "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Anggap Pemilu Tahun Depan, Herman Khaeron Instruksikan Kader Demokrat Jabar Gerak Cepat - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDFZSTFGZFVVUFN2T0lhc2JialFXbUNMa3ZUMGNJVUtkV01nWFlsYzVkNHJEMS1qdUFlYUQwV1A3MW5LaUJ1SWlMbFFtN2h0OWtIbHhxQXFrR0x6cnE5T3ctQ2xja1BGUWpCZnd5ZTYwaXk5a01jamh2SVRKNlVhZTdNQ1BpZGVfV1lCVmRFYzZ1cjJVbms0aUczRmJxdjMyT3V4eU5ZRzhYUHdhZzh6MVlPVlhHZUYxWHFPb05kVTd4ZVk1WUM5YzBKVW9TVDZQQS1z?oc=5",
-     "r": "Tribunjabar.id"
+     "t": "Kondisi Hari Ini Jln Dayeuhkolot Kab Bandung........Bupati Bandung dan DPRD Hanya Diam Saja !!!",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=CK2Le9qnr8Q",
+     "r": "YouTube Mamah Nenk Channel"
     },
     {
      "t": "Hari Ini Jln Dayeuhkolot Kab Bandung Masih Banjir........Ganti Bupati & DPRD nya !!!",
      "s": "neg",
      "u": "https://www.youtube.com/watch?v=_1DzG1FWEYU",
      "r": "YouTube Channel Apa Saja"
-    },
-    {
-     "t": "Melihat Banjir Dayeuhkolot Lebih Dekat.......Lebih Cocok Jadi Kolam Ikan Anggota DPRD Kab Bandung !!",
-     "s": "pos",
-     "u": "https://www.youtube.com/watch?v=xkSQNsu0izc",
-     "r": "YouTube Ulin Jeung Barang Dahar"
     }
    ],
    "v": {
     "s": [
      1,
      3,
-     1
+     2
     ],
     "w": [
      9,
-     32,
-     4
+     30,
+     6
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
-     0,
      2,
      2,
      1,
      2,
      1,
-     2
+     1,
+     1
     ],
     "g": [
-     0,
      1,
      1,
      0,
-     0,
+     1,
      3,
+     2,
      0
     ]
    }
@@ -243,6 +243,12 @@
    ],
    "h": [
     {
+     "t": "Tiga Penghargaan, Komitmen Pelayanan Terus Ditingkatkan! - Pemerintah Kabupaten Bandung",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDBLcTdORGROWUROOFpSVTBDbzBodUwtQWZDYlRpMmVOVG1oeGJMeEdzcEx6dG5JUzBFSVM4b1hHMDdRUExfSDBQX3JWTHpiX1VNUUNyRW5oTHZSQ3JsSmV2TVhha05zM1FPVlhYOS1KSVpwMDl1QkVhWjlwNnYzbnJXSk94dFZkQS1ySHNpdUhQU3V3OThJaWpFUVMxamdld0FKbm9rNHhoNHZ3SE44WDh3?oc=5",
+     "r": "Pemerintah Kabupaten Bandung"
+    },
+    {
      "t": "Dari Hotel hingga Glamping, Bapenda Kabupaten Bandung Siapkan 250 Alat Pemantau Transaksi - Teras Jabar",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSklScWVGdDlHanVzOXMwTlBDZWNqYXVYOFVKRmRuc19ZaVBTNzdlamZkQWtxSGE4d01fcG1KemtOQnFtQjJfYWRvTzFRUHlxSkxGano5b2xSVjBKZ2cyNHIyeFJuajA5ZVVxbC1pRDdXY3hfdER4NjNjX0QwUWR2OGRHX2hxUUp0ckFDSEE1aUlqbFNoZExCYnZ3akJzbjJBc21ZRkpyNGxreWxBVmRQMA?oc=5",
@@ -253,12 +259,6 @@
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObWlTOGVNLUtFdXhXUWlyRWlCdk41NjlhN0RuRk14WHFuZGMwa2pKdmdtWUNScG9sTHZPSlAxX3F2SHl4NGt2cG8tbFZobWNjYWl2X1c1WERvQlFfWm1kMVpGRXJSSzRKVE1wdjhMNjBTZExfZVlCSzNsTF9TZ0hvRWtjcmQ0UWlkaWE3QklvMDZwSHdwMGhlX2E2RFg0cDVGaG5yNzQtdHZzTF8zMjBYdmNVZmphZEFfSVdlUlNyTdIBxwFBVV95cUxNQXZqWWJFdENvUkVIRXNVUFQ0QmJEdDIxMlBndTEwQnZqYVY5YjRSQk42bzlYNDVtXzU1ZV9oOVREZ0Ftd2hPZXZhQnRvTjZWWlRmUWs5ODY4c2tvSWRWTmU3YXZHdEoxOTBSZ3M5ejh3R0JnZUwwanRCQ0pUMXRGMDdHYkszSFdJaG5rTTNCMGlYdUpaQkhGUUM5TV9rVUZhSzdvWDhGcWtPblZtU1RhTmlTT3B6N2d2TXhSakw4TzdaQV9OaW93?oc=5",
      "r": "Radar Bandung"
-    },
-    {
-     "t": "Petani Diminta Tak Khawatir Hadapi Musim Tanam 2027, Stok Pupuk di Bandung Raya Tembus Ribuan Ton - Pikiran-Rakyat.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT3BrZzRmSHBnM1lEQjI3ei02MTNzeHlGX3Q5YzN0eHRlV21FNXZISklGZUxFOERoTlQtTmZXaXEyemdSWGlrSmpzeTNjTEVMRktOQmNvS0NtS3ZWbmE5Z2dKV1ZmbERQZHBLWkI1cHJwWDgxRU5GbEktZUtoR01vSkRpWW1rUkVXcEtTclRoOGc4ZWZISUNDQ0FpRHdGbHVJVDA1bV9pSU1oS1pHR3VRaG1qQmVTSk8wWjFmUlZCWW1jMmRIQk5UWDZGd2I2aHJ4ckR3anVLeUZRMFBMMnlIVzlPUi1oa1pIbjgxbndTZw?oc=5",
-     "r": "Pikiran-Rakyat.com"
     },
     {
      "t": "OUTLOOK INVESTASI KABUPATEN BANDUNG",
@@ -276,41 +276,41 @@
    "v": {
     "s": [
      0,
-     5,
+     4,
      0
     ],
     "w": [
-     6,
-     10,
+     7,
+     7,
      4
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
-     0,
      2,
      0,
      1,
      2,
+     1,
      1,
      0
     ],
     "g": [
-     0,
      2,
      0,
      0,
      1,
      1,
+     0,
      0
     ]
    }
@@ -358,42 +358,42 @@
    "v": {
     "s": [
      0,
-     1,
-     3
+     0,
+     2
     ],
     "w": [
      2,
-     24,
-     18
+     23,
+     19
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
      0,
-     0,
      1,
      0,
      0,
      0,
-     1
+     1,
+     0
     ],
     "g": [
-     1,
      1,
      2,
      1,
      4,
      5,
-     7
+     8,
+     0
     ]
    }
   },
@@ -407,57 +407,57 @@
    ],
    "h": [
     {
-     "t": "Jalur Nagreg Diwaspadai Macet Saat Nataru, 291 Personel Disiagakan - ANTARA News Jawa Barat",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0JDa0ZGMTZNMjNyRVdCT2duMFg2MVA0MWI4dnA4ZzRPeGJSQng4b0t0Nno4OG1pNVZyWVY4Vkt3LVJUS0w2dWMwZFNISzdvb1c3WFdNZ0FQRWRMQURLUjdNR3QxZlhTQzMtS2ZYUWk0c0U3UWpqRVdqRml6dHpwWWQwOHduNTYtaFZrV1h2Z2xRQmowaWY0LVNCR0JSeHh2V0d1bHlsSlI3QWJ40gGyAUFVX3lxTFBnT1hfNjhyVUdFZTVtZ18yeUs0cTFnUTJZOFJrM3QxRkNwSmU0U2dVRWlZajQyZnZyWXRvODE0MFRfMktqZk9zNjV6WVRVTm1RMHhncjFhZHFFbDhBOGEzSlgyNzYtSFBwVEpITWw0Q0ZvMzFGRmI4b2RCT2cxYXJoSkhNU3MxRmt4aVJQQ1BuLTBqdjRHN3pxRFZZcHRkZmt2WkpZRkpabmJpV3lITjlPQWc?oc=5",
-     "r": "ANTARA News Jawa Barat"
-    },
-    {
-     "t": "Genangan Air Sulit Surut jadi Alasan Utama Ratusan Bangli di Jalan PHH Mustofa Bandung Dibongkar - Tribunjabar.id",
+     "t": "Pemkab Bandung Perbaiki Irigasi Leuwi Kuya yang Sempat Jebol - Tribunjabar.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd0l5SHpsakowSS0yejBSVlprZ2Y1eHE4Vk5IOXlwb1ZOVUVsVnB6Y19nbm1JRzh6RGZ6NjA5SnZheElxMmQ4UjJKdUtZTmlzQm5STE9mcEtUV3dfZ1VDcGVONC1YZElLWG1OM1pVeHNwMlJaRTJZd3dWbWVMNWNoNEh6VWlHX0NBQ0E1eDhOa2NTN0tpamhQNjlJcFFtOHF1U2JLbUhHR1prcVVtVldlSU5wek8xWFlwd0RZSlNZQU5GMTdOWldJb1B3d3RPRlBHdkNTZWFOQm5WX002dUZxMA?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW1tVUtRajRlSk5zcVBQeTBVVEVIemszaENQVnVjRHNicmgwT2JoTjktdVlWNW5wRnhBekhkZGdISndmczhlOEtVMzZLT3lCZ2I2QmZxb3RtSXNDOTVuZmJDT0JnV0NCVmtmY1pybFdueHR6Z3d1V0NuOXJPaTN2bFZCSUNKNFcwS1BnQlVkeEFZWmlIeFJWMTRmRUhaeFN6bG11NzRha1NnZ1VQNWVMYg?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Atasi Banjir Tegalluar, Pemkab Bandung Normalisasi Parit Sawah - detikcom",
+     "t": "Wanti-wanti Kapolda Jabar untuk Korban Banjir Dayeuhkolot - detikcom",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjQzNTJjTUxWR1VTUGFFdnF3b1BPM0l2OERBQXRpYzN2ZWNMb0EzaUZjbGdKUUROcWhIS1JZN25GN1lEV2pXcUpiMTFjUkR2LUtSTTdsQ2JzSDYtaWVPcW9RQVdpMzFEeDZGOFdWOGpOY1RLYmZ3MXFPbUQtRWlSaGpJNGN3MjQ0aWlrcnV2S1hXeTc4T1VuTjlOTUtEMUMtZmN0c2p6QTNDZ9IBrwFBVV95cUxQWHVyOExUWC1xcVVUNlFQNGVYOTZ2Ulp1M0liYkF5VGkweDI5S20yYmJWbENBSXo2bjFqOW92NkhQZ3EwWTlCMHZWXzZvZ3hWcFNRTTdLSmN0NEs2SlhYbExwR3ZHM1pyUXFTMEozVGxETm01RkFQTFhlOWd6aHdVNEM2dFhFOUhEUTZ2cmppMC1Gak9QbGctOTZLczNzd2ZOcXFKakRvdUxqbHAxT29Z?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmpTQ0FreGlJbXVLRlN0c1ltTkx3VXhvRzBjTDFHcDBiQTdHa0dPeWk3Y3g5NXVTcHlzX1pQX0JSckVubUtyMDNPSTBBdURBaHdBeVI4Rjh3RnlXdF8yQUdfQ0dud0MxaWdiNlJVYm9TLWdtNU10X1g4NWlHbl93ZXctam9RNkRfcWFWVHA1QWQxNGV5XzZPcWpGOElfTnZVMUhwa9IBqgFBVV95cUxQWXN4X1dySHA1WXBtTHNpUzJNSDk2ckp4T29lNkVpbk5MSFlHUkJBWTVGTE9EYmVROWhfN0hDaHh6ekNsRzI0T1lzekxiOW01Vm1rNW1PdXNLY205OTZyZ0pMOHFDYk9FYjlVVEF6dHRWd0hoaHBhQTc3ZHd6WEdfQUNZdUhuQ25yZlRSZ1BkUXVqdVRpa1RUU1ZGZTlCTl9IaDlJVjlyYThWdw?oc=5",
      "r": "detikcom"
     },
     {
-     "t": "BANJIR SAPAN BANDUNG YANG KIAN MENGHAWATIRKAN",
+     "t": "Kapolda Jabar Tinjau Banjir Dayeuhkolot, Kabupaten Bandung, 53 Warga Mengungsi dan Bantuan Disalurkan - Jurnal Soreang",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=bxgMNYP_7ec",
-     "r": "YouTube INSAN RAHMAN"
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazFIQkloV1doc18wcXZCQk9BTjBxU1dFWjZyRDBNOXJpQXk4TVNQc215S25weTlnbkFBckxMZ3MzdHlncllfbTBDdGFRemgxMjNjY1ZyMExCLUh6bGFMWTJ0bE9xTmc4MEl6WlVIc0h1N1F3OGUxTjVWZC1BazJYMlpoZGJlSmhKTkdQM01nZ2xBWnhjUUc5Q2xaR19rWDhiWmg1ZDJWck5oaWRLSkxYUkNnVUhFNnpYWlc1Q09KLVVMM3UtRUhnLXhWbWljQVVJNVRrUGZlN25ya3J4MHdlSnN4SzdwN251cEE?oc=5",
+     "r": "Jurnal Soreang"
     },
     {
-     "t": "Banjir Tegalluar Jadi Perhatian, Pemkab Bandung Benahi Saluran Air hingga Sungai Cipamokolan*",
+     "t": "Gara-Gara Banjir, Pusat Kabupaten Bandung Pindah 2 Kali! #shorts",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=vIU0WzKczRM",
-     "r": "YouTube Persjava-TV"
+     "u": "https://www.youtube.com/watch?v=BbR0-9EriVQ",
+     "r": "YouTube vinar vox"
+    },
+    {
+     "t": "Banjir Kabupaten Bandung Seminggu Gak Surut Warga Mau Nyender Dimana #Shorts",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=kcnwMieX6EQ",
+     "r": "YouTube ND1977"
     }
    ],
    "v": {
     "s": [
-     3,
-     1,
-     12
+     2,
+     0,
+     13
     ],
     "w": [
      1,
-     6,
-     31
+     7,
+     33
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
      0,
@@ -465,17 +465,17 @@
      0,
      0,
      0,
-     0,
-     4
+     3,
+     0
     ],
     "g": [
      0,
      0,
      0,
      0,
-     0,
-     15,
-     28
+     12,
+     34,
+     0
     ]
    }
   },
@@ -522,42 +522,42 @@
    "v": {
     "s": [
      3,
-     8,
+     7,
      0
     ],
     "w": [
-     5,
-     15,
-     2
+     3,
+     8,
+     1
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
-     2,
      1,
      0,
      2,
      1,
      1,
-     1
+     1,
+     0
     ],
     "g": [
+     0,
+     0,
+     0,
+     0,
+     0,
      1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1
+     0
     ]
    }
   }

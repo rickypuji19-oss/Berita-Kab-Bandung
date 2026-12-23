@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:46:29.952818+07:00",
+ "updated": "2026-12-23T08:54:26.795826+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,11 +8,11 @@
  "portals": [
   [
    "RRI.co.id",
-   23
+   24
   ],
   [
    "Tribunjabar.id",
-   20
+   19
   ],
   [
    "Ayo Bandung",
@@ -20,11 +20,11 @@
   ],
   [
    "TemaNews",
-   16
+   15
   ],
   [
    "Kompas.com",
-   16
+   14
   ],
   [
    "jabarekspres.com",
@@ -40,6 +40,10 @@
   ],
   [
    "Pikiran Rakyat Koran",
+   6
+  ],
+  [
+   "ANTARA News Jawa Barat",
    5
   ],
   [
@@ -61,10 +65,6 @@
   [
    "Pikiran-Rakyat.com",
    4
-  ],
-  [
-   "detikcom",
-   4
   ]
  ],
  "topics": [
@@ -79,22 +79,22 @@
    ],
    "h": [
     {
-     "t": "Kurangi Risiko Banjir Tegalluar, KDS Dorong Pembenahan Saluran dan Pembangunan Polder - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnVJanQwUWw4VG1nenQ4dHR6N005bWx6M3pzMDZWTU9fVWY1WEtiRWNOQ0lnU1dtdWRqU2ZRYzFnZ1BUSHpycDRoQkZmX1dzSDlFZDYtTzh4R3ozNnM3LWhLcWF2OGt6cUxYanB6THJSVHVTUEJpUGRkdDA0NHhXdkF1TE5LZWVUSl8xQkpkMFA1Tk5pRmIzdklfTjlISThaTExhdWpOZmtvSm5t?oc=5",
-     "r": "TemaNews"
+     "t": "Pemkab Bandung Normalisasi Saluran Sawah di Tegalluar, Tiga Titik Aliran Diperluas ke Sungai Cipamokolan - Gerbang Patriot",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSHRUbEE1dnp2SzgxQXVmOTZmWS1CemlDblJZNVJXSWF3UVJuLXZRekY5dGlnVkpQQzhFT0pqamRJb0hZTnBDcUQwZ1BxbDk5eWI0dm5XcGJ4ckVjYmtoOWZXOFR4SnBiUTIycFVDelFubGRMcFZ1UTdqeG8wLUFkYkhsdXd6X21RVEhmeFhjRncwbjNYUk5aUE11OXFOMkhhMVRJV0N6TG9BaUJGVWRsQTFoVEJ4TEY4anNkeEZiYWs5OFNRSWdDbkJVWldETlhrU3RhQVlZS1JNUQ?oc=5",
+     "r": "Gerbang Patriot"
+    },
+    {
+     "t": "Jelang Nataru, Pemprov Jabar Perkuat Koordinasi Keamanan di 27 Kabupaten/Kota - Berita KBB",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUl1LUZlNExiLUxiSTFkdEliRmNVbUQtejF1a0VLVzZPZng4UW1ldElYaDRVcHRpRTVUOElsMEtWVzVUNGhLVlVBY0hVQUFSUzJxWmZrbnFzQzRDTVhCQ3JSdUdSVXlNN1hKYWJtblFYNDJNU1c5WXhXR0Z4VWZ2MGRNcU9ubWkzMWRpamUzcC1UdkU1cXNMOWFMN0ZiOTlsLWxHMUVheGRCaTM2UmFzYl9wS0lEa24tT19SbkZ3azg2WHo1WkVLa0o5cS1yWEhuSXQw?oc=5",
+     "r": "Berita KBB"
     },
     {
      "t": "Muscab Gapensi Ke XIIII, Kab Bandung Bahas Peluang Pengusaha Lokal Dilibatkan Dalam Pembangunan Insprastuktur - Antarwaktu.com",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR21vTC1wUUxxY1djQlZQY0J6NXJERWdaSmdrNHg1RjIzdlAtbGVOZW9jbFlaRFkxYTFrZy16WWtURlRmZUowY0d0NUNEWHVCWU4tRi10UXlUMjdhU0E5NDZFYk9ibm1sRE5JalFFQVV3VTl1YXdzUXEyVW5vN3o2cUxscm56RkQ4dFotLVlQd0FHV2IyUnJJQ0h4MkpxQmd4RmRxNGlIT0FJMW5SSnFtY1ZsZFBqTkJvcWJ3eml0alBBcXA5OGFtTW1VemZpeTV1UlFZaVpEODJ3SmM?oc=5",
      "r": "Antarwaktu.com"
-    },
-    {
-     "t": "Sinergi Penanganan Bencana: Bupati Bandung Tinjau Lokasi Longsor di Desa Kutawaringin - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXk4NExERkI0bmRJczZidWxqRTM1d3VQTEYxUEdtMjVyRXRwU3JjeVV5Z1AtUHFoc2N6UGRKTGQzWGZNS1NUVzRCRFd5RktmeHRiRmc5VmdsdjgxQmJhOG9mY0F4TXQxZGxtZFlHVXlrbklBUDdXZ2F2eG9KYW9GSE9TLU9tYXJVWnhBUXBrQkZuZ3hEbTVFSFI4Z3A0Wk16N09XdkR3OXZaQ2N6?oc=5",
-     "r": "TemaNews"
     },
     {
      "t": "50 Meter Tembok Selokan Roboh di Kutawaringin! Bupati Bandung Dorong Pengecoran Permanen #Shorts",
@@ -116,9 +116,9 @@
      4
     ],
     "w": [
-     11,
+     10,
      23,
-     12
+     11
     ]
    },
    "trend": {
@@ -136,7 +136,7 @@
      1,
      0,
      0,
-     3,
+     2,
      8,
      0
     ],
@@ -147,7 +147,7 @@
      1,
      4,
      9,
-     1
+     0
     ]
    }
   },
@@ -161,6 +161,12 @@
    ],
    "h": [
     {
+     "t": "NasDem Kabupaten Bandung Siapkan Mesin Partai hingga TPS - Partai NasDem",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXFsY19QRHMzX3BNNHR4WGg2WEw1b2ppMkxVLXkyS1dSZG9nVEI2VUMyNEJUcFJOd1MtX1pPbjV5dE5xYmc0OHVNZVVQTXBIalVzVnRQWUctTzNFZnlKV3VxZnFIdFBSQ3pIVDZEYW85UktBUXQ0MDZuQ0dfd2lmZnR1MXpqbHRmTDFBNkhyaGNCMWxmalZF?oc=5",
+     "r": "Partai NasDem"
+    },
+    {
      "t": "Hailuki Ingatkan Wisatawan Jangan Jadi Korban Getok Harga dan Premanisme Saat Libur Nataru di Kabupaten Bandung - Koran Gala - Koran Gala",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUTNQT3llLW45aWtTM24tcHFqMk1QY2tCb1k0Y1IwV29BbGhDZWVxMjluTGhQSnBpLWl4WThaeDV1a05yZld1ZGhkNmk1OWRBQ29IMmdMckROZ19mWnA2dnhZYWdaSHgzczJoSV9UeVBlTzNpVzF3RWx5dnBmV01meXNZQXpkamhBbzBHYVNyUGE5ajRfalJrNkw0NkRSTi1Mdm5nU1BYaHBTZXJKRWRsOWt0MFV1RjhVanBsYkhpNFlvU3k3alZkMmJuNEFCYU1xaUxaZzBza3NPaTVqRHROYkxwcURoaWNqdXfSAe8BQVVfeXFMT2ZBM2ZDb3MtNndEcG45cHh3VU9BelZyUHRZMUhBSE1FSXUwYkM4eGRySnhIRkozNU42Z0FrWkhsWkRDc2FjY0FvRVg2TDlmcXNSRVdiYjEwaHd3ZWhIWk5jbUNqZnZRUU96dXYzRkhFcHRObmt5eTFQUFBac0pXRjFVMFZjQjVXaXBkTUhXTUtYWnVsQWFlV1V4MmIzVzFzSFFYQ04xNTdPdkRnRFFXamk2LUNjNFBqclI3OGN0dmdZaTFVWVhGS3JEdmRkSmUwU3JBcVpDVzFJV3d5dUExRXhzelhiT2hORzFnV3MwWWc?oc=5",
@@ -171,12 +177,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDRlNFNPYVNkR3g3X3RGWjNlS1FyUVFZX09BMlpZZDJYclZrY1FOcW1Dc0l1LWZhcXNPczQtQndfTUstdWlYUkUySUJFVGhDOGpoS3Nsd3pDeWpnOFFwVUZkYjQxU3BSRWlleHcwdndTTTRDXzFxcC1vX1RmWnhSZXpoaGh2MWdFMXB1S3czTVlxajJCdmVlbTdXUUhEbWttVTVYNlJqVW82S1BKZVRXZzlPSmR3bEQ5bFE?oc=5",
      "r": "Bale Bandung"
-    },
-    {
-     "t": "Akhiri Hailuki Soroti Praktik Getok Harga - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ckZMVHlmcktKeERUWmhCMkJIaGxReUFUQTBDR3lMSnFXMW55MVVUeXppRElXU2YwYlBWNlFfSEs3TkdheDFaZ0UzNlNtQXAxdW5EZWVpNk15djJaX0pSNHkzTi1QVHdJSmkwM2pvREhBTUU?oc=5",
-     "r": "TemaNews"
     },
     {
      "t": "Hari Ini Jln Dayeuhkolot Kab Bandung Masih Banjir........Ganti Bupati & DPRD nya !!!",
@@ -198,9 +198,9 @@
      1
     ],
     "w": [
-     7,
-     28,
-     6
+     8,
+     30,
+     5
     ]
    },
    "trend": {
@@ -216,14 +216,14 @@
     "p": [
      0,
      3,
-     1,
+     2,
      1,
      2,
      1,
      0
     ],
     "g": [
-     1,
+     0,
      1,
      1,
      0,
@@ -250,8 +250,8 @@
     },
     {
      "t": "Petani Diminta Tak Khawatir Hadapi Musim Tanam 2027, Stok Pupuk di Bandung Raya Tembus Ribuan Ton - Pikiran-Rakyat.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT3BrZzRmSHBnM1lEQjI3ei02MTNzeHlGX3Q5YzN0eHRlV21FNXZISklGZUxFOERoTlQtTmZXaXEyemdSWGlrSmpzeTNjTEVMRktOQmNvS0NtS3ZWbmE5Z2dKV1ZmbERQZHBLWkI1cHJwWDgxRU5GbEktZUtoR01vSkRpWW1rUkVXcEtTclRoOGc4ZWZISUNDQ0FpRHdGbHVJVDA1bV9pSU1oS1pHR3VRaG1qQmVTSk8wWjFmUlZCWW1jMmRIQk5UWDZGd2I2aHJ4ckR3anVLeUZRMFBMMnlIVzlPUi1oa1pIbjgxbndTZw?oc=5",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd0IzLW1PaFd5MnY2WVQyU2ZjbWZjTUtzS3p3X0ZpLU1Od2NjdEktdGtMb0JpejBnejFxWWQ4MmZZTFNUek0ybXdhTlA4RjNSWk5SdS1uRGFkYjN0NEUwelRlNlY3X25SZkRCRDRsRFRRX2syMWVBa21GcE5NLUdES1lBTG5hYmx6VllwMm9XWVdEMFVoeWtOSXpXb0FicllsOXRkWDFZNHE1SEYtZTNyRzlmLXJ5ZkVncXB1YnQxRE1NTmhGZGx6QUNPTzZtanhLVmJPUlpTZ0FfelZHVnhmMWFmaw?oc=5",
      "r": "Pikiran-Rakyat.com"
     },
     {
@@ -280,8 +280,8 @@
      0
     ],
     "w": [
-     7,
-     13,
+     8,
+     12,
      4
     ]
    },
@@ -301,7 +301,7 @@
      0,
      1,
      3,
-     1,
+     2,
      0
     ],
     "g": [
@@ -325,6 +325,12 @@
    ],
    "h": [
     {
+     "t": "Polresta Bandung Siapkan 18 Pospam Nataru, Fokus Wisata Ciwidey - ANTARA News Jawa Barat",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3hoWklPTjdtRldNMjRJTTVRajd0THRaWEI3RkJEY0ZoUFFUbGFMWUt3NFJoVGFPY3ZxLUN2QUQ0SmZhLUhYU0lNaFAyY29rU1BMMV9DWTVOd0ZrMHdCSnNWY2ZLQ1ZRRzhQaU5vV2ppZjNOd1o4UlVpZFpRSnhudkx4ZVlhSUw4SlpEaUVtQkhOdHl2RzRTWFhpb3hMVWJHQ0NvdjR4T1bSAa4BQVVfeXFMUEJqZU1BNUQxTUhVNGp4RXQ1ck80VWY1RUFIVEFqaHJHSlpGUFdsOXhlbFpHUkllS1QtR1RGTm5mSV9MVDBwR3dGbE5GVjNrSE9wbDFGd0ROUlBJOV93cHk3endTaG1GX1ViRGxLRWF1R29zSmU3ZUVYLUJxT3JmeW0zQWdIMGlEUWpVSm1VaGZWeGstT0loSXVCbUhacjhieEpSNkJXRVQ0Z0NpTlp3?oc=5",
+     "r": "ANTARA News Jawa Barat"
+    },
+    {
      "t": "Kapolresta Bandung siapkan 18 pos untuk tindak pungli di wisata - Tribunjabar.id",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDAzN2dDN0RSNUZ2MnkwdEdXblF0V3FHenhncVdlU0hwTHNFZHRoMVluWEVmSURiNWRqdFRCQmk3VkViWEtRY0JHMjF6QmVON1ludFNQbWlFcllKZkpKU3poZjFXLTZLQ3BMME03R2s4SUZpR0s5ckgzYUwyanVWaTh6aURGTnRKWkpLdkF1eURJdTYyalBreFZFU0VBVUhMMnQ4eUhXUW1rZEZ2QTZSOEhTNm4?oc=5",
@@ -334,12 +340,6 @@
      "t": "Siaga Nataru 2026, Polresta Bandung Dirikan 18 Pos dan Terjunkan Tim Urai di Jalur Wisata serta Titik Banjir - Ayo Bandung - Ayo Bandung",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGVtanN5Sk1idDBwMVh6bnZSZV8zVGFJUmVldlhnZmc3RWs4SUpqLWwxRllKTmpaMHdtU3Bla1ptUWlubVoyVzZENG5yaXRzSzdhMHcteGNVXzRqbHE5RGlqa0ZMUExUaUtXV0NxaWF3anlJUURESnZ5aGZfYXkwU2Y5VjQ1RXRpdUVhSUdWZW9GTjExX2N1d1ZhZnRyUW9XWVV4OHpQc0szbjlUZ2hpTXR3cWZHMG1xVW1yTFBsMS1vYmlWRWJjTFRUQ2l4RlF6T1RkYjVUQzdIN1o5S0xjTjdnRnprajBFRUxtU0RvY9IB9AFBVV95cUxPQjlpb1VSU3JEdEl0YjQ3eXc1eDZ6SGdTTEpEU0loRDBzY2FOYXNaYjlGdXFZVWoxZ2U3eUsteXg5c2trb3dySE5TU3A1LTFfMGw5OVFpaGdvTFg0Q2J6cGhCQ1NVajJ2S0c2WnNseDF6SWVTQ0JHZUVrcmpFb3FhWW1wTTJJSGJVM2QyaTRmYTFMV09FbWJ4R2Znb3NaUVZ4RUw1cVlPUFJUd3dXS2VXVVJ4czRoQXBrVVIxVmZ1TjRjOTZXSGEyQ1BrUFZYbzlzT3ZPdTdGaEVzd19YeTFSOG5sMjRBOXdDVlZjX0xkTW1YTEoz?oc=5",
-     "r": "Ayo Bandung"
-    },
-    {
-     "t": "Bakal Jadi Monumen, 3.000 Knalpot Brong Disita dan 20.000 Lebih Miras Dimusnahkan Polresta Bandung Jelang Nataru - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRUZ6bnVERnJUWXJzRnhQbk83eWZXR3N2c1hGRFc4bTRhSUwxQWZWVXZxdnJndlpseGpQbFloOUM0SXJabXJkeDdoMk1OWTRrUUppZUZ6U0hzLTRHYThidUQtSXhOa3FXTmxGak1OREdNRTNGVWhTU3UzS3VJRXpFX3dlRkNudzZPbzZNYjBaRkFCdFpla0tSOTVLZy0walY3TDltalFVTUZpUmF2QWJEVGVjMV8yaG1kM2lRRjJMS20wSl9LSDZCYnZDZ0Z2bjFvTEE0QmFLdkN0dG01dmFNWFpVSS1BN3Yzb2llbl8xTHdDQdIB9wFBVV95cUxPeE8xWkdQT3lXMkNNR0F3QUhQektqOFgyT20xWnZjUmdyVE54UEg4c2tYX185d2g4ay1jbHVLeVhTOTBrOHdUTjBNODlHSVZaREJSdFdnbGtydWEyZkRpMEdVcDNuUWUyYWdCcHR2YjNFTEk1bVFoMTdfYUNfRDNXU1NZLVc1aFlvZnpDUU1VbE5JQW9MclU0MlJ4SU5EZWQ1Mm9tOGc5NlJuMGxESVp2N1VscDRIVjkxQkFXT2NDU3VlVVpfVUE3MlBkdXhTNi1wT21SZ3hyN0tkdEFicUdoUlE2NHpxajRPTWVDNVF3TGw5ckVWanJB?oc=5",
      "r": "Ayo Bandung"
     },
     {
@@ -407,22 +407,22 @@
    ],
    "h": [
     {
+     "t": "Kang Cucun Temui Warga Terdampak Banjir di Solokanjeruk dan Rancaekek - TemaNews",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHNESllKQjV4WEYxcW1fcUk4M2RWR1habXdqbm9NekVHR1ZMWC0yaXBPVVh0V3RQU3hZUWN6QWZER0tyZEJOUVRVVUJaQV9HdDZlLTNYX2VKRnBXT2dLbTZwNks2TktHaVRKblhwUnpud2xjVHFVMU1NOEhUWWNoWnNvZ0ItV3dxS3U0WWdHdEtiTFR5SFlvbw?oc=5",
+     "r": "TemaNews"
+    },
+    {
+     "t": "Banjir Kabupaten Bandung Belum Surut Sepekan, Aktivitas Warga Kian Terhambat - Pikiran Rakyat Koran",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb092aVgtQ3JmZ2QzS21HdXFMZUpuVnhOYVNJLUx3WWVfZTgwdE03WGd5U2l4OXFqeUV2YXduRllyb3dSeEN4czRCSEN1OXMtcUJNYjc5ODQxVzZ2djlQM1ByclJmNzI3emFhYUFBZFlTUzEydHM1U01xaWNBcldvUGowVGZjcVkwUWIyNmNNRVFEVWN0MzRkQ2lUa25kNHJ6WUpSeVFmOXh6c3hNVVJKU0hMaThVWXN4VVNjYzNDb1ZRbklXUjZB?oc=5",
+     "r": "Pikiran Rakyat Koran"
+    },
+    {
      "t": "Banjir Rendam 7 Kecamatan di Kabupaten Bandung, Ratusan Warga Mengungsi - Radio PRFM",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE5wYWE2UmRPT2FUMmdER0Y2OXlWVnRjLWdHRk9jcXAtMXBzYTYxelZQdExiZlpOd3lJOVhGb2JhdHlIQm5BOXFXdzhOQ1MxeEJ3YVA3VkthUXhpVVB1UFo0czdHblN1UXZId0dRcXBRTFdjYjQ0REVtNlJTM09RSElrQTdBNWZ5cVRVUk4tV0NyRVpreVc4TldsN0p5NF9VaW5BWFU2T1p2dG5JM3dRU1hKSlhGTXNJTTVydGs2T2pKa1A5NG1TN0RkT2JpZw?oc=5",
      "r": "Radio PRFM"
-    },
-    {
-     "t": "Banjir Kabupaten Bandung: Fakta, Ikhtiar, dan Solusi Bersama - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMndhQ1I2dGVvZzhuemJsTG55UERzS0lSbXh6OFJCLXVxSWRFTnQzbUVPNjBXdFUzVlhXWWMzb1JnODdIZ0YwQ1N4a2dtYXdkV3Ftb3FBTXQ3VEd2bWI0cFV1aE1XQk12MEZSM0ZiWFUxUHgzSkNWV2JoSEFPdEdXZkptWWpzckdS?oc=5",
-     "r": "TemaNews"
-    },
-    {
-     "t": "Solusi Tangani Banjir di Desa Sukamanah Rancaekek: Pembangunan Polder Minta Dipercepat - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamhBYXdZZzl1OU9lQmQ3RTBzVkJiM1VVOFYxNWlmM3ExM2dIWWRrU09lUEIyR3g2ekwyd1VhckVEZXF1NzY4ZnJsTUdhVVlGSVJYalU1WmdwWEpibklkMHpjUmYtT05tUFVUcklNellZam8yQkw1Mkl6Qm9CS2VrLVNXb1U3djNub0JYb3NEcE5aaGNVRnRNUERXR2ZxOGRxMGhFa3FuWFE1WGtCVlE?oc=5",
-     "r": "TemaNews"
     },
     {
      "t": "Banjir Bojongsoang Bandung 1 Meter, 5.600 KK Terdampak #Shorts",
@@ -444,7 +444,7 @@
      13
     ],
     "w": [
-     1,
+     0,
      3,
      34
     ]
@@ -465,7 +465,7 @@
      0,
      0,
      0,
-     1,
+     0,
      0
     ],
     "g": [
@@ -473,9 +473,9 @@
      0,
      0,
      0,
-     19,
-     28,
-     0
+     18,
+     27,
+     2
     ]
    }
   },
@@ -507,27 +507,27 @@
      "r": "jabarekspres.com"
     },
     {
-     "t": "Yuk gabung di SMP MA Margahayu Bandung... Biaya terjangkau",
-     "s": "pos",
-     "u": "https://www.youtube.com/watch?v=FxHzsDzbBx0",
-     "r": "YouTube jhsdrama_bnt"
+     "t": "Dewi Sartika dan Sakola Istri: Sekolah Perempuan Pertama di Bandung (1904) #shorts",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=8LKHoVDOjvw",
+     "r": "YouTube Ruang Belajar Channel"
     },
     {
-     "t": "Anugerah Sawala Cendikia Dinas Pendidikan Kab. Bandung [Kategori Guru PAUD-Tingkatan Cendikia Muda] ",
+     "t": "KOMITMEN BERSAMA IMPLEMENTASI PROGRAM E-LEARNING ASN BERINTEGRITAS MELALUI LMS SIMALABAR",
      "s": "neu",
-     "u": "https://www.youtube.com/watch?v=bXXZxW7PjvY",
-     "r": "YouTube Fadillah Destiany"
+     "u": "https://www.youtube.com/watch?v=ObOK-KU5xAU",
+     "r": "YouTube DPMPTSP KABUPATEN BANDUNG"
     }
    ],
    "v": {
     "s": [
      2,
-     4,
+     6,
      0
     ],
     "w": [
-     4,
-     16,
+     3,
+     17,
      1
     ]
    },
@@ -542,7 +542,7 @@
      "Rab"
     ],
     "p": [
-     3,
+     2,
      1,
      0,
      1,

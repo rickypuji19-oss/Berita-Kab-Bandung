@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:57:30.056150+07:00",
+ "updated": "2026-12-25T04:50:04.414796+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -11,16 +11,16 @@
    29
   ],
   [
+   "RRI.co.id",
+   18
+  ],
+  [
    "TemaNews",
-   17
+   15
   ],
   [
    "Kompas.com",
-   17
-  ],
-  [
-   "RRI.co.id",
-   16
+   15
   ],
   [
    "Ayo Bandung",
@@ -43,27 +43,27 @@
    7
   ],
   [
-   "bandungraya.net",
-   6
-  ],
-  [
-   "Pemerintah Kabupaten Bandung",
-   5
-  ],
-  [
    "Pikiran-Rakyat.com",
    5
   ],
   [
+   "Teras Jabar",
+   4
+  ],
+  [
+   "bandungraya.net",
+   4
+  ],
+  [
    "Koran Gala",
-   5
+   4
   ],
   [
    "Galamedia News",
    3
   ],
   [
-   "Teras Jabar",
+   "Media Indonesia",
    3
   ]
  ],
@@ -79,22 +79,22 @@
    ],
    "h": [
     {
+     "t": "Bupati dan Wakil Bupati Bandung Kompak Tinjau Lokasi Banjir. - opininews.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUxjX1JzQ1NEZ0RZR0J4TTh6ZXUwRkZQNVRaZjF1TmNjcU1WbVZkLUN4bmRsTWFNN3IyYndjX2NYWFdad0tQTTF2T09rT3FpQkN5azNINzhKUFZjWnNEdVNxQmNnZVZtRnVsS3U5ZUpFU2lKZlFLZk5wMjV1WkVfVkNFRHdtWHlhMW5hVHdUNGNhMENUS0I5cEg2aGo1SkFwV0dsNEJuY0d1bkdqT3c?oc=5",
+     "r": "opininews.com"
+    },
+    {
+     "t": "Patroli Gabungan Forkopimcam Ciparay Sisir Wilayah Perbatasan, Jaga Keamanan Warga - Jurnal Soreang",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRXJrYlp1eVVGTk9MOUxpZ2hKbGdHOXM0VUc4eTZnQ2tLNGRaa3ZlZWlqbjd6bVI3eGlRbzF2Z2Q5Y0haRnJlNzJYWFZES0R3RW1qTHpQNjBkeGJRRVFrU1VGR2tOaWFqdjdISC15X3pjSlFfTW9GUmwzNkxBTW5SMWdhM1ZvSGd1akpiZ2VkTWpKQlE3Mm8zbG9iclRubk5JeFQyLTNNY0tQZ2E5SUYwRlpFR3JtcGNHTEVyZEhhOWU4dTZxWFhiTk1VMlYtVGNwc2c?oc=5",
+     "r": "Jurnal Soreang"
+    },
+    {
      "t": "Salurkan Bantuan dari Bupati Bandung: Camat Anjar Blusukan Temui Warga Terdampak Banjir - TemaNews",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkNTUFdsMDNSS0tEUGk2by0tcEk3bVpzeVZUOXJ1VTlyWjB0ZHpnN0MzRk5yd3BqZVFfVkZVSnJMMHBqRFl4QTN0WUdXU1ZQNjFmdjFtMzhueWhSNWF2S3FTOVBvVmxyS1pTVy1tMmxReWljTjI1bG9BMXhhYWp3SnNQTWg4NEQxYmtaaElZbzEzek1SQmhBVk9mRGt1WXJRMkhwQTdhWVkwV3JtcFJN?oc=5",
      "r": "TemaNews"
-    },
-    {
-     "t": "Kabupaten Bandung Bidik Transformasi Lingkungan dan Pertanian - RRI.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjZyQjQzN0VLc3ZzTmMyMndNVUV1dG1KbTVtVDFJdVBTWldNb0tiT3FuTDRVRC1mY05XTnVRN2JaZExVUzlXQmJsU1ZQTXFfWDdZMGVVX3EzUG9qUlpjWWpaZGEtcDZaYnBfbUhBazVGVUhsUllaMWlKSzJsNFU5QndzanF6MUFnd2tndUdHTWFwUUZrRllSb3ZYRURvQU9xdml0ZTMtaw?oc=5",
-     "r": "RRI.co.id"
-    },
-    {
-     "t": "Natal di Kabupaten Bandung Berlangsung Kondusif, Forkopimda Turun Langsung Pantau Ibadah - bandungraya.net",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnRkQTU0eXVmeVFuZm5aQ1J5Vk1BdEhUTFdPY3FtaWMzbDE0aFo5RE1VbXVvNTRGZzFadmQ5NzVTX0VjZGR2aGlyMEc0STlfeTdiYVo2MEpCdWpzQ1FZUWYzVDNMMExzRjVqb1JfXzNpajdMZXVKU250NTFhNGlYemh2Z2pwSmlSTVA4ZldzTW1zdTN2STRSU2c1ZTNIZHJaRjZ4NHJwNUN1RlNId0ZFNXY3LWFpOVZGMkhz?oc=5",
-     "r": "bandungraya.net"
     },
     {
      "t": "BUPATI BANDUNG RAIH STAR-CF 2026, TINGKATKAN PENDAPATAN DAERAH TANPA NAIKKAN TARIF PAJAK",
@@ -111,43 +111,43 @@
    ],
    "v": {
     "s": [
+     0,
      1,
-     1,
-     5
+     4
     ],
     "w": [
-     8,
-     15,
-     19
+     10,
+     13,
+     20
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
-     1,
      0,
      0,
      0,
      0,
-     4,
-     4
+     5,
+     5,
+     0
     ],
     "g": [
-     1,
      0,
      1,
      1,
      1,
-     9,
-     11
+     8,
+     12,
+     1
     ]
    }
   },
@@ -194,42 +194,42 @@
    "v": {
     "s": [
      1,
-     3,
+     2,
      4
     ],
     "w": [
-     10,
-     30,
-     7
+     8,
+     27,
+     6
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      2,
-     2,
      1,
      2,
      1,
      2,
-     1
+     1,
+     0
     ],
     "g": [
-     1,
      1,
      0,
      1,
      3,
      2,
-     3
+     3,
+     0
     ]
    }
   },
@@ -280,36 +280,36 @@
      0
     ],
     "w": [
-     8,
+     6,
      11,
-     3
+     2
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
-     2,
      0,
      0,
      2,
      1,
      1,
-     2
+     2,
+     0
     ],
     "g": [
-     1,
      0,
      0,
      1,
      1,
+     0,
      0,
      0
     ]
@@ -358,24 +358,24 @@
    "v": {
     "s": [
      0,
-     1,
+     0,
      2
     ],
     "w": [
      0,
      22,
-     19
+     18
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      0,
@@ -387,13 +387,13 @@
      0
     ],
     "g": [
-     0,
-     3,
+     2,
      1,
      3,
      5,
      7,
-     2
+     2,
+     0
     ]
    }
   },
@@ -441,41 +441,41 @@
     "s": [
      3,
      1,
-     13
+     12
     ],
     "w": [
      4,
      9,
-     33
+     32
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
      0,
      0,
      0,
      0,
-     0,
      1,
-     6
+     6,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
-     6,
-     19,
-     21
+     3,
+     20,
+     21,
+     0
     ]
    }
   },
@@ -526,29 +526,29 @@
      0
     ],
     "w": [
-     4,
-     7,
+     3,
+     6,
      0
     ]
    },
    "trend": {
     "d": [
-     "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
-     "Kam"
+     "Kam",
+     "Jum"
     ],
     "p": [
-     1,
      0,
      2,
      1,
      1,
      1,
-     1
+     1,
+     0
     ],
     "g": [
      0,

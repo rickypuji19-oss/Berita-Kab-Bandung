@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:45:11.752498+07:00",
+ "updated": "2026-12-24T09:07:18.695513+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -11,23 +11,23 @@
    28
   ],
   [
-   "RRI.co.id",
+   "Kompas.com",
    20
   ],
   [
-   "Kompas.com",
+   "RRI.co.id",
    19
   ],
   [
    "TemaNews",
-   16
-  ],
-  [
-   "Ayo Bandung",
-   10
+   15
   ],
   [
    "jabarekspres.com",
+   9
+  ],
+  [
+   "Ayo Bandung",
    9
   ],
   [
@@ -51,6 +51,10 @@
    5
   ],
   [
+   "Pikiran-Rakyat.com",
+   4
+  ],
+  [
    "bandungraya.net",
    4
   ],
@@ -61,10 +65,6 @@
   [
    "digo.id",
    4
-  ],
-  [
-   "Pikiran-Rakyat.com",
-   3
   ]
  ],
  "topics": [
@@ -79,6 +79,12 @@
    ],
    "h": [
     {
+     "t": "Irigasi Leuwi Kuya Bandung Jebol dan Longsor ke Permukiman Mulai Diperbaiki, Bakal Dicor Permanen - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcS04eW9VZ2kwWG9CZDF0TDJKRzJHLXptcU1EdFdFU1NUVkVSaVpCd0ZYZ1V0Q2FERkIyYWJId1g2YXdSOUVRMTVSbEh2RER4d0d0elY3M0NKZ2RwZlpXOGZKYW9YSFhfZWFZYVNNbXZCWGdjNTdpWklEUkdIak1kWVEzQWR6QzE4TkYydzNJemt6dkg2VEloZTBpd0FjYmkxNGwwenE1X2xpV3g4WTI1N01weFVMbW9sd28teFl5NjJNYjNHUWNYRll6eWd2TzM5QjgxcUQ1b01LU1dEUXVoaFl5WDdiZw?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
      "t": "Bupati dan Wakil Bupati Bandung Kompak Tinjau Lokasi Banjir. - opininews.com",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUxjX1JzQ1NEZ0RZR0J4TTh6ZXUwRkZQNVRaZjF1TmNjcU1WbVZkLUN4bmRsTWFNN3IyYndjX2NYWFdad0tQTTF2T09rT3FpQkN5azNINzhKUFZjWnNEdVNxQmNnZVZtRnVsS3U5ZUpFU2lKZlFLZk5wMjV1WkVfVkNFRHdtWHlhMW5hVHdUNGNhMENUS0I5cEg2aGo1SkFwV0dsNEJuY0d1bkdqT3c?oc=5",
@@ -89,12 +95,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW1tVUtRajRlSk5zcVBQeTBVVEVIemszaENQVnVjRHNicmgwT2JoTjktdVlWNW5wRnhBekhkZGdISndmczhlOEtVMzZLT3lCZ2I2QmZxb3RtSXNDOTVuZmJDT0JnV0NCVmtmY1pybFdueHR6Z3d1V0NuOXJPaTN2bFZCSUNKNFcwS1BnQlVkeEFZWmlIeFJWMTRmRUhaeFN6bG11NzRha1NnZ1VQNWVMYg?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Tinjau Banjir Dayeuhkolot Bandung, Kapolda Jabar Temui Warga Terdampak Banjir - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZWxuaEItWVRtbHZHTXJYUEU0Slpmb0pkX0VaVFdyc2xDZVdBWDZKRmxIeTl4cEdCREZDMmN3WjgyMkxxdy1SLUE1UmxEUkpKRkFkd2FoUEphd2d5Z25iYTFKeUJ3bnRyV3J1OFhvTkR6dlhHQ3lmdUZ3X19XVFNYdkZGVXV6SnVCSDdaTy1HdXNHOGpzYzZuQkpFXzdVWDQyUXc?oc=5",
-     "r": "TemaNews"
     },
     {
      "t": "BUPATI BANDUNG RAIH STAR-CF 2026, TINGKATKAN PENDAPATAN DAERAH TANPA NAIKKAN TARIF PAJAK",
@@ -117,8 +117,8 @@
     ],
     "w": [
      10,
-     15,
-     16
+     13,
+     17
     ]
    },
    "trend": {
@@ -147,7 +147,7 @@
      1,
      6,
      11,
-     1
+     2
     ]
    }
   },
@@ -198,7 +198,7 @@
      2
     ],
     "w": [
-     9,
+     8,
      30,
      6
     ]
@@ -214,7 +214,7 @@
      "Kam"
     ],
     "p": [
-     2,
+     1,
      2,
      1,
      2,
@@ -276,12 +276,12 @@
    "v": {
     "s": [
      0,
-     4,
+     3,
      0
     ],
     "w": [
      7,
-     7,
+     8,
      4
     ]
    },
@@ -364,7 +364,7 @@
     "w": [
      2,
      23,
-     19
+     18
     ]
    },
    "trend": {
@@ -387,7 +387,7 @@
      0
     ],
     "g": [
-     1,
+     0,
      2,
      1,
      4,
@@ -407,46 +407,46 @@
    ],
    "h": [
     {
+     "t": "Irigasi Leuwi Kuya Bandung Jebol dan Longsor ke Permukiman Mulai Diperbaiki, Bakal Dicor Permanen - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcS04eW9VZ2kwWG9CZDF0TDJKRzJHLXptcU1EdFdFU1NUVkVSaVpCd0ZYZ1V0Q2FERkIyYWJId1g2YXdSOUVRMTVSbEh2RER4d0d0elY3M0NKZ2RwZlpXOGZKYW9YSFhfZWFZYVNNbXZCWGdjNTdpWklEUkdIak1kWVEzQWR6QzE4TkYydzNJemt6dkg2VEloZTBpd0FjYmkxNGwwenE1X2xpV3g4WTI1N01weFVMbW9sd28teFl5NjJNYjNHUWNYRll6eWd2TzM5QjgxcUQ1b01LU1dEUXVoaFl5WDdiZw?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
+     "t": "Hadapi Potensi Banjir Nataru, Dedi Mulyadi Minta Mesin Penyedot Air Portabel Diperbanyak - Pikiran-Rakyat.com",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTUM5SWExNHktWEhrM1pyTTFKbld3b0pWRThZNWtSS09veHFOekd3QUtyNE9KY2xZZGRBYURvUHM4RFVIa05sVmFmSGJRM2dUT1BmeVFDUC1ZWno3LWdCREtIc3V1U0NjdXRTTDN0VTZQMmdHRmpqVU9uVXVweXZ3S0hXQVRLb1psWVNZczNyX0tnZkliUVJtazlVc3UtRjd5bW5Kal95ZVdNaEFQNm9NVmM0RXA2X29JRHo2T2FMcUVvTlRoV2tUOGpUT25PdFVMbFdR?oc=5",
+     "r": "Pikiran-Rakyat.com"
+    },
+    {
      "t": "Pemkab Bandung Perbaiki Irigasi Leuwi Kuya yang Sempat Jebol - Tribunjabar.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW1tVUtRajRlSk5zcVBQeTBVVEVIemszaENQVnVjRHNicmgwT2JoTjktdVlWNW5wRnhBekhkZGdISndmczhlOEtVMzZLT3lCZ2I2QmZxb3RtSXNDOTVuZmJDT0JnV0NCVmtmY1pybFdueHR6Z3d1V0NuOXJPaTN2bFZCSUNKNFcwS1BnQlVkeEFZWmlIeFJWMTRmRUhaeFN6bG11NzRha1NnZ1VQNWVMYg?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Wanti-wanti Kapolda Jabar untuk Korban Banjir Dayeuhkolot - detikcom",
+     "t": "Kenapa Bandung Banjir Terus? 🌧️ Sejarah Danau Bandung Purba",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmpTQ0FreGlJbXVLRlN0c1ltTkx3VXhvRzBjTDFHcDBiQTdHa0dPeWk3Y3g5NXVTcHlzX1pQX0JSckVubUtyMDNPSTBBdURBaHdBeVI4Rjh3RnlXdF8yQUdfQ0dud0MxaWdiNlJVYm9TLWdtNU10X1g4NWlHbl93ZXctam9RNkRfcWFWVHA1QWQxNGV5XzZPcWpGOElfTnZVMUhwa9IBqgFBVV95cUxQWXN4X1dySHA1WXBtTHNpUzJNSDk2ckp4T29lNkVpbk5MSFlHUkJBWTVGTE9EYmVROWhfN0hDaHh6ekNsRzI0T1lzekxiOW01Vm1rNW1PdXNLY205OTZyZ0pMOHFDYk9FYjlVVEF6dHRWd0hoaHBhQTc3ZHd6WEdfQUNZdUhuQ25yZlRSZ1BkUXVqdVRpa1RUU1ZGZTlCTl9IaDlJVjlyYThWdw?oc=5",
-     "r": "detikcom"
+     "u": "https://www.youtube.com/watch?v=boy5GtFW4Vs",
+     "r": "YouTube Lagi Rame"
     },
     {
-     "t": "Kapolda Jabar Tinjau Banjir Dayeuhkolot, Kabupaten Bandung, 53 Warga Mengungsi dan Bantuan Disalurkan - Jurnal Soreang",
+     "t": "BANJIR KEMBALI NAIK! Dayeuhkolot, Jembatan Cipurut & Cikarees Makin Parah, Banyak Kendaraan Mogok!",
      "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazFIQkloV1doc18wcXZCQk9BTjBxU1dFWjZyRDBNOXJpQXk4TVNQc215S25weTlnbkFBckxMZ3MzdHlncllfbTBDdGFRemgxMjNjY1ZyMExCLUh6bGFMWTJ0bE9xTmc4MEl6WlVIc0h1N1F3OGUxTjVWZC1BazJYMlpoZGJlSmhKTkdQM01nZ2xBWnhjUUc5Q2xaR19rWDhiWmg1ZDJWck5oaWRLSkxYUkNnVUhFNnpYWlc1Q09KLVVMM3UtRUhnLXhWbWljQVVJNVRrUGZlN25ya3J4MHdlSnN4SzdwN251cEE?oc=5",
-     "r": "Jurnal Soreang"
-    },
-    {
-     "t": "Gara-Gara Banjir, Pusat Kabupaten Bandung Pindah 2 Kali! #shorts",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=BbR0-9EriVQ",
-     "r": "YouTube vinar vox"
-    },
-    {
-     "t": "Banjir Kabupaten Bandung Seminggu Gak Surut Warga Mau Nyender Dimana #Shorts",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=kcnwMieX6EQ",
-     "r": "YouTube ND1977"
+     "u": "https://www.youtube.com/watch?v=fSEvtt9E-ig",
+     "r": "YouTube AZZAHRA VLOG"
     }
    ],
    "v": {
     "s": [
      2,
      0,
-     13
+     14
     ],
     "w": [
      1,
      7,
-     33
+     32
     ]
    },
    "trend": {
@@ -473,9 +473,9 @@
      0,
      0,
      0,
-     12,
+     10,
      34,
-     0
+     2
     ]
    }
   },
@@ -501,10 +501,10 @@
      "r": "RRI.co.id"
     },
     {
-     "t": "Dugaan Praktik Penjualan Sampul Rapor di SDN Sampora Terkuak, Rp60 Ribu per Siswa Dipersoalkan - Jayantara News",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRamg4UUVsT3p0SG1tSTFINUFaN0VYbFhJZnBFYzg2NDhCMTZfZUt4bEZNRFlpbjItXzZFVkJ6ZHZtdTdOWDJOTEtQUQ?oc=5",
-     "r": "Jayantara News"
+     "t": "Manis Sekarang, Bahaya Nanti: Saatnya Gerakan Sekolah Sehat Bebas Diabetes - jabarekspres.com",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblRjVE9xemdtU3JnaWhNUWljd3ZsMEpRV1JRSUhkMzJIODlTV0ItWlNGbDA1SzFKR21qU1VJdl8zRzUzcVFINXRhdHI0VHhvTGxfdklpV0ZVQW9MaHktV012b2xTWVRwVDBzUTFNQW1XYjJ5eVN5Vk5JcEFfai1wd2pwa1ZMc1dYYWhVSDZaNmxfMnA2aVItelVIOTgyN1BpZWVjZzRyMzVtNlg3MjB3N21BX0hZRlk?oc=5",
+     "r": "jabarekspres.com"
     },
     {
      "t": "Profil Kepala Sekolah | Imas Kusmawati, S.Pd. – Anugerah Sawala Cendekia Kab. Bandung 2026",
@@ -528,7 +528,7 @@
     "w": [
      3,
      8,
-     1
+     0
     ]
    },
    "trend": {
@@ -556,7 +556,7 @@
      0,
      0,
      0,
-     1,
+     0,
      0
     ]
    }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:57:57.866761+07:00",
+ "updated": "2026-12-26T04:49:32.665228+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,11 +8,11 @@
  "portals": [
   [
    "Tribunjabar.id",
-   30
+   33
   ],
   [
    "RRI.co.id",
-   21
+   19
   ],
   [
    "TemaNews",
@@ -23,7 +23,7 @@
    13
   ],
   [
-   "detikcom",
+   "jabarekspres.com",
    9
   ],
   [
@@ -31,39 +31,39 @@
    8
   ],
   [
+   "detikcom",
+   8
+  ],
+  [
    "Kompas.com",
    7
-  ],
-  [
-   "jabarekspres.com",
-   7
-  ],
-  [
-   "Jurnal Soreang",
-   6
   ],
   [
    "ANTARA News Jawa Barat",
    6
   ],
   [
+   "Jurnal Soreang",
+   5
+  ],
+  [
    "Galamedia News",
    5
+  ],
+  [
+   "Radar Bandung",
+   5
+  ],
+  [
+   "Teras Jabar",
+   4
   ],
   [
    "bandungraya.net",
    4
   ],
   [
-   "Radar Bandung",
-   4
-  ],
-  [
-   "Teras Jabar",
-   3
-  ],
-  [
-   "Media Indonesia",
+   "Pikiran-Rakyat.com",
    3
   ]
  ],
@@ -79,10 +79,10 @@
    ],
    "h": [
     {
-     "t": "Pantau Ibadah Natal, Bupati : Bentuk Dukungan Lintas Agama - RRI.co.id",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2h4NG1MTlY3ZWY2Ymo3WUR0NXRSbWpwUENmVkZDcm9hNEJMbkNMOTRaMWR4d3ZVd3dxNGQ1cjRESmNDeEozekJfdk11WEE4RlRhdS1Vck05aFpURmhjdnNKLXd0ekJTeHAwTHpDQVRJbHNsM1JYSWpmRzhHS1JOeEZvQVJNMXVXREt4enU1aXF4aFZjc0VvaHRqZE8?oc=5",
-     "r": "RRI.co.id"
+     "t": "Bupati Bandung dan Kapolres Ciptakan Malam Natal Aman. - opininews.com",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXplX2Q5V2xVLVVObGFaTmNuVFN6UUVkekpiWnVaU0xNUng0NGtoaXpyaUxuRzYydDdSZlJfV2txeTZPLUVOTGsxMkdPeDFqOHloc2JBYXhmRTdMVzlEeXBtZWE1SnRTc2hRRnpKMHZrbUxQaGd5UHN0Sm5HRzRyYndSM05JaWp6bXYzWklzekhPcE1KQXZyVGFCdUxPSVU?oc=5",
+     "r": "opininews.com"
     },
     {
      "t": "Didukung Kang Cucun, Kades Yogie Laksanakan Program Pentahelix yang Digagas Bupati Bandung - TemaNews",
@@ -116,38 +116,38 @@
      4
     ],
     "w": [
-     10,
-     13,
+     8,
+     15,
      23
     ]
    },
    "trend": {
     "d": [
-     "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
-     "Jum"
+     "Jum",
+     "Sab"
     ],
     "p": [
      0,
      0,
      0,
-     0,
-     2,
+     1,
      5,
-     3
+     2,
+     0
     ],
     "g": [
-     0,
      1,
      1,
      1,
      5,
-     13,
-     6
+     14,
+     5,
+     0
     ]
    }
   },
@@ -198,38 +198,38 @@
      4
     ],
     "w": [
-     8,
-     22,
+     7,
+     20,
      7
     ]
    },
    "trend": {
     "d": [
-     "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
-     "Jum"
+     "Jum",
+     "Sab"
     ],
     "p": [
      1,
-     1,
      2,
      1,
      2,
      1,
-     1
+     1,
+     0
     ],
     "g": [
-     0,
      0,
      1,
      3,
      2,
      4,
-     1
+     1,
+     0
     ]
    }
   },
@@ -249,16 +249,16 @@
      "r": "Portal Kudus"
     },
     {
+     "t": "Berita Keuangan Bandung: Tips, Investasi, dan Update Ekonomi Bandung - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UWnd0NEFwRjY5MVo3WGZhbjNXWkxER1MzaVJSTVdkTG1pY3JkNjF6QVNOR05YUzQ2NUNTRXBtTGV1RHZUUWNlQWdOclVRYm9GY0VhaWxlSmtYbDRtcUNyMWl5ZnA?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
      "t": "Kabupaten Bandung Bidik Transformasi Lingkungan dan Pertanian - RRI.co.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjZyQjQzN0VLc3ZzTmMyMndNVUV1dG1KbTVtVDFJdVBTWldNb0tiT3FuTDRVRC1mY05XTnVRN2JaZExVUzlXQmJsU1ZQTXFfWDdZMGVVX3EzUG9qUlpjWWpaZGEtcDZaYnBfbUhBazVGVUhsUllaMWlKSzJsNFU5QndzanF6MUFnd2tndUdHTWFwUUZrRllSb3ZYRURvQU9xdml0ZTMtaw?oc=5",
      "r": "RRI.co.id"
-    },
-    {
-     "t": "Cari Tempat Menginap di Pangalengan? Ini 10 Glamping Terbaik dengan Harga Mulai Rp450 Ribuan - Pikiran-Rakyat.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWUNFNnlrOE5obmVDM1MyWGpiNlZ2MlF1b2FSeHV3UUZZWDIwX21sRGhQdlZJQXdpSEVqVVBmZnB6c1B0WXpyelhtcTd2bWctRHI5aVVhNmpnenRZdC1wcll0Y1gxeUZXMXZpbkNIbXBUTVhwNjUzZ1NNUXhRbk5ZZTgxdkJIaVcydnpSNnpoSTZ1RUE1Nk9oVEFVZzEyRE0ta3g2Y28tZmN0Y0diR1d4TDZJdXRaUWpYdFFaWEFjaHVVaW5JampGUHE0Nm91ZjFhSEVwUnlXeFUtT1BhVlJUQUNEVjZacjk1YXlMYQ?oc=5",
-     "r": "Pikiran-Rakyat.com"
     },
     {
      "t": "Gerakan Ekonomi Desa | Budidaya Bunga Mas Bumdes  Desa Margamulya Kabupaten Bandung #trending ",
@@ -276,39 +276,39 @@
    "v": {
     "s": [
      0,
-     5,
+     4,
      0
     ],
     "w": [
      6,
-     11,
+     10,
      2
     ]
    },
    "trend": {
     "d": [
-     "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
-     "Jum"
+     "Jum",
+     "Sab"
     ],
     "p": [
      0,
-     0,
      2,
      2,
      0,
      2,
+     0,
      0
     ],
     "g": [
      0,
+     1,
+     1,
      0,
-     1,
-     1,
      0,
      0,
      0
@@ -343,39 +343,39 @@
      "r": "Radar Bandung"
     },
     {
+     "t": "Kapolresta Bandung Kombes Pol Dr. Tri Suhartanto, SH., MH., M.Si., Kumpul Bersama Warga Majalaya",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=L3xCwztnDkU",
+     "r": "YouTube Polsek Cangkuang Polresta Bandung"
+    },
+    {
      "t": "Dendam Uang Titipan dari Lapas — Ditikam Kujang di Alun-Alun",
      "s": "neg",
      "u": "https://www.youtube.com/watch?v=LLAsh1CQWc0",
      "r": "YouTube Berkas Kasus"
-    },
-    {
-     "t": "NETIZEN NGAMUK! Ayah di Bandung Diduga Bunuh Anak Gara-Gara Judol!",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=fbo7JNaTXv0",
-     "r": "YouTube Angkasa islamiyyah "
     }
    ],
    "v": {
     "s": [
      0,
-     0,
-     2
+     1,
+     1
     ],
     "w": [
      1,
      22,
-     18
+     17
     ]
    },
    "trend": {
     "d": [
-     "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
-     "Jum"
+     "Jum",
+     "Sab"
     ],
     "p": [
      0,
@@ -383,17 +383,17 @@
      0,
      0,
      0,
-     0,
-     1
+     1,
+     0
     ],
     "g": [
-     1,
      0,
      1,
      5,
      8,
      2,
-     3
+     2,
+     0
     ]
    }
   },
@@ -407,6 +407,12 @@
    ],
    "h": [
     {
+     "t": "Berita dan Informasi jalan moh toha Terkini dan Terbaru Hari Ini - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kN2hiNXVRUjJvejNMUkU3ZUdDa1RORzVHU3B0Zk1vNWRkZFdTOVY1c1BWWXNVaGhhRV9WbWl6SVdodlY2S1BVaWFNalFBM2F0VFBCSUNCWVY?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
      "t": "Tragedi Indekos Gedebage: Cekcok Tagihan Uang Kos Berujung Maut di Jalan Riung Bhakti - Ayo Bandung - Ayo Bandung",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGJXczRxOVZFeXFEMTJxTndLcGVma19IdlpCUFNkalNFeTlBb09Hb1daWjdXSVlPN1RyeXMxLV9NUzdvWHFrSlFjTGpDaXpPWTBkS3RESnFoSGFLRmJOc2pyU2labFlNaGNodmlONC1rYzFrZkZ0bjdmSWhseHEwVXh0MjF6b25HSlNVaUdNRkpWa0dHTS1MRFpTLUJ3Q0dlVmtQVk1mSmhRQjhQMGJ6aXA3WXZOZWNkN2NiaDJ6OFI4WV9XNS1JNmRVWUo1dzVP0gHWAUFVX3lxTE1iU01xeEFPUFJiUXlieFdsVmhLT0VUN2FEOVplbzVVblZGMzBvdDlpc0VtMURxMlh6OEVkS0VGTTdRS09BTUt4azFXTHpzUXg1S2NHTFJxUlgtZEhwUi1yUVdwUjlhT1FrR1hOZTk2alFGVXZhRXhyTW8xVnhfXzRqbmIzZmFZY04wd0pYSWUzX3J5cWhaX2FmQXBDbzNMbHl2aWg5TmJ5dEJjVXI5Q0dBVWpSUnZRU0hIM01hNS04alFvbExuUktwVENfeHY2M2JESmlPbHc?oc=5",
@@ -417,12 +423,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNW1hb0NqMHVnY0RJNERraVFRUHhnek9KXy1nU2liRTlHemxTa296bjJZRzl5dkc3UFA1bnRXN1h2WmtOZWJmR0J2TkpPTThzNkdhblllV2E0Z1h1bU5PTVRNZ1hwVjM2LW9kcEVXQndLakI5WW0xOG9kTmphaUFmbVQ2RDBGZllyVzFHV1F0dkgwb19GbnJBSE95dE9mZHZPWmVROGRndDI4VHA0SEVLaDdQcmYweDl3Q1ozQkI1Mll4WjhFRmFwSERR?oc=5",
      "r": "Jurnal Soreang"
-    },
-    {
-     "t": "Lahan Kritis di Jawa Barat Capai 980 Ribu Hektare, Banjir dan Longsor Terus Mengancam - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONkFNellKZWR3R0lveDJQWU1kd1g4Y1pXem5qNGY2a0hQNWJidWtHTkNuczVhenN5UjhQcnVTZ2ZoMDR0c2VsSGV6dVVQU1hlTEFIeERyQlR5d2U3c0h5dXZQZ19UUWFHZVI1V0R4R1FISVIyb2ZfU0pGMDBiLTJFUkk1UEFEZElnaVlFUnd0ZnQ2NUZQQWxKRndHYjNZVEplRFd0V29jcFVkc3h0eWlNdHN2V3ZHd0l0MUprZ2hvZjhOdkdEWnVXZk9JWVZrY1pa0gHWAUFVX3lxTE5YaDJkVDB3Sjc1V29mRnoyYUxTTkRONWZTRHVvbFluWU43andlclk2R2h2cHVrQnZKbng1SUI3aDhuWEpCQy1yOXZiS2RVMXdFSENRdl9ZYXdKamtLUGIwdmZ4cjQ5TzdqdkZadGRNMkowRXJzUHlTRkJNWW1Yc0NaU3BLSWxHbmJHMktSQnppeXRkajJuZ0ttbUxMWUNxMFB3TmVTb1BTYzMtR1BwVnc3YURnVUxMMzJtZ1lLb0hUMkxZcktvMGhHVXpVRExYdmdzNVlQeWc?oc=5",
-     "r": "Ayo Bandung"
     },
     {
      "t": "Sampah di Kabupaten Bandung",
@@ -439,43 +439,43 @@
    ],
    "v": {
     "s": [
-     3,
+     4,
      1,
-     13
+     12
     ],
     "w": [
-     4,
-     13,
+     5,
+     14,
      24
     ]
    },
    "trend": {
     "d": [
-     "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
-     "Jum"
+     "Jum",
+     "Sab"
     ],
     "p": [
      0,
      0,
      0,
-     0,
-     1,
+     2,
      4,
-     2
+     3,
+     0
     ],
     "g": [
      0,
      0,
      0,
-     0,
-     9,
-     13,
-     15
+     10,
+     12,
+     14,
+     0
     ]
    }
   },
@@ -522,32 +522,32 @@
    "v": {
     "s": [
      4,
-     7,
+     5,
      0
     ],
     "w": [
      2,
-     8,
+     6,
      0
     ]
    },
    "trend": {
     "d": [
-     "Sab",
      "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
-     "Jum"
+     "Jum",
+     "Sab"
     ],
     "p": [
-     0,
      2,
      1,
      1,
      0,
      2,
+     0,
      0
     ],
     "g": [

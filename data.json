@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:26:51.557894+07:00",
+ "updated": "2026-12-27T02:51:03.589409+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,7 +8,7 @@
  "portals": [
   [
    "Tribunjabar.id",
-   35
+   34
   ],
   [
    "TemaNews",
@@ -16,7 +16,7 @@
   ],
   [
    "RRI.co.id",
-   14
+   12
   ],
   [
    "Ayo Bandung",
@@ -32,11 +32,11 @@
   ],
   [
    "detikcom",
-   8
+   7
   ],
   [
    "opininews.com",
-   7
+   6
   ],
   [
    "Galamedia News",
@@ -59,11 +59,11 @@
    4
   ],
   [
-   "Jurnal Soreang",
+   "Fokus Satu",
    3
   ],
   [
-   "bandungraya.net",
+   "Jurnal Soreang",
    3
   ]
  ],
@@ -79,6 +79,12 @@
    ],
    "h": [
     {
+     "t": "Di Tengah TKD Dipangkas Rp. 1 Triliun, Kang DS Antar Kabupaten Bandung Panen Prestasi Nasional - opininews.com",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUEtQQU1fek5tMkFZYVlYbXFEakVwNTNvVDMya253Z2tKUWlsYXFUaVBxeFk0NVFkeVhVaGREelNxZS1MM2dxQl83eEJwYXNzTWljQkR1cTZjN3loZGtsVHBsSThaenYxUC02UmtXY2c1YTZNdUx0czAxWGlVM2hwUUpJZGxQZkxBdnQzaGhLMEktcXhGQ2lyV0Y0Nk5iRzdQZDhiR0hzeFpTc19mMXRrQVJESXpyaTd2M0JYLW9qcFF3VUthOFUwZXk2VEZuZmQxZlhF?oc=5",
+     "r": "opininews.com"
+    },
+    {
      "t": "Perayaan Natalan, Bupati Bandung Ajak Masyarakat Perkuat Kebersamaan - RRI.co.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0J0NEVJSzJHWDItR0FfN3llUlZXLUdvdEticjVqZ05waV9Fa25DeUwwWW4xU0VPTFdYVFFUNHluRzY4eE9aeHNxOWJ0V01Ed2hyX3hVVUFtMmF3dTJNUmlTcnFnVTYzTFFDQ01hVmk4UGR3SjNmeDZHWlBJaUhWSWNiNmN2dzdxazR0U19KdV96SWJkYTk3WmtxekxZemhEQi1VSmg2eEV1ekxr?oc=5",
@@ -91,29 +97,23 @@
      "r": "Bale Bandung"
     },
     {
-     "t": "Masjid Al Amanah Kabupaten Bandung Gelar Khitanan dan Kegiatan Sosial Berkala Bantu Keluarga Kurang Mampu - Kanalindonesia.com",
+     "t": "Baleendah, Ibu Kota yang Urung Disahkan | Sejarah Kabupaten Bandung, Tatar Pasundan",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTFlsTHBTc1czT25zM1Rod2I5U24zUjJ5WG1vMmRKRFhFRjFkOF9jTndKQWpwNnVsWEUzamhydGNrQXRoOVp1YjlOTEwwVzUzY3FScmNhd1o3ZzYzNGdQTUUwd0NYZHRXTHFJZ2hrRDdkNUxKQTludFFEcGx0YWNzN1pNeWVHWFlsUjN4N1Nnb2RxeHhyNm1POUprWUc0MllSVXZnV0M0OWhwVTB3WmY2RWVNTTM5eG1PYlIzaW1hQ2JqU3FYc2hsLTFQVHNjZkxObUdlb3k3cngxdFhW?oc=5",
-     "r": "Kanalindonesia.com"
+     "u": "https://www.youtube.com/watch?v=Lq5QDcaX4N4",
+     "r": "YouTube Reezpedia"
     },
     {
-     "t": "BUPATI BANDUNG RAIH STAR-CF 2026, TINGKATKAN PENDAPATAN DAERAH TANPA NAIKKAN TARIF PAJAK",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=LwUU_Al6j-g",
-     "r": "YouTube INDONESIA MEDIA"
-    },
-    {
-     "t": "Banjir Tegalluar Jadi Perhatian, Pemkab Bandung Benahi Saluran Air hingga Sungai Cipamokolan*",
+     "t": "Sekarang Jadi Apa? | Baleendah, Ibu Kota yang Urung Disahkan Part 5/5 #Shorts",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=vIU0WzKczRM",
-     "r": "YouTube Persjava-TV"
+     "u": "https://www.youtube.com/watch?v=UrPgCwvyFj4",
+     "r": "YouTube Reezpedia"
     }
    ],
    "v": {
     "s": [
-     0,
      1,
-     3
+     1,
+     4
     ],
     "w": [
      9,
@@ -123,31 +123,31 @@
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
-     0,
      0,
      0,
      1,
      4,
      2,
-     2
+     3,
+     0
     ],
     "g": [
-     0,
      1,
      1,
-     4,
+     3,
      14,
-     4,
-     1
+     5,
+     2,
+     0
     ]
    }
   },
@@ -194,42 +194,42 @@
    "v": {
     "s": [
      1,
-     2,
+     1,
      4
     ],
     "w": [
-     9,
-     21,
-     10
+     8,
+     18,
+     11
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
-     1,
      2,
      2,
      3,
      1,
      1,
+     0,
      0
     ],
     "g": [
-     0,
      2,
      3,
-     2,
+     3,
      4,
      1,
-     2
+     2,
+     0
     ]
    }
   },
@@ -243,16 +243,16 @@
    ],
    "h": [
     {
+     "t": "Di Tengah TKD Dipangkas Rp. 1 Triliun, Kang DS Antar Kabupaten Bandung Panen Prestasi Nasional - opininews.com",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUEtQQU1fek5tMkFZYVlYbXFEakVwNTNvVDMya253Z2tKUWlsYXFUaVBxeFk0NVFkeVhVaGREelNxZS1MM2dxQl83eEJwYXNzTWljQkR1cTZjN3loZGtsVHBsSThaenYxUC02UmtXY2c1YTZNdUx0czAxWGlVM2hwUUpJZGxQZkxBdnQzaGhLMEktcXhGQ2lyV0Y0Nk5iRzdQZDhiR0hzeFpTc19mMXRrQVJESXpyaTd2M0JYLW9qcFF3VUthOFUwZXk2VEZuZmQxZlhF?oc=5",
+     "r": "opininews.com"
+    },
+    {
      "t": "Harga Sembako di Kudus Melonjak Jelang Nataru? Ini Hasil Sidak Forkopimda dan Operasi Pasar Cabai! - Portal Kudus",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHRHR3N2YUhkMXlSQWg4U2FsX2x6YmRndEk4dkFER1FlcVhQbDYyb2Z3Y2xrc01scWZGaEpraHhpN1pDTW1Qemx2VFc4ZmtrMjJZbU5ncmZUNkh3MUljdzdMVlpEa0U2SHRMX3c3N1hmZVE5VFJFRk5HaXNVaVJfZGRSRnE5OTFRNUU1NGhNenVaalZyUHdUMDVtYS1peEstSG9MYzhpTENzaG5EcVItSUNYdFdWZVJhS3daWXdWa1Y5MnhtMEo5MFJvS1djRWw0UHBmVWhhS2Fya2wxMlUxd29GcHgyODhsb3VZ?oc=5",
      "r": "Portal Kudus"
-    },
-    {
-     "t": "Berita Keuangan Bandung: Tips, Investasi, dan Update Ekonomi Bandung - RRI.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UWnd0NEFwRjY5MVo3WGZhbjNXWkxER1MzaVJSTVdkTG1pY3JkNjF6QVNOR05YUzQ2NUNTRXBtTGV1RHZUUWNlQWdOclVRYm9GY0VhaWxlSmtYbDRtcUNyMWl5ZnA?oc=5",
-     "r": "RRI.co.id"
     },
     {
      "t": "Kabupaten Bandung Bidik Transformasi Lingkungan dan Pertanian - RRI.co.id",
@@ -280,34 +280,34 @@
      0
     ],
     "w": [
-     4,
-     9,
+     5,
+     6,
      2
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
-     0,
      2,
      0,
      0,
      2,
      0,
+     1,
      0
     ],
     "g": [
+     1,
+     1,
      0,
-     1,
-     1,
      0,
      0,
      0,
@@ -369,30 +369,30 @@
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
      0,
      0,
      0,
-     0,
      1,
+     0,
      0
     ],
     "g": [
-     0,
      1,
      4,
      8,
      2,
      3,
+     0,
      0
     ]
    }
@@ -425,57 +425,57 @@
      "r": "jabarekspres.com"
     },
     {
-     "t": "24 Desember 2026",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=c9iSfayuY6I",
-     "r": "YouTube UTV Televisi Indonesia"
+     "t": "Baleendah, Ibu Kota yang Urung Disahkan | Sejarah Kabupaten Bandung, Tatar Pasundan",
+     "s": "pos",
+     "u": "https://www.youtube.com/watch?v=Lq5QDcaX4N4",
+     "r": "YouTube Reezpedia"
     },
     {
-     "t": "Mengapa Pasar Dayeuhkolot Selalu Banjir? Ternyata Ini Penyebab Geografisnya! | Part 1",
+     "t": "SOLUSI BANJIR DI KABUPATEN BANDUNG PART 1 #dayeuhkolot #banjir #fyp",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=BQPpwiYCZqQ",
-     "r": "YouTube h2z"
+     "u": "https://www.youtube.com/watch?v=ONraJANqntI",
+     "r": "YouTube iki yeager"
     }
    ],
    "v": {
     "s": [
      1,
      2,
-     11
+     10
     ],
     "w": [
      3,
-     18,
-     23
+     19,
+     21
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
      0,
      0,
      0,
-     0,
      3,
+     0,
      1,
      0
     ],
     "g": [
      0,
      0,
-     0,
-     4,
+     2,
      10,
-     11,
-     9
+     9,
+     10,
+     0
     ]
    }
   },
@@ -521,34 +521,34 @@
    ],
    "v": {
     "s": [
+     2,
      5,
-     6,
      0
     ],
     "w": [
      3,
-     3,
+     2,
      0
     ]
    },
    "trend": {
     "d": [
-     "Min",
      "Sen",
      "Sel",
      "Rab",
      "Kam",
      "Jum",
-     "Sab"
+     "Sab",
+     "Min"
     ],
     "p": [
-     3,
      1,
      0,
      0,
      2,
      0,
-     2
+     2,
+     0
     ],
     "g": [
      0,

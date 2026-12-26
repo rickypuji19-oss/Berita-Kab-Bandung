@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:51:03.589409+07:00",
+ "updated": "2026-12-27T06:16:22.797999+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -12,11 +12,11 @@
   ],
   [
    "TemaNews",
-   17
+   16
   ],
   [
    "RRI.co.id",
-   12
+   13
   ],
   [
    "Ayo Bandung",
@@ -31,12 +31,12 @@
    8
   ],
   [
-   "detikcom",
+   "opininews.com",
    7
   ],
   [
-   "opininews.com",
-   6
+   "detikcom",
+   7
   ],
   [
    "Galamedia News",
@@ -117,8 +117,8 @@
     ],
     "w": [
      9,
-     15,
-     22
+     14,
+     23
     ]
    },
    "trend": {
@@ -144,7 +144,7 @@
      1,
      1,
      3,
-     14,
+     15,
      5,
      2,
      0
@@ -281,7 +281,7 @@
     ],
     "w": [
      5,
-     6,
+     5,
      2
     ]
    },
@@ -446,7 +446,7 @@
     "w": [
      3,
      19,
-     21
+     22
     ]
    },
    "trend": {
@@ -471,7 +471,7 @@
     "g": [
      0,
      0,
-     2,
+     3,
      10,
      9,
      10,
@@ -489,6 +489,12 @@
    ],
    "h": [
     {
+     "t": "Sepanjang 2026, BKPDM Perkuat Kurikulum hingga Penjaminan Mutu Pendidikan - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFJUcjZDLUpwT1JGQ1NpdkFhb2p0aXJRUVE4WlFBN21IeUM5OHd5ZHE3VlVVZ0xVdXhpUm9fVXVGdng1bkY2UFFRaVBxVTJhdmRfUnYwUHVIU19KOF8tamNlNTlTWFF6LXI5ekVuN3FuUnNzbklZV01jc1BjYmxZRDBYTlRfckFSaFJ5VktnYWlEZWhaUEdBdFdrYmVpelh6QWFfNlBNTWNmSk1JdjZsVF9xZzVOQQ?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
      "t": "KDS dan Ali Syakieb: Hampir 2 Tahun Memimpin, Apa Saja yang Berubah di Kabupaten Bandung? - Bale Bandung",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzJab0lCdThBaDVBYS1PM2xrWWM1TVhvR1djRHgtSlVlekx5SGxrcmhrZWtzMVQ0cFBibjRuLVk4UkZuUy1raWJ6VS1mcmQxTUVoMmctdXJFTzhUUFVleHF5ZnlNOHBDcGhaTmJtZzNxc3Z1c2E0ZWpWWFlHeVpsSnY0YXluSjhqX09PSXpmeWZ6c1hFYUpwZnI0MktyTEhkOWJ5M2J2VnJEYUtLUDd6VFdCX2NnZw?oc=5",
@@ -499,12 +505,6 @@
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaThlTGRJMG95ODV0NENPWnkwM0FEUFpGQkZXNVdoMlZ3Ukd6aV9zbGhteWVoaVZzTEFXb0tNTGJxRXNxb2JURXVUMXoyY1FzT0dMaTc3Q0Z2b3NuMEtFOXRoUlFYbDBfRHRsXzN2S0E2eVQyOXE0NGtnQ3NTLWRwYzA1WTM4am5FbG4zWkFfVllPNUk3WThRT2FtQ0p1bE90azRsM3A2R3hzUU9aMndvVTRCZTd4N1doWDN3bdIBxAFBVV95cUxNT3loVTFySXRiZzhBVjlQUXRCWnNJcy1pU05aRlhURzNPUElkNGlMY01UTUZLMDREOXctRjJ4dmpCMHNScXhlUW5Hc2pibzFSaE9oYkhRRUFzRGFpZGRDZmoyZmNpR0RTLW9jM3IyUnhBaWQ2YjllTmpXaG1rZ0xzQnVkMFYwU0RKeHhteGhHeUxpVEJEbks2UGI0RUJuYXBzVGJhSUxpNVBNSXkzR0s5OHNOTTNFaUd6NkNOeEZUTFZhcVpi?oc=5",
      "r": "Kumparan.com"
-    },
-    {
-     "t": "Berita dan Informasi apresiasi guru ngaji Terkini dan Terbaru Hari Ini - RRI.co.id",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tWjRZbjMtZW9JUGhPd294VGtFQU96RmZHVDJYcE8tcm8zZVpIeGtpaHRpQkd2Tkg0Y0laemQtbVNNT0JaMDJvNmVWMDJOYUozY25JSWlLeTdSUGYzZVBCag?oc=5",
-     "r": "RRI.co.id"
     },
     {
      "t": "Dewi Sartika: Membuka Sekolah Perempuan di Bandung 1904",
@@ -527,7 +527,7 @@
     ],
     "w": [
      3,
-     2,
+     3,
      0
     ]
    },

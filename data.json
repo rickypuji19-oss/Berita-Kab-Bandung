@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:13:31.432987+07:00",
+ "updated": "2026-12-28T04:44:58.001658+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,15 +8,15 @@
  "portals": [
   [
    "Tribunjabar.id",
-   29
-  ],
-  [
-   "RRI.co.id",
-   15
+   28
   ],
   [
    "TemaNews",
    14
+  ],
+  [
+   "RRI.co.id",
+   13
   ],
   [
    "Ayo Bandung",
@@ -32,6 +32,10 @@
   ],
   [
    "ANTARA News Jawa Barat",
+   6
+  ],
+  [
+   "Jurnal Soreang",
    5
   ],
   [
@@ -47,14 +51,6 @@
    4
   ],
   [
-   "Jurnal Soreang",
-   4
-  ],
-  [
-   "jabarekspres.com",
-   4
-  ],
-  [
    "Fokus Satu",
    3
   ],
@@ -64,6 +60,10 @@
   ],
   [
    "Bandung Berita",
+   3
+  ],
+  [
+   "jabarekspres.com",
    3
   ]
  ],
@@ -79,6 +79,12 @@
    ],
    "h": [
     {
+     "t": "Tangani Banjir di Tegalluar, Pemkab Bandung Normalisasi Tiga Saluran Parit Sawah Menuju Sungai Cipamokolan - Jurnal Soreang",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObGtxQi13NEd4bkl0dElvREl0Q0lMVFZUV1hsdkxmT2xjNUJnNWRoc29zblY0akdGU3B0bnBlc1BqMjZwdWRFNTRyRkZnck01T09IeFdBV25nSnluc21ZM3FqYVlkT1NXam1na3lUYXJIb2s2eEo2WVRwUGIxeGdwY09qaWE1a3RsTGhRYVA5S3R5aHQxX09CVEgzUmhjRlQ5aEEza2p5Y2ZNME5ZbTRMZ1o2c2RBNmlNMkxxYnBpWjNCRzNWV2QzcUY1MGFWTlpha184ZV9SbXlfbm1FWnBFR1A2OWtIbGJwSGRtMmNlbWh0Zw?oc=5",
+     "r": "Jurnal Soreang"
+    },
+    {
      "t": "DITUTUP SEMENTARA - Pemerintah Kabupaten Bandung",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWNfVmZXT1BGNmRRNVNkWENfMTI3ZjBtbmZMbHc3dmxRbEVpVVlTMzJZRy04MmxHaElUTE5TbGdPY01ZSVV4TDIzTm5XR05ad1BZa1lRejdWTURrVEdBcnNRc3d0MTlNSl9VRHJGN0U4cEE2dTI0OXB1ajlBbVY4Yw?oc=5",
@@ -88,12 +94,6 @@
      "t": "Pemkab Bandung Percepat Kolam Retensi 5 Hektar di Bojongsoang Lewat Hibah Lahan Pengusaha - Radio PRFM",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWmgxQnpieTNtMHFaQ2pWRmdKOUY3R2RYczhKUUEzWG5vTnhjSVZpVnBGMEM2S3lPcERIbHF5b2c1TFU3UVNiVmhhNUZpSU5CTE5BUzNmdnY5elpNNVVMVk9kWWoxdkttdHdzX01KVy1LRkJMY3pfaElkY3VXVjl4QXB4Ukh5bDVUTFRQVWNaQ1l6WGpzU0h6bG1ZM1ZzVWVBSFBtaEhqd0t3dVRycmw2WGU1dHZqcE5QcUNyRWs2ZnZPbFROc3pCLVVmM1Zack1wbUFiNUJGQkxwYzl1WDQtbk1XTFpfZFE?oc=5",
-     "r": "Radio PRFM"
-    },
-    {
-     "t": "Pemkab Bandung Targetkan Kolam Retensi 13,6 Hektare untuk Atasi Banjir di Tegalluar - Radio PRFM",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzBObjFPLVN2bm9yLU5TTmF0eHR0SGlHd2NLemN3em1VN0w5MllMQlBWUmlfSXJ6Q1VIb3VMcXBReFdzUUhDT1BIY3BpWEpyRTF0UFRMUlF6c2NKaXVjQ01zSm5VQzFwdDFKQkNQSzdxWDVSMUY2cHBWdWJ1eG5ab2xWdUdEd05fZmZTSDgtTlQwazA2VGdCRHY4c1lONHlUTTg1VU9nM0tMY2MxVDNaMGhqY1htWFNyQjdlakN1XzEyRUJnQkphQUtaMndIQmZKTExlNmxXMmc2MG8?oc=5",
      "r": "Radio PRFM"
     },
     {
@@ -116,9 +116,9 @@
      3
     ],
     "w": [
-     10,
+     9,
      14,
-     22
+     23
     ]
    },
    "trend": {
@@ -133,7 +133,7 @@
     ],
     "p": [
      0,
-     1,
+     0,
      3,
      2,
      4,
@@ -146,7 +146,7 @@
      15,
      5,
      2,
-     1,
+     2,
      0
     ]
    }
@@ -199,7 +199,7 @@
     ],
     "w": [
      9,
-     17,
+     18,
      9
     ]
    },
@@ -357,8 +357,8 @@
     ],
     "w": [
      1,
-     25,
-     12
+     24,
+     11
     ]
    },
    "trend": {
@@ -382,7 +382,7 @@
     ],
     "g": [
      0,
-     7,
+     6,
      2,
      3,
      0,
@@ -401,6 +401,12 @@
    ],
    "h": [
     {
+     "t": "Tangani Banjir di Tegalluar, Pemkab Bandung Normalisasi Tiga Saluran Parit Sawah Menuju Sungai Cipamokolan - Jurnal Soreang",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObGtxQi13NEd4bkl0dElvREl0Q0lMVFZUV1hsdkxmT2xjNUJnNWRoc29zblY0akdGU3B0bnBlc1BqMjZwdWRFNTRyRkZnck01T09IeFdBV25nSnluc21ZM3FqYVlkT1NXam1na3lUYXJIb2s2eEo2WVRwUGIxeGdwY09qaWE1a3RsTGhRYVA5S3R5aHQxX09CVEgzUmhjRlQ5aEEza2p5Y2ZNME5ZbTRMZ1o2c2RBNmlNMkxxYnBpWjNCRzNWV2QzcUY1MGFWTlpha184ZV9SbXlfbm1FWnBFR1A2OWtIbGJwSGRtMmNlbWh0Zw?oc=5",
+     "r": "Jurnal Soreang"
+    },
+    {
      "t": "Pemkab Bandung Targetkan Kolam Retensi 13,6 Hektare untuk Atasi Banjir di Tegalluar - Radio PRFM",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzBObjFPLVN2bm9yLU5TTmF0eHR0SGlHd2NLemN3em1VN0w5MllMQlBWUmlfSXJ6Q1VIb3VMcXBReFdzUUhDT1BIY3BpWEpyRTF0UFRMUlF6c2NKaXVjQ01zSm5VQzFwdDFKQkNQSzdxWDVSMUY2cHBWdWJ1eG5ab2xWdUdEd05fZmZTSDgtTlQwazA2VGdCRHY4c1lONHlUTTg1VU9nM0tMY2MxVDNaMGhqY1htWFNyQjdlakN1XzEyRUJnQkphQUtaMndIQmZKTExlNmxXMmc2MG8?oc=5",
@@ -411,12 +417,6 @@
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXY0UDZCVDVZbXVnd01aMFhkeENsVkRudFA1NkdLMThJVkxMVjZUdGJUa3JfOVJrdk5DOWRrbFdrVWgwSXczQzBqcUZKb1E2UW5XeWg2Wjk3TW9XaDdIMzNmLXRTWjdhNWpNN2pNekpmSGNCbDIzVWVKSzFCYm1IMzhMc0E5ZHVhR1NqbFdyUmlzSFRjajk4N0VUVHNZbWZaUjd1cVdjZ3lDSnk0VHJZRS1YV3M4MEMzSUE?oc=5",
      "r": "Satumedia.id"
-    },
-    {
-     "t": "Tugu Candi Bentar di Daerah Macet Pasteur dan Cijagra-Cikarees, Sekda Herman Jelaskan Konsepnya - Tribunjabar.id",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDFEejJ5UE10UTc0S3dZOERqcWI2TENOMGNTMUJvamgtOGczOEd2NjdqOU5Mc0NGVC1sNjE1RUQtSmNxQUktRTgzc3FKU1QyeWR0Y25Ra2VKc0NwWkx5c1I3czVmeEl0Q3lMWl9mVTd4NnQ3ektfbjlZdWRnQ1p3Rm1HZzFQZmhBSlpkTjNZbGtNM2Zob2M5R3NLZlJQeTd0N1gzMjlaejRmTmVpZEhkajQ2WHA5VWlrSEtDeHRjNF9NRUNCdmdaNWxJWjBMOTlKOVVmdlBXVlBHYXM3dkE?oc=5",
-     "r": "Tribunjabar.id"
     },
     {
      "t": "400 Hektare Sawah Terdampak! Kerugian Banjir Sukamanah Ditaksir Rp4 Miliar",
@@ -435,12 +435,12 @@
     "s": [
      1,
      1,
-     10
+     8
     ],
     "w": [
      3,
-     16,
-     19
+     15,
+     18
     ]
    },
    "trend": {
@@ -465,10 +465,10 @@
     "g": [
      0,
      0,
-     10,
+     8,
      2,
-     11,
-     6,
+     9,
+     7,
      0
     ]
    }
@@ -483,12 +483,6 @@
    ],
    "h": [
     {
-     "t": "Muaythai Jabar Awali Transformasi, Bukan Sekadar Pelantikan Pengurus - RRI.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDhJU3NVcVJJZTFQSm1KeElDcnhCZEhVY0Y2ZDFmUGVCTmdzOUxGelN3QVh4SFFPN004eUY5N1BMWEY4YU5lWmc1ZUxUcHJlZGxac21RX1pfYXhLYU9GQmRiRlRqZ3NDazg4VVZmbkJWellXbUg4MU5MYmJoNS1yaUY3dGRKYy1UY053eUVFSnVvcFBYRm1Qd0lEakVKTS1hUEhjWXRnbWxIdVVpX0E?oc=5",
-     "r": "RRI.co.id"
-    },
-    {
      "t": "Banjir Kepung RSUD Bedas Tegalluar, Petugas Medis Tetap Siaga Layani Pasien 24 Jam - Satumedia.id",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXY0UDZCVDVZbXVnd01aMFhkeENsVkRudFA1NkdLMThJVkxMVjZUdGJUa3JfOVJrdk5DOWRrbFdrVWgwSXczQzBqcUZKb1E2UW5XeWg2Wjk3TW9XaDdIMzNmLXRTWjdhNWpNN2pNekpmSGNCbDIzVWVKSzFCYm1IMzhMc0E5ZHVhR1NqbFdyUmlzSFRjajk4N0VUVHNZbWZaUjd1cVdjZ3lDSnk0VHJZRS1YV3M4MEMzSUE?oc=5",
@@ -499,6 +493,12 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYkRzdUdNcXdjMWZTbm13UEtiOXZpRkhjYWotREx6bm9GclRya21fam1Nc1JlMlVjcVdYUEFWVE5BeVZpbVdBZkt2MThabS01azA4VG1qOENjdzFaRlJ2eEhzT3lOWFBoUUM5VDM5MnFvSXVxeThadFBxZTlGVXRwa0FkcXhRRmFrQ3dLcUxpNlR2SUhyb19ZNHlaQk1rdkNZbnAtTWxmd3F6ajR0TThrUmJheEI2ZG1abnNrRUlTU3Q4Ukh2bjRUS0dhckthN2pKQ0xnQkNfeW1ncDg0WlE?oc=5",
      "r": "Tribunjabar.id"
+    },
+    {
+     "t": "KDS dan Ali Syakieb: Hampir 2 Tahun Memimpin, Apa Saja yang Berubah di Kabupaten Bandung? - Bale Bandung",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzJab0lCdThBaDVBYS1PM2xrWWM1TVhvR1djRHgtSlVlekx5SGxrcmhrZWtzMVQ0cFBibjRuLVk4UkZuUy1raWJ6VS1mcmQxTUVoMmctdXJFTzhUUFVleHF5ZnlNOHBDcGhaTmJtZzNxc3Z1c2E0ZWpWWFlHeVpsSnY0YXluSjhqX09PSXpmeWZ6c1hFYUpwZnI0MktyTEhkOWJ5M2J2VnJEYUtLUDd6VFdCX2NnZw?oc=5",
+     "r": "Bale Bandung"
     },
     {
      "t": "Sambutan Ketua FKPQ Kabupaten Bandung POSPQ 2026",
@@ -521,7 +521,7 @@
     ],
     "w": [
      4,
-     4,
+     3,
      1
     ]
    },

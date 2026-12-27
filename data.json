@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:16:22.797999+07:00",
+ "updated": "2026-12-27T10:40:55.688798+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,11 +8,11 @@
  "portals": [
   [
    "Tribunjabar.id",
-   34
+   32
   ],
   [
    "TemaNews",
-   16
+   17
   ],
   [
    "RRI.co.id",
@@ -20,23 +20,23 @@
   ],
   [
    "Ayo Bandung",
-   12
-  ],
-  [
-   "ANTARA News Jawa Barat",
-   8
+   10
   ],
   [
    "Kompas.com",
    8
   ],
   [
-   "opininews.com",
+   "ANTARA News Jawa Barat",
    7
   ],
   [
+   "opininews.com",
+   6
+  ],
+  [
    "detikcom",
-   7
+   6
   ],
   [
    "Galamedia News",
@@ -51,19 +51,19 @@
    4
   ],
   [
-   "Pikiran-Rakyat.com",
-   4
-  ],
-  [
-   "Radar Bandung",
-   4
-  ],
-  [
    "Fokus Satu",
    3
   ],
   [
    "Jurnal Soreang",
+   3
+  ],
+  [
+   "bandungraya.net",
+   3
+  ],
+  [
+   "Bandung Berita",
    3
   ]
  ],
@@ -116,9 +116,9 @@
      4
     ],
     "w": [
-     9,
+     10,
      14,
-     23
+     22
     ]
    },
    "trend": {
@@ -137,14 +137,14 @@
      1,
      4,
      2,
-     3,
+     4,
      0
     ],
     "g": [
      1,
      1,
      3,
-     15,
+     14,
      5,
      2,
      0
@@ -198,8 +198,8 @@
      4
     ],
     "w": [
-     8,
-     18,
+     7,
+     19,
      11
     ]
    },
@@ -214,7 +214,7 @@
      "Min"
     ],
     "p": [
-     2,
+     1,
      2,
      3,
      1,
@@ -280,9 +280,9 @@
      0
     ],
     "w": [
-     5,
-     5,
-     2
+     4,
+     6,
+     1
     ]
    },
    "trend": {
@@ -299,13 +299,13 @@
      2,
      0,
      0,
-     2,
+     1,
      0,
      1,
      0
     ],
     "g": [
-     1,
+     0,
      1,
      0,
      0,
@@ -358,13 +358,13 @@
    "v": {
     "s": [
      0,
-     3,
+     4,
      2
     ],
     "w": [
      1,
-     23,
-     16
+     21,
+     15
     ]
    },
    "trend": {
@@ -388,7 +388,7 @@
     ],
     "g": [
      1,
-     4,
+     3,
      8,
      2,
      3,
@@ -407,6 +407,12 @@
    ],
    "h": [
     {
+     "t": "Banjir Kepung RSUD Bedas Tegalluar, Petugas Medis Tetap Siaga Layani Pasien 24 Jam - Satumedia.id",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXY0UDZCVDVZbXVnd01aMFhkeENsVkRudFA1NkdLMThJVkxMVjZUdGJUa3JfOVJrdk5DOWRrbFdrVWgwSXczQzBqcUZKb1E2UW5XeWg2Wjk3TW9XaDdIMzNmLXRTWjdhNWpNN2pNekpmSGNCbDIzVWVKSzFCYm1IMzhMc0E5ZHVhR1NqbFdyUmlzSFRjajk4N0VUVHNZbWZaUjd1cVdjZ3lDSnk0VHJZRS1YV3M4MEMzSUE?oc=5",
+     "r": "Satumedia.id"
+    },
+    {
      "t": "Tugu Candi Bentar di Daerah Macet Pasteur dan Cijagra-Cikarees, Sekda Herman Jelaskan Konsepnya - Tribunjabar.id",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDFEejJ5UE10UTc0S3dZOERqcWI2TENOMGNTMUJvamgtOGczOEd2NjdqOU5Mc0NGVC1sNjE1RUQtSmNxQUktRTgzc3FKU1QyeWR0Y25Ra2VKc0NwWkx5c1I3czVmeEl0Q3lMWl9mVTd4NnQ3ektfbjlZdWRnQ1p3Rm1HZzFQZmhBSlpkTjNZbGtNM2Zob2M5R3NLZlJQeTd0N1gzMjlaejRmTmVpZEhkajQ2WHA5VWlrSEtDeHRjNF9NRUNCdmdaNWxJWjBMOTlKOVVmdlBXVlBHYXM3dkE?oc=5",
@@ -419,34 +425,28 @@
      "r": "Pikiran-Rakyat.com"
     },
     {
-     "t": "Pohon Tumbang di Jalan Ciwidey-Rancabali Dievakuasi Damkar Kabupaten Bandung - jabarekspres.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakVycllQbHRuTEhqRUNiRmlEZzdhUG1zc214WGpCZm5zVUZKNUF2dHIyUUN1Z0d0bWRfV3RvdHlCWWQxVldKZkNRWXl1Q3VzUHdfNHFrenh3VlhlVmxLdVFDVVRVRnFTaHdmeERmTFNOSFhRUGxwaHdpNTZaa0pfZ1pMYm1UcE5WZmZaaEhFdlBGX0hENUUwN3hOc3c2SUJ4THl4bEwtX3VRWHlKRi13dVRLNGhjYTctWGZ5SA?oc=5",
-     "r": "jabarekspres.com"
+     "t": "DAYEUHKOLOT BANJIR AGAIN #banjir #bandungselatan #kabupatenbandung",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=FfK2cf1i9eo",
+     "r": "YouTube iki yeager"
     },
     {
      "t": "Baleendah, Ibu Kota yang Urung Disahkan | Sejarah Kabupaten Bandung, Tatar Pasundan",
      "s": "pos",
      "u": "https://www.youtube.com/watch?v=Lq5QDcaX4N4",
      "r": "YouTube Reezpedia"
-    },
-    {
-     "t": "SOLUSI BANJIR DI KABUPATEN BANDUNG PART 1 #dayeuhkolot #banjir #fyp",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=ONraJANqntI",
-     "r": "YouTube iki yeager"
     }
    ],
    "v": {
     "s": [
-     1,
      2,
-     10
+     1,
+     11
     ],
     "w": [
-     3,
-     19,
-     22
+     4,
+     18,
+     19
     ]
    },
    "trend": {
@@ -465,17 +465,17 @@
      0,
      3,
      0,
-     1,
-     0
+     2,
+     1
     ],
     "g": [
      0,
      0,
-     3,
+     0,
      10,
-     9,
-     10,
-     0
+     6,
+     13,
+     1
     ]
    }
   },
@@ -489,22 +489,22 @@
    ],
    "h": [
     {
-     "t": "Sepanjang 2026, BKPDM Perkuat Kurikulum hingga Penjaminan Mutu Pendidikan - RRI.co.id",
+     "t": "Banjir Kepung RSUD Bedas Tegalluar, Petugas Medis Tetap Siaga Layani Pasien 24 Jam - Satumedia.id",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXY0UDZCVDVZbXVnd01aMFhkeENsVkRudFA1NkdLMThJVkxMVjZUdGJUa3JfOVJrdk5DOWRrbFdrVWgwSXczQzBqcUZKb1E2UW5XeWg2Wjk3TW9XaDdIMzNmLXRTWjdhNWpNN2pNekpmSGNCbDIzVWVKSzFCYm1IMzhMc0E5ZHVhR1NqbFdyUmlzSFRjajk4N0VUVHNZbWZaUjd1cVdjZ3lDSnk0VHJZRS1YV3M4MEMzSUE?oc=5",
+     "r": "Satumedia.id"
+    },
+    {
+     "t": "Pemprov Jabar Gandeng IKA Unpad Percepat Pembangunan, 4.500 Mahasiswa Diterjunkan ke 4 Kabupaten - Tribunjabar.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFJUcjZDLUpwT1JGQ1NpdkFhb2p0aXJRUVE4WlFBN21IeUM5OHd5ZHE3VlVVZ0xVdXhpUm9fVXVGdng1bkY2UFFRaVBxVTJhdmRfUnYwUHVIU19KOF8tamNlNTlTWFF6LXI5ekVuN3FuUnNzbklZV01jc1BjYmxZRDBYTlRfckFSaFJ5VktnYWlEZWhaUEdBdFdrYmVpelh6QWFfNlBNTWNmSk1JdjZsVF9xZzVOQQ?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYkRzdUdNcXdjMWZTbm13UEtiOXZpRkhjYWotREx6bm9GclRya21fam1Nc1JlMlVjcVdYUEFWVE5BeVZpbVdBZkt2MThabS01azA4VG1qOENjdzFaRlJ2eEhzT3lOWFBoUUM5VDM5MnFvSXVxeThadFBxZTlGVXRwa0FkcXhRRmFrQ3dLcUxpNlR2SUhyb19ZNHlaQk1rdkNZbnAtTWxmd3F6ajR0TThrUmJheEI2ZG1abnNrRUlTU3Q4Ukh2bjRUS0dhckthN2pKQ0xnQkNfeW1ncDg0WlE?oc=5",
+     "r": "Tribunjabar.id"
     },
     {
      "t": "KDS dan Ali Syakieb: Hampir 2 Tahun Memimpin, Apa Saja yang Berubah di Kabupaten Bandung? - Bale Bandung",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzJab0lCdThBaDVBYS1PM2xrWWM1TVhvR1djRHgtSlVlekx5SGxrcmhrZWtzMVQ0cFBibjRuLVk4UkZuUy1raWJ6VS1mcmQxTUVoMmctdXJFTzhUUFVleHF5ZnlNOHBDcGhaTmJtZzNxc3Z1c2E0ZWpWWFlHeVpsSnY0YXluSjhqX09PSXpmeWZ6c1hFYUpwZnI0MktyTEhkOWJ5M2J2VnJEYUtLUDd6VFdCX2NnZw?oc=5",
      "r": "Bale Bandung"
-    },
-    {
-     "t": "3.000 Pelari Nikmati Sensasi Lari 5 Km di Tengah Hamparan Kebun Teh Ciater - kumparan.com - Kumparan.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaThlTGRJMG95ODV0NENPWnkwM0FEUFpGQkZXNVdoMlZ3Ukd6aV9zbGhteWVoaVZzTEFXb0tNTGJxRXNxb2JURXVUMXoyY1FzT0dMaTc3Q0Z2b3NuMEtFOXRoUlFYbDBfRHRsXzN2S0E2eVQyOXE0NGtnQ3NTLWRwYzA1WTM4am5FbG4zWkFfVllPNUk3WThRT2FtQ0p1bE90azRsM3A2R3hzUU9aMndvVTRCZTd4N1doWDN3bdIBxAFBVV95cUxNT3loVTFySXRiZzhBVjlQUXRCWnNJcy1pU05aRlhURzNPUElkNGlMY01UTUZLMDREOXctRjJ4dmpCMHNScXhlUW5Hc2pibzFSaE9oYkhRRUFzRGFpZGRDZmoyZmNpR0RTLW9jM3IyUnhBaWQ2YjllTmpXaG1rZ0xzQnVkMFYwU0RKeHhteGhHeUxpVEJEbks2UGI0RUJuYXBzVGJhSUxpNVBNSXkzR0s5OHNOTTNFaUd6NkNOeEZUTFZhcVpi?oc=5",
-     "r": "Kumparan.com"
     },
     {
      "t": "Dewi Sartika: Membuka Sekolah Perempuan di Bandung 1904",
@@ -527,7 +527,7 @@
     ],
     "w": [
      3,
-     3,
+     4,
      0
     ]
    },
@@ -547,8 +547,8 @@
      0,
      2,
      0,
-     2,
-     0
+     1,
+     1
     ],
     "g": [
      0,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:40:55.688798+07:00",
+ "updated": "2026-12-27T17:52:34.816410+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,35 +8,31 @@
  "portals": [
   [
    "Tribunjabar.id",
-   32
+   31
   ],
   [
    "TemaNews",
-   17
+   15
   ],
   [
    "RRI.co.id",
-   13
+   11
   ],
   [
    "Ayo Bandung",
-   10
+   11
   ],
   [
-   "Kompas.com",
-   8
+   "opininews.com",
+   9
   ],
   [
    "ANTARA News Jawa Barat",
    7
   ],
   [
-   "opininews.com",
-   6
-  ],
-  [
-   "detikcom",
-   6
+   "Kompas.com",
+   7
   ],
   [
    "Galamedia News",
@@ -51,6 +47,14 @@
    4
   ],
   [
+   "Pikiran-Rakyat.com",
+   4
+  ],
+  [
+   "detikcom",
+   4
+  ],
+  [
    "Fokus Satu",
    3
   ],
@@ -60,10 +64,6 @@
   ],
   [
    "bandungraya.net",
-   3
-  ],
-  [
-   "Bandung Berita",
    3
   ]
  ],
@@ -79,46 +79,46 @@
    ],
    "h": [
     {
-     "t": "Di Tengah TKD Dipangkas Rp. 1 Triliun, Kang DS Antar Kabupaten Bandung Panen Prestasi Nasional - opininews.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUEtQQU1fek5tMkFZYVlYbXFEakVwNTNvVDMya253Z2tKUWlsYXFUaVBxeFk0NVFkeVhVaGREelNxZS1MM2dxQl83eEJwYXNzTWljQkR1cTZjN3loZGtsVHBsSThaenYxUC02UmtXY2c1YTZNdUx0czAxWGlVM2hwUUpJZGxQZkxBdnQzaGhLMEktcXhGQ2lyV0Y0Nk5iRzdQZDhiR0hzeFpTc19mMXRrQVJESXpyaTd2M0JYLW9qcFF3VUthOFUwZXk2VEZuZmQxZlhF?oc=5",
-     "r": "opininews.com"
-    },
-    {
-     "t": "Perayaan Natalan, Bupati Bandung Ajak Masyarakat Perkuat Kebersamaan - RRI.co.id",
+     "t": "Pemkab Bandung Percepat Kolam Retensi 5 Hektar di Bojongsoang Lewat Hibah Lahan Pengusaha - Radio PRFM",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0J0NEVJSzJHWDItR0FfN3llUlZXLUdvdEticjVqZ05waV9Fa25DeUwwWW4xU0VPTFdYVFFUNHluRzY4eE9aeHNxOWJ0V01Ed2hyX3hVVUFtMmF3dTJNUmlTcnFnVTYzTFFDQ01hVmk4UGR3SjNmeDZHWlBJaUhWSWNiNmN2dzdxazR0U19KdV96SWJkYTk3WmtxekxZemhEQi1VSmg2eEV1ekxr?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWmgxQnpieTNtMHFaQ2pWRmdKOUY3R2RYczhKUUEzWG5vTnhjSVZpVnBGMEM2S3lPcERIbHF5b2c1TFU3UVNiVmhhNUZpSU5CTE5BUzNmdnY5elpNNVVMVk9kWWoxdkttdHdzX01KVy1LRkJMY3pfaElkY3VXVjl4QXB4Ukh5bDVUTFRQVWNaQ1l6WGpzU0h6bG1ZM1ZzVWVBSFBtaEhqd0t3dVRycmw2WGU1dHZqcE5QcUNyRWs2ZnZPbFROc3pCLVVmM1Zack1wbUFiNUJGQkxwYzl1WDQtbk1XTFpfZFE?oc=5",
+     "r": "Radio PRFM"
     },
     {
-     "t": "KDS dan Ali Syakieb: Hampir 2 Tahun Memimpin, Apa Saja yang Berubah di Kabupaten Bandung? - Bale Bandung",
+     "t": "Pemkab Bandung Targetkan Kolam Retensi 13,6 Hektare untuk Atasi Banjir di Tegalluar - Radio PRFM",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzBObjFPLVN2bm9yLU5TTmF0eHR0SGlHd2NLemN3em1VN0w5MllMQlBWUmlfSXJ6Q1VIb3VMcXBReFdzUUhDT1BIY3BpWEpyRTF0UFRMUlF6c2NKaXVjQ01zSm5VQzFwdDFKQkNQSzdxWDVSMUY2cHBWdWJ1eG5ab2xWdUdEd05fZmZTSDgtTlQwazA2VGdCRHY4c1lONHlUTTg1VU9nM0tMY2MxVDNaMGhqY1htWFNyQjdlakN1XzEyRUJnQkphQUtaMndIQmZKTExlNmxXMmc2MG8?oc=5",
+     "r": "Radio PRFM"
+    },
+    {
+     "t": "Ketua DPRD Renie Rahayu Dukung Upaya Bupati Bandung Percepat Pembangunan Danau Retensi - TemaNews",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzJab0lCdThBaDVBYS1PM2xrWWM1TVhvR1djRHgtSlVlekx5SGxrcmhrZWtzMVQ0cFBibjRuLVk4UkZuUy1raWJ6VS1mcmQxTUVoMmctdXJFTzhUUFVleHF5ZnlNOHBDcGhaTmJtZzNxc3Z1c2E0ZWpWWFlHeVpsSnY0YXluSjhqX09PSXpmeWZ6c1hFYUpwZnI0MktyTEhkOWJ5M2J2VnJEYUtLUDd6VFdCX2NnZw?oc=5",
-     "r": "Bale Bandung"
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUw4VXgxbzhFRXFYdXpZQVhQZTM2d1ZYeWx2VjEzbU00bmxlQnZCYXVBOWJzUVNkNFJkLWNSc2FJM3VpOWZzS1dmNFZwb19IOGNpMV80cTJwUU1KM0dPMWVKYVNSTkZVMGRCdGRPcGdFa3IyVEpRemtOS1QyQ0haZ0xPcTlHcDlHLVl6Y09kalJzZ3JTZUJnZ1lNYWo5bGtfUnlfU2Izck9vcXBCbFlN?oc=5",
+     "r": "TemaNews"
+    },
+    {
+     "t": "PEMPROV DAN PEMKAB BANDUNG JALIN KERJASAMA TANGANI JALAN MENUJU STADION GBLA I INI LANGKAH KDM",
+     "s": "pos",
+     "u": "https://www.youtube.com/watch?v=JUMkVrArLVM",
+     "r": "YouTube OM CHANNEL KDM"
     },
     {
      "t": "Baleendah, Ibu Kota yang Urung Disahkan | Sejarah Kabupaten Bandung, Tatar Pasundan",
      "s": "pos",
      "u": "https://www.youtube.com/watch?v=Lq5QDcaX4N4",
      "r": "YouTube Reezpedia"
-    },
-    {
-     "t": "Sekarang Jadi Apa? | Baleendah, Ibu Kota yang Urung Disahkan Part 5/5 #Shorts",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=UrPgCwvyFj4",
-     "r": "YouTube Reezpedia"
     }
    ],
    "v": {
     "s": [
-     1,
+     2,
      1,
      4
     ],
     "w": [
-     10,
+     11,
      14,
-     22
+     21
     ]
    },
    "trend": {
@@ -138,16 +138,16 @@
      4,
      2,
      4,
-     0
+     2
     ],
     "g": [
      1,
      1,
-     3,
+     1,
      14,
      5,
      2,
-     0
+     1
     ]
    }
   },
@@ -161,22 +161,22 @@
    ],
    "h": [
     {
+     "t": "Inilah Kegiatan Renie Rahayu Fauzi Selama Tahun 2026. - opininews.com",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEZHMUVuNWkyU3A5NXdBeVZ0bU45Ty1MMTJDTjNLS28xdzVGM3N4b0hMeFluVGlmTjdCUXRHdW0ybzBIeHliRWphN3g0enUxd3AtZlY1S2liVHlkaHpNYVZuZnJhSVZJRC1mbExtUDRsMGpUNDlYUmpkd3RiYWpSTlFnOEhTSk1wXzg4WDgwYURvbmx3dndnOGplbXFPQ19MYUJhaA?oc=5",
+     "r": "opininews.com"
+    },
+    {
+     "t": "Ketua DPRD Renie Rahayu Dukung Upaya Bupati Bandung Percepat Pembangunan Danau Retensi - TemaNews",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUw4VXgxbzhFRXFYdXpZQVhQZTM2d1ZYeWx2VjEzbU00bmxlQnZCYXVBOWJzUVNkNFJkLWNSc2FJM3VpOWZzS1dmNFZwb19IOGNpMV80cTJwUU1KM0dPMWVKYVNSTkZVMGRCdGRPcGdFa3IyVEpRemtOS1QyQ0haZ0xPcTlHcDlHLVl6Y09kalJzZ3JTZUJnZ1lNYWo5bGtfUnlfU2Izck9vcXBCbFlN?oc=5",
+     "r": "TemaNews"
+    },
+    {
      "t": "Sosok Renie Rahayu Fauzi Peluk Hangat Warga Korban Banjir - TemaNews",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0FueDl6bHQ4ZnJTZzB1TFJGb1RhZlVhSHRibUpwUVpUU3VVcFdvZkNvY0tSLTMzVFlwcjV5T25zZU94ZWRUS3VzbnlCSGhpMjNIZ1JWbUxZX2dEMjl6TWpXeUJZTnppQkFXQ0NHNWRkU01nX3o5dnV6dVRhblItUHgwWktEcE9I?oc=5",
      "r": "TemaNews"
-    },
-    {
-     "t": "Kepedulian Sosial Kang HDM dan Kades Yogie di Tengah Warga Terdampak Banjir - TemaNews",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMV93NjdPWVd4cm42NWoxblZkZHN5eWVIbVgza0VRT3BVUmNYR3poN2N0YTNORHdMSDdpWjY3aHhjektWYXJEb1NKTTZQQ3pIU0RCNnhha1poQkgwdVJkZVBtNE9jYkdMS2JyOVRrYnJocnN3MU01SFZvYlpHZ2RRcmF6WDFHWTdPX1pwc1JKOHFKS0dJSmVyYjgycFlNVl80?oc=5",
-     "r": "TemaNews"
-    },
-    {
-     "t": "KPU Jabar Petakan Risiko Pemilu 2029, Aturan Kampanye Berbasis AI Menunggu Regulasi Terbaru - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYzMtOS1qX3dXRnY3Nm1OY1RvZHJidmJKNzBLYjBNVzB4cmlkZVg5YVhxbnJqN2ZLaU9MNXpIRFd1YW1EZV9xdnV5YTA2cXdPTUctNEpPcjRVU3NKaGpGVEFsckpiUDJOTGh2WUh6MXZkTDQ0aGNuU2tPQjdmOENWM2s4NnJ2aVctUVVFVEllaEtWZENhMG5oNHJVVkwxdzNhYUpfMkIxQmp0VVY1SDF0dHE3bnI3RF9hNnB5M2JtSU56MlJOelRxZ0VVZnNDeTNpWGFoYV9YZTY?oc=5",
-     "r": "Tribunjabar.id"
     },
     {
      "t": "1.200 Paket Sembako Digelontorkan! Golkar Turun ke 7 Wilayah Banjir Bandung",
@@ -198,8 +198,8 @@
      4
     ],
     "w": [
-     7,
-     19,
+     8,
+     18,
      11
     ]
    },
@@ -216,11 +216,11 @@
     "p": [
      1,
      2,
-     3,
-     1,
+     4,
+     0,
      1,
      0,
-     0
+     1
     ],
     "g": [
      2,
@@ -264,7 +264,7 @@
      "t": "Gerakan Ekonomi Desa | Budidaya Bunga Mas Bumdes  Desa Margamulya Kabupaten Bandung #trending ",
      "s": "neu",
      "u": "https://www.youtube.com/watch?v=W1bKep0PK8s",
-     "r": "YouTube BUMDES RAHARJA"
+     "r": "YouTube BUMDES RAHARJA MARGAMULYA"
     },
     {
      "t": "OUTLOOK INVESTASI KABUPATEN BANDUNG",
@@ -281,7 +281,7 @@
     ],
     "w": [
      4,
-     6,
+     5,
      1
     ]
    },
@@ -296,10 +296,10 @@
      "Min"
     ],
     "p": [
-     2,
-     0,
-     0,
      1,
+     0,
+     0,
+     2,
      0,
      1,
      0
@@ -325,21 +325,21 @@
    ],
    "h": [
     {
-     "t": "Tol Soreang ramai lancar, Polresta Bandung siapkan tim urai macet - ANTARA News Jawa Barat",
+     "t": "Rencana Tawuran Puluhan Remaja di Bandung Digagalkan, Polisi Sita Samurai, Golok dan Airsoft Gun - Tribunjabar.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc04zZW1sVnVMdlFhUVVwTm1EdllOSVBBekV0UG0wQ3dzMURVcXpBZWpjUm1KR0wyU21YcGRCUm1keW45OVZVaW82VzdfTkhudzNZWFVfSlFiQ1RrdjJVZFpUajgtUTd5dERSTG9CU0NRa0ZCYWVzRmtKcXRLSF84S3ltYU9VZERUcGVLdG5QbXVPU00xWG9odTRfcTNocl8xckFCN2dsbnpsNmvSAbABQVVfeXFMTnBBZW9YemdQNndVNFNQckloaDRYMk0yc3NZaE5BMjg2TGRCMG8wcWN3cUNZbVhWVVlaWlEwWEpGYUdCeTktdEZ2VUszZ0NSU0Zzbk5vZThyQTJYQXAzOGtFYkhTVDRHUldHczRDMGlQUVM4VU9naDJPNDRkZWtsWXl6dzZGS2JTQlpQSDVhRG9Hb3BXOXhvN0FTUVRGNDJOV0tOQnAzMXhtRDVqU2ZOSlY?oc=5",
-     "r": "ANTARA News Jawa Barat"
-    },
-    {
-     "t": "Wisatawan Mulai Serbu Ciwidey dan Pangalengan, Polresta Bandung Siapkan Tim Pengurai Kepadatan - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX295SHNIN3BhMzhObG9sWVk0UnRGVzFHb3otS05YLWlYbkFfZHdUMm5ZdzhYQnFOWVU5bDAtcmRUZFVKN3MwWVZBeGxleDJMSWhvWWx6WHNlNkU5Z0ppMTNJTnJGZzVhejRVa1dOdzhjTllFZWtRYnJZdGFpUDgwOTE5UXBsc2VwY05PWW56MTZfOVVvQlcyNGdOLVVqcWpCZkh6dHBOY1F1RGhBLXpkb3hjQk5lYUtHVVRReVd2Qm1QcS1hVVFhMkNOUW1Ucm1rX3FhdWNzM2wtbm9sWG8yVE53?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdjdwX3o3RFdyWVV1aE9HZi1LdjdlNk5JUk5HVHVESHFiMWRmNmpmS2tkQ2xkUFNFUnRDVFBoTURMb1hzLWMtM0V5X214Q0NIT3gtelB5dW5taFAzSDcweldzaEZIS3ZIcmxvRDRnZlJWLUFZa0wzUGZKV0ZyNEpkY0p4QkRLbVJDb0h4UmhZSkhhaFpBMnRhYTI1NzQ5QVQ4MzVyU29iWk1fZ09VTWVIY3Ric0c4eHBpYldTNTJsMWpCcVE1cGowa01wSU1OSzlEN0dtWkNsUFNHUm4tVFE?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Meski Hujan, Kendaraan Wisatawan Ramai Masuk Lembang, Polisi Terapkan One Way - Ayo Bandung - Ayo Bandung",
+     "t": "Polresta Bandung Tangkap 13 Remaja Diduga Hendak Tawuran di Baleendah, Sita 4 Sajam - Ayo Bandung - Ayo Bandung",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUdBWVdjSHBjaEFlclpkZ0ZCLVhGQjBnSHJGVmFiTEVBZm8zQTI0TkRPSk1NMEg3TG94ejNYbkZZNFI2Z1pVdW5XRlh0Z2lzYmhVNEdmU2w5NHFaT3U2MkUwbERMM2ZpY0xNMTBNaHpPSm1BNUZtLUVPQV9mZnEwQjhBbS05cjZTOV9xaTlsTGNSOUR2NmZOTkl5Tk5pQkd3NDk3dHh5M1o3V1VBMGRkVU15TGZ5NUExZ2x0RndoQ0JmY2Vw0gHKAUFVX3lxTE1JM2tfWm44cXVubUJ6TmpFWEhfekNtOUs3TG9IR0dxVUVNSW1DUkRibHBERHd5R2dlNXZVZC13YWpjTGNaRGlid1VoSWg4T25NT1pOYzQwR0R5VGxxRFJFcFI5NkxwYWFQY0I5dV85UHZFVHlUUDVqU2FpRnVobmRqbFMtRGRNZVA2alctQUF4Z1h6Q0RET053amVZOEVsZFR1emV2LUJwWTJZdm01WDl4ekY1aWwxem4zVEQ3T2tDdDZ5cUJqMTZzQ2c?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYlJfSzJEbkl3WEV0Y2NiTUQ5MHRyTUZKRnJISndjZksyaXhnblRKN1dQSUdWc2JxbGZLYVpuV0g4QklKbVdUN2U4OEtkZUUzNFJkLUs0b1FYUkp4LXhYdzNwUXlvWnpJVnJEaXpYLUk4ZUlDNFZYeW5hQWZ4YUpMbjBwX3YwNG9yeHZ5d25pTy03Y2kwT2hTN0c1TzFOOVY1Wlpia1Z2Q01KVW84d0VGUUZMVEp1SldEMHRXd0ZycTVUdXNnQnRDeGp3MUN4d9IB0wFBVV95cUxQdnJ6enV2bmJHSUJ4dGtHX0I2czVfNWhSTEFYRlNQQnBkYVBBOHNHWXZBbEk2TFp5M2luV29mbmNCdkpMWTdBS3dORVZvYXF0RG9kT3FwcVZWWjlPaW8zRXdjclNNaDBWTTk5cnpZRENybS1Cd3VFekdyMmg2MjFwakhpelZzejV1OUdGaDZsbmk4Qm5kZ21POUV0RFVhY3JHeDBnbGdfdnFVYTgxWENXRTRoaDZJNktkV0ZjcFYyY2RyMVItS3k3RGR0QTd3VHJwM0Q4?oc=5",
+     "r": "Ayo Bandung"
+    },
+    {
+     "t": "Tim Si Jalak Polresta Bandung Gagalkan Tawuran di Baleendah, 13 Pemuda dan 4 Sajam Diamankan - Ayo Bandung - Ayo Bandung",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWU5IWWlBSzlSbVBqdjc1a0QxTy1zbVdGOXlzaFFadUxOUEZESDhqbDlPMGJ2QjE2Smhkekw1ckw0eVNoNWRwc0tkWXBfa284bDQ3N1pBeW1UdlBfTHo4Ukx2NkE5YVpsN0xqOGVaTkNUYzhUVGJJYUhKYXp4cThITnhoRU1FNWtWaktrcWp2cEdnbHdBWUx2bERwblhzZlBweHl3ZGh4SzBweGRGY1FrOVdMS1JZN3UyNHk2UWZHX1ZQUGFQRVE4Qmwtc3RpWE9jSFpfazlKSzViUdIB3wFBVV95cUxQMHJkWkZjMjJubzhkSEsyMWNiNTVpdThvWFQzSWZJazFQczc4RnFhSWZMTUhIdURuU3ZWQ2ZMQVo0ZWNqWVFTckh0c25wOHR6VThONWFraVp0R1FpYzVVSTNZZGExLVVXR3JzekxfZUg0bGY5NV9wOEtmbHJfRG5VV3RaSkZEaXVfVzdQb043NmpaZ1BlZVo4Y3JmVTNfUWhWN0pGOGVTZVdONE9qMW5uSVpxTkgxQXU1S0JtNG12cmIyal9QWDlKWWRQMVU5TmFlTHZOY0FuNnlkajdmcTk4?oc=5",
      "r": "Ayo Bandung"
     },
     {
@@ -363,8 +363,8 @@
     ],
     "w": [
      1,
-     21,
-     15
+     24,
+     12
     ]
    },
    "trend": {
@@ -388,8 +388,8 @@
     ],
     "g": [
      1,
-     3,
-     8,
+     1,
+     7,
      2,
      3,
      0,
@@ -407,6 +407,12 @@
    ],
    "h": [
     {
+     "t": "Pemkab Bandung Targetkan Kolam Retensi 13,6 Hektare untuk Atasi Banjir di Tegalluar - Radio PRFM",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzBObjFPLVN2bm9yLU5TTmF0eHR0SGlHd2NLemN3em1VN0w5MllMQlBWUmlfSXJ6Q1VIb3VMcXBReFdzUUhDT1BIY3BpWEpyRTF0UFRMUlF6c2NKaXVjQ01zSm5VQzFwdDFKQkNQSzdxWDVSMUY2cHBWdWJ1eG5ab2xWdUdEd05fZmZTSDgtTlQwazA2VGdCRHY4c1lONHlUTTg1VU9nM0tMY2MxVDNaMGhqY1htWFNyQjdlakN1XzEyRUJnQkphQUtaMndIQmZKTExlNmxXMmc2MG8?oc=5",
+     "r": "Radio PRFM"
+    },
+    {
      "t": "Banjir Kepung RSUD Bedas Tegalluar, Petugas Medis Tetap Siaga Layani Pasien 24 Jam - Satumedia.id",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXY0UDZCVDVZbXVnd01aMFhkeENsVkRudFA1NkdLMThJVkxMVjZUdGJUa3JfOVJrdk5DOWRrbFdrVWgwSXczQzBqcUZKb1E2UW5XeWg2Wjk3TW9XaDdIMzNmLXRTWjdhNWpNN2pNekpmSGNCbDIzVWVKSzFCYm1IMzhMc0E5ZHVhR1NqbFdyUmlzSFRjajk4N0VUVHNZbWZaUjd1cVdjZ3lDSnk0VHJZRS1YV3M4MEMzSUE?oc=5",
@@ -419,34 +425,28 @@
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Wisatawan Banjiri Ciwidey dan Pangalengan Bandung, Lalu Lintas Meningkat Tajam - Pikiran-Rakyat.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMEVUMGJoQVVhekNQWERIeU15VnpUU0M4cE1oOVpRZjdheFlWckJKVzJQYzJ0elBRVVFGSnM4Z3ZnN291VEFIMk1ub0pmOUluTWVqSk5HN25rMTVYcG1EcllDODlyNXNHRTZlYTA2LVJIUC04N3JZRnRJZGVUSDA3SmI2cWJpMFpyUU45amhlSndwendHaHdVOEVRX0JCQktzRHZHUkJ6MGdZMkZwRmJxZEhSdUU3Umc5OUU1RU9Tc1JoZlNqS1E?oc=5",
-     "r": "Pikiran-Rakyat.com"
-    },
-    {
-     "t": "DAYEUHKOLOT BANJIR AGAIN #banjir #bandungselatan #kabupatenbandung",
+     "t": "Penampakan banjir yang merendam kawasan Jadek Kopo, Margahayu, Kabupa...",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=FfK2cf1i9eo",
-     "r": "YouTube iki yeager"
+     "u": "https://www.youtube.com/watch?v=GBdvtFr_30o",
+     "r": "YouTube ADALAH KABUPATEN BANDUNG"
     },
     {
-     "t": "Baleendah, Ibu Kota yang Urung Disahkan | Sejarah Kabupaten Bandung, Tatar Pasundan",
-     "s": "pos",
-     "u": "https://www.youtube.com/watch?v=Lq5QDcaX4N4",
-     "r": "YouTube Reezpedia"
+     "t": "Banjir Akibat Lautan Sampah di Citepus, KDM Langsung Turun",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=FSzrCinCipg",
+     "r": "YouTube JMN Channel"
     }
    ],
    "v": {
     "s": [
      2,
      1,
-     11
+     10
     ],
     "w": [
      4,
-     18,
-     19
+     17,
+     18
     ]
    },
    "trend": {
@@ -473,9 +473,9 @@
      0,
      0,
      10,
-     6,
-     13,
-     1
+     2,
+     12,
+     4
     ]
    }
   },
@@ -526,8 +526,8 @@
      0
     ],
     "w": [
-     3,
      4,
+     3,
      0
     ]
    },
@@ -547,7 +547,7 @@
      0,
      2,
      0,
-     1,
+     2,
      1
     ],
     "g": [

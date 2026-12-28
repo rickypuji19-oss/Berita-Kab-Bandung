@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:44:58.001658+07:00",
+ "updated": "2026-12-28T08:52:10.707390+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,7 +8,7 @@
  "portals": [
   [
    "Tribunjabar.id",
-   28
+   32
   ],
   [
    "TemaNews",
@@ -28,19 +28,15 @@
   ],
   [
    "Kompas.com",
-   8
+   7
+  ],
+  [
+   "Jurnal Soreang",
+   6
   ],
   [
    "ANTARA News Jawa Barat",
    6
-  ],
-  [
-   "Jurnal Soreang",
-   5
-  ],
-  [
-   "detikcom",
-   5
   ],
   [
    "Galamedia News",
@@ -65,6 +61,10 @@
   [
    "jabarekspres.com",
    3
+  ],
+  [
+   "Radio PRFM",
+   2
   ]
  ],
  "topics": [
@@ -79,6 +79,12 @@
    ],
    "h": [
     {
+     "t": "Di Balik Layar Selama Tahun 2026 Cakra Amiyana Mengawal Mesin Bedas. - opininews.com",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0E2a2hwckRtdHVKODk1MzFyQ1dLUXdJR0VnTlBaWWZfRXF5LThxWE5zUlFJZzV3RWg2eU5vcExyeG9jQndoNjRyZ25oLU1NbTJjU3lYRnRZeVMwOGNsZ19YOG5iVnVIb3hyeTdZSWdXZVFydjZTanYtR1gxT1M1UVZOM0gyd2F1N3Y1WUZIXzNsdnpidlVNQk1PME5xeTBwQi1vRHhsUGxoR2RsaWdVOFJWbzhPUHJGdXFhaVh3?oc=5",
+     "r": "opininews.com"
+    },
+    {
      "t": "Tangani Banjir di Tegalluar, Pemkab Bandung Normalisasi Tiga Saluran Parit Sawah Menuju Sungai Cipamokolan - Jurnal Soreang",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObGtxQi13NEd4bkl0dElvREl0Q0lMVFZUV1hsdkxmT2xjNUJnNWRoc29zblY0akdGU3B0bnBlc1BqMjZwdWRFNTRyRkZnck01T09IeFdBV25nSnluc21ZM3FqYVlkT1NXam1na3lUYXJIb2s2eEo2WVRwUGIxeGdwY09qaWE1a3RsTGhRYVA5S3R5aHQxX09CVEgzUmhjRlQ5aEEza2p5Y2ZNME5ZbTRMZ1o2c2RBNmlNMkxxYnBpWjNCRzNWV2QzcUY1MGFWTlpha184ZV9SbXlfbm1FWnBFR1A2OWtIbGJwSGRtMmNlbWh0Zw?oc=5",
@@ -89,12 +95,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWNfVmZXT1BGNmRRNVNkWENfMTI3ZjBtbmZMbHc3dmxRbEVpVVlTMzJZRy04MmxHaElUTE5TbGdPY01ZSVV4TDIzTm5XR05ad1BZa1lRejdWTURrVEdBcnNRc3d0MTlNSl9VRHJGN0U4cEE2dTI0OXB1ajlBbVY4Yw?oc=5",
      "r": "Pemerintah Kabupaten Bandung"
-    },
-    {
-     "t": "Pemkab Bandung Percepat Kolam Retensi 5 Hektar di Bojongsoang Lewat Hibah Lahan Pengusaha - Radio PRFM",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWmgxQnpieTNtMHFaQ2pWRmdKOUY3R2RYczhKUUEzWG5vTnhjSVZpVnBGMEM2S3lPcERIbHF5b2c1TFU3UVNiVmhhNUZpSU5CTE5BUzNmdnY5elpNNVVMVk9kWWoxdkttdHdzX01KVy1LRkJMY3pfaElkY3VXVjl4QXB4Ukh5bDVUTFRQVWNaQ1l6WGpzU0h6bG1ZM1ZzVWVBSFBtaEhqd0t3dVRycmw2WGU1dHZqcE5QcUNyRWs2ZnZPbFROc3pCLVVmM1Zack1wbUFiNUJGQkxwYzl1WDQtbk1XTFpfZFE?oc=5",
-     "r": "Radio PRFM"
     },
     {
      "t": "PEMPROV DAN PEMKAB BANDUNG JALIN KERJASAMA TANGANI JALAN MENUJU STADION GBLA I INI LANGKAH KDM",
@@ -161,6 +161,12 @@
    ],
    "h": [
     {
+     "t": "Inilah Kegiatan Renie Rahayu Fauzi Selama Tahun 2026. - opininews.com",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEZHMUVuNWkyU3A5NXdBeVZ0bU45Ty1MMTJDTjNLS28xdzVGM3N4b0hMeFluVGlmTjdCUXRHdW0ybzBIeHliRWphN3g0enUxd3AtZlY1S2liVHlkaHpNYVZuZnJhSVZJRC1mbExtUDRsMGpUNDlYUmpkd3RiYWpSTlFnOEhTSk1wXzg4WDgwYURvbmx3dndnOGplbXFPQ19MYUJhaA?oc=5",
+     "r": "opininews.com"
+    },
+    {
      "t": "DPRD KBB Minta Destinasi Wisata Perketat Mitigasi Bencana, Utamakan Keselamatan - RRI.co.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHJzOW12M2pfbFU2Vnh4Q0lOaVA4MnY4QW5TRFZZaVNETmZGd3dhYWwyX2lZUXRyWndKTXpySWY2a3pXZG5CM3NxVnFUVk5DMFNuLWpEQ0t3YjA1YXVXM3RiNS1Gcm96SF8tek9kUjJPSFVzUHBVd0JPNFJ4QWRXcmNKZkY0a0JJVXotektiUUlDcVFkaUJOZTJvaDlHRmNvLU5HaGNSRXRoa2hnUnZiSVdmY0w2SUJEczgxaWV3?oc=5",
@@ -171,12 +177,6 @@
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQenZjWUhSTkFhWGRfaXFXWFlhSGNUYWxUM01fb3BNVTd0TFpsWUd5clNzeVNjRWlDUDZJZy16bHFlVFoxbmoyMTJhX0FaU0tEandsek9YMEZmZ083SnhUZllKQXNXa1Fhcll3emw3b3BlZHJ1YjdUWEszX1czcFNpSjBhQWlsZDRIYlBHbnpNb3dfaHowd0I3SHRzNEtkdHppczIyU24xLV9zQzVEbkYzRFJGMm8xdUV2ajVrMVFXX1ZnNUc4dVl6MTNBdHExcktlbzBYZHV3c1N1SHQyQlZDb1U0NV8tQmM?oc=5",
      "r": "Jurnal Soreang"
-    },
-    {
-     "t": "Inilah Kegiatan Renie Rahayu Fauzi Selama Tahun 2026. - opininews.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEZHMUVuNWkyU3A5NXdBeVZ0bU45Ty1MMTJDTjNLS28xdzVGM3N4b0hMeFluVGlmTjdCUXRHdW0ybzBIeHliRWphN3g0enUxd3AtZlY1S2liVHlkaHpNYVZuZnJhSVZJRC1mbExtUDRsMGpUNDlYUmpkd3RiYWpSTlFnOEhTSk1wXzg4WDgwYURvbmx3dndnOGplbXFPQ19MYUJhaA?oc=5",
-     "r": "opininews.com"
     },
     {
      "t": "1.200 Paket Sembako Digelontorkan! Golkar Turun ke 7 Wilayah Banjir Bandung",
@@ -199,7 +199,7 @@
     ],
     "w": [
      9,
-     18,
+     17,
      9
     ]
    },
@@ -255,10 +255,10 @@
      "r": "opininews.com"
     },
     {
-     "t": "Kabupaten Bandung Bidik Transformasi Lingkungan dan Pertanian - RRI.co.id",
+     "t": "Harga Sembako di Kudus Melonjak Jelang Nataru? Ini Hasil Sidak Forkopimda dan Operasi Pasar Cabai! - Portal Kudus",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjZyQjQzN0VLc3ZzTmMyMndNVUV1dG1KbTVtVDFJdVBTWldNb0tiT3FuTDRVRC1mY05XTnVRN2JaZExVUzlXQmJsU1ZQTXFfWDdZMGVVX3EzUG9qUlpjWWpaZGEtcDZaYnBfbUhBazVGVUhsUllaMWlKSzJsNFU5QndzanF6MUFnd2tndUdHTWFwUUZrRllSb3ZYRURvQU9xdml0ZTMtaw?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeHRHR3N2YUhkMXlSQWg4U2FsX2x6YmRndEk4dkFER1FlcVhQbDYyb2Z3Y2xrc01scWZGaEpraHhpN1pDTW1Qemx2VFc4ZmtrMjJZbU5ncmZUNkh3MUljdzdMVlpEa0U2SHRMX3c3N1hmZVE5VFJFRk5HaXNVaVJfZGRSRnE5OTFRNUU1NGhNenVaalZyUHdUMDVtYS1peEstSG9MYzhpTENzaG5EcVItSUNYdFdWZVJhS3daWXdWa1Y5MnhtMEo5MFJvS1djRWw0UHBmVWhhS2Fya2wxMlUxd29GcHgyODhsb3VZ?oc=5",
+     "r": "Portal Kudus"
     },
     {
      "t": "Gerakan Ekonomi Desa | Budidaya Bunga Mas Bumdes  Desa Margamulya Kabupaten Bandung #trending ",
@@ -275,8 +275,8 @@
     ],
     "w": [
      2,
-     5,
-     1
+     6,
+     0
     ]
    },
    "trend": {
@@ -299,7 +299,7 @@
      0
     ],
     "g": [
-     1,
+     0,
      0,
      0,
      0,
@@ -319,22 +319,22 @@
    ],
    "h": [
     {
-     "t": "Bandung Raya Sepekan: Begal Disikat, Pemilik Pohon Ganja Ditangkap - detikcom",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTi16N3VBNjFtMElYVWhCTDBvNFJUV2NWRkFqZW55OW5OS3M1QlFCM1NJdWtrZXFiUDVUT3VocURMcFdiZTA2d3o5Y29IVjVLd0Jzelc4cy1xWFhJYVBtXzI5SlpsNjhndEdsblktS3lVVEJzU2g4cmZFeU1QbjJuZ2lLQUw1aVZIdUF1TEo0RFFhOE9CSktJYnVzSUlia3NOeWF4TllaQ3Aybkc2V195enl5RlpySTk4TTNZanhB0gHDAUFVX3lxTE45RHktdi05cVE5ZDNLLS10dVFsWDhGaVRUVXlTT0lmR3VDT3laTDQxc0ItMHlIRDBxY2dvak9sSldrdnd1TG5BODR5WEIzVGN0alpEOWYxWjdaNFprYk5OUFdjS0g5US1HNEwzWDQ2VVg5bk04NWUyM2JBVTBRby1kNE9hWjQ3NnBSZnROczlUX3pfQVhhYUZDczBiUGZQUjZkbWZGaUNGcXFzZzBZNVhpRjRhMjZ4cFlyWkRxeTEzdEpISQ?oc=5",
-     "r": "detikcom"
-    },
-    {
      "t": "Rencana Tawuran Puluhan Remaja di Bandung Digagalkan, Polisi Sita Samurai, Golok dan Airsoft Gun - Tribunjabar.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdjdwX3o3RFdyWVV1aE9HZi1LdjdlNk5JUk5HVHVESHFiMWRmNmpmS2tkQ2xkUFNFUnRDVFBoTURMb1hzLWMtM0V5X214Q0NIT3gtelB5dW5taFAzSDcweldzaEZIS3ZIcmxvRDRnZlJWLUFZa0wzUGZKV0ZyNEpkY0p4QkRLbVJDb0h4UmhZSkhhaFpBMnRhYTI1NzQ5QVQ4MzVyU29iWk1fZ09VTWVIY3Ric0c4eHBpYldTNTJsMWpCcVE1cGowa01wSU1OSzlEN0dtWkNsUFNHUm4tVFE?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Polrestabes Bandung Inisiatif Perbaiki Jalan di Perlintasan Rel Merdeka - RRI.co.id",
+     "t": "Polresta Bandung Tangkap 13 Remaja Diduga Hendak Tawuran di Baleendah, Sita 4 Sajam - Ayo Bandung - Ayo Bandung",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlBPQVpGSE1BSVhsZTQ3bDVuMUJ2T2xKcjJnTkVCVFpBUU1FMmlGVHQtYzBDYUtxdEN5Rmd0UGlqWjI4QTZTaTAzQzkzWENjUVAtNFQtX29aRHdPdEN0V3FXcnczczJZSzdBWlZJc2tMYjJjQ1JNcXFSODZGSWROT2VvcndkLWFJX0IwNE9yd1h3TXVvbzdEZ2dGOVVnNW94bnNhVmVnbjJDQWtsOGJYWUxR?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYlJfSzJEbkl3WEV0Y2NiTUQ5MHRyTUZKRnJISndjZksyaXhnblRKN1dQSUdWc2JxbGZLYVpuV0g4QklKbVdUN2U4OEtkZUUzNFJkLUs0b1FYUkp4LXhYdzNwUXlvWnpJVnJEaXpYLUk4ZUlDNFZYeW5hQWZ4YUpMbjBwX3YwNG9yeHZ5d25pTy03Y2kwT2hTN0c1TzFOOVY1Wlpia1Z2Q01KVW84d0VGUUZMVEp1SldEMHRXd0ZycTVUdXNnQnRDeGp3MUN4d9IB0wFBVV95cUxQdnJ6enV2bmJHSUJ4dGtHX0I2czVfNWhSTEFYRlNQQnBkYVBBOHNHWXZBbEk2TFp5M2luV29mbmNCdkpMWTdBS3dORVZvYXF0RG9kT3FwcVZWWjlPaW8zRXdjclNNaDBWTTk5cnpZRENybS1Cd3VFekdyMmg2MjFwakhpelZzejV1OUdGaDZsbmk4Qm5kZ21POUV0RFVhY3JHeDBnbGdfdnFVYTgxWENXRTRoaDZJNktkV0ZjcFYyY2RyMVItS3k3RGR0QTd3VHJwM0Q4?oc=5",
+     "r": "Ayo Bandung"
+    },
+    {
+     "t": "Tim Si Jalak Polresta Bandung Gagalkan Tawuran di Baleendah, 13 Pemuda dan 4 Sajam Diamankan - Ayo Bandung - Ayo Bandung",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWU5IWWlBSzlSbVBqdjc1a0QxTy1zbVdGOXlzaFFadUxOUEZESDhqbDlPMGJ2QjE2Smhkekw1ckw0eVNoNWRwc0tkWXBfa284bDQ3N1pBeW1UdlBfTHo4Ukx2NkE5YVpsN0xqOGVaTkNUYzhUVGJJYUhKYXp4cThITnhoRU1FNWtWaktrcWp2cEdnbHdBWUx2bERwblhzZlBweHl3ZGh4SzBweGRGY1FrOVdMS1JZN3UyNHk2UWZHX1ZQUGFQRVE4Qmwtc3RpWE9jSFpfazlKSzViUdIB3wFBVV95cUxQMHJkWkZjMjJubzhkSEsyMWNiNTVpdThvWFQzSWZJazFQczc4RnFhSWZMTUhIdURuU3ZWQ2ZMQVo0ZWNqWVFTckh0c25wOHR6VThONWFraVp0R1FpYzVVSTNZZGExLVVXR3JzekxfZUg0bGY5NV9wOEtmbHJfRG5VV3RaSkZEaXVfVzdQb043NmpaZ1BlZVo4Y3JmVTNfUWhWN0pGOGVTZVdONE9qMW5uSVpxTkgxQXU1S0JtNG12cmIyal9QWDlKWWRQMVU5TmFlTHZOY0FuNnlkajdmcTk4?oc=5",
+     "r": "Ayo Bandung"
     },
     {
      "t": "Anak Berhadapan dengan Hukum Diduga Rencanakan Tawuran",
@@ -357,8 +357,8 @@
     ],
     "w": [
      1,
-     24,
-     11
+     26,
+     10
     ]
    },
    "trend": {
@@ -381,12 +381,12 @@
      0
     ],
     "g": [
-     0,
-     6,
      2,
-     3,
-     0,
+     4,
      1,
+     3,
+     1,
+     0,
      0
     ]
    }
@@ -419,28 +419,28 @@
      "r": "Satumedia.id"
     },
     {
-     "t": "400 Hektare Sawah Terdampak! Kerugian Banjir Sukamanah Ditaksir Rp4 Miliar",
+     "t": "BBWS Citarum Tangani Banjir di Green Sukamanah Residence Rancaekek",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=6dvZCeJIMl4",
-     "r": "YouTube Info Burinyay"
+     "u": "https://www.youtube.com/watch?v=gy7mCzfcQ-U",
+     "r": "YouTube BBWS CITARUM"
     },
     {
-     "t": "Detik-Detik Ibu Santai Lempar Sampah Saat Banjir Bandung, Ekspresinya Bikin Emosi!",
+     "t": "Banjir 6 Hari Rendam 80 Rumah di Sukamanah Rancaekek! 3 Danau Retensi Dikebut? #RuangNaki",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=CpYd-nSwSPY",
-     "r": "YouTube BesokSukses"
+     "u": "https://www.youtube.com/watch?v=fRfofIE1Mbo",
+     "r": "YouTube Ruang Naki"
     }
    ],
    "v": {
     "s": [
      1,
      1,
-     8
+     9
     ],
     "w": [
      3,
-     15,
-     18
+     13,
+     17
     ]
    },
    "trend": {
@@ -465,11 +465,11 @@
     "g": [
      0,
      0,
-     8,
-     2,
-     9,
      7,
-     0
+     2,
+     8,
+     8,
+     1
     ]
    }
   },

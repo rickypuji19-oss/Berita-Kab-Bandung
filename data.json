@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:43:46.807396+07:00",
+ "updated": "2026-12-31T05:36:56.778963+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,22 +8,22 @@
  "portals": [
   [
    "Tribunjabar.id",
-   31
+   29
   ],
   [
    "RRI.co.id",
-   15
-  ],
-  [
-   "Ayo Bandung",
-   13
+   14
   ],
   [
    "TemaNews",
-   12
+   11
   ],
   [
-   "ANTARA News Jawa Barat",
+   "Ayo Bandung",
+   10
+  ],
+  [
+   "jabarekspres.com",
    7
   ],
   [
@@ -31,15 +31,11 @@
    7
   ],
   [
-   "jabarekspres.com",
+   "ANTARA News Jawa Barat",
    6
   ],
   [
    "Pikiran Rakyat Koran",
-   5
-  ],
-  [
-   "bandungraya.net",
    5
   ],
   [
@@ -55,6 +51,10 @@
    4
   ],
   [
+   "bandungraya.net",
+   4
+  ],
+  [
    "Inilahkoran.id",
    3
   ],
@@ -63,8 +63,8 @@
    3
   ],
   [
-   "Radar Bandung",
-   3
+   "Bandung Berita",
+   2
   ]
  ],
  "topics": [
@@ -116,38 +116,38 @@
      2
     ],
     "w": [
-     10,
+     11,
      21,
      3
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
      0,
-     0,
      1,
      1,
      0,
-     3,
-     7
+     4,
+     7,
+     0
     ],
     "g": [
      0,
-     0,
      1,
      0,
      0,
      3,
-     1
+     1,
+     0
     ]
    }
   },
@@ -173,63 +173,57 @@
      "r": "Bandung Berita"
     },
     {
-     "t": "Hutan Hulu Rusak, Resapan Hilang: Penanganan Banjir Kabupaten Bandung Harus Menyeluruh - Melansir - Melansir",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDVIdXdIM3BCbFd3WmVsb0FBd3E4Y004cUpoc081S3cxeU1XLVdvdm50M1VnaEEyRHYzWVRUYVBNMWJlVVN0OWxya0hkc1R1bXRYNlJzQUNSTlZLejIzVDNhcjBTMjQtODhNNnhVWm91TFlrUWJWWGF4TUJ3VHRUYnVyYU91RFZwSThhTS13SFlKMUVSQ0ctemh6OFQxVG43WmotSUkwc0NxXzVlNWM2T29zcDh5MmktNFhPTURheWo4aUFE0gHKAUFVX3lxTE5IQThOS0N2T01aS25IcUxoOUc1SHBDYm1Land2ZzNCZVRBSlNDSjBBS01ja08wSFJRS3pzMHRyOGFyczVGaHBfQVhOOGZ6bEFvS1J1Y01PeG5zT3hfaXhwQzI3QXc3Q3BjOUNQMmpSbmhRUFBhRHpEVDRBUGZJaTlPY0xUR1JxYW9sZHlDWDRXbjZlSkpNck44azZwYm41aTczMlJZZGhSQ1ZwckY1VkdlNHFtSURYYmN5VGRfNUFiUkN5UHB2R2RyaVE?oc=5",
-     "r": "Melansir"
+     "t": "Berita dan Informasi konsolidasi partai Terkini dan Terbaru Hari Ini - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45N3lZMW9nYl85b2F6Qm93Qml6cXhpQ1BlbEFtWnl3OXY1VWdhTGJjekVydE5KSnNURmI0NDc0VEVkMEJZZFBDa05tdlg4ZEM1Rm9xU1hGMkVfblVZYlRR?oc=5",
+     "r": "RRI.co.id"
     },
     {
      "t": "🔴LIVE Tekanan Fiskal Bayangi Penanganan Banjir dan Sampah di Kabupaten Bandung",
      "s": "neg",
      "u": "https://www.youtube.com/watch?v=0a6jfhqc238",
      "r": "YouTube Radio PRFM 107,5 News Channel"
-    },
-    {
-     "t": "1.200 Paket Sembako Digelontorkan! Golkar Turun ke 7 Wilayah Banjir Bandung",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=I-hJh-6CduY",
-     "r": "YouTube Info Burinyay"
     }
    ],
    "v": {
     "s": [
      0,
      0,
-     3
+     1
     ],
     "w": [
      7,
      13,
-     10
+     8
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
      0,
      0,
-     0,
      1,
      1,
      3,
-     2
+     2,
+     0
     ],
     "g": [
-     3,
      1,
      1,
      0,
      0,
      6,
-     2
+     1,
+     0
     ]
    }
   },
@@ -249,50 +243,44 @@
      "r": "Tribunjabar.id"
     },
     {
+     "t": "Berita Ekonomi Bandung: Pasar, Bisnis & Keuangan Bandung - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90YUJZQzdabnhtWk56RHduTlh3dU5yRmhiRjFVRDdrY3VpRFFBVzhqQktNU01FcC1wWFcwcXNzSEFpbGRSdHhiNldhOA?oc=5",
+     "r": "RRI.co.id"
+    },
+    {
      "t": "Harga Pangan di Bandung Meroket Jelang Tahun Baru 2027! Cabai Tanjung Rp100 Ribu, Jagung Rp14 Ribu - Tribunjabar.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNks5SHJoa2VDN216a2hTN29wZ0dLczhIZGdCOEkxeG16a09rWHItUVh4bVNwODM3Y2pjTWM2LS1KMVliRFZnaVpPVUk1eTJKWld4ajRCZTZtSkM5cDFvRGhTZ3RHc2RKZTFVTUFjS3ZkOV9GeUV6My1uTXIwamdyY19IbjZlR3U5QXdFbExrb2RtekNKVFhueEJZWUQxY3ZKMXJQLURucEZSQ1dfV2c1MWkwNFl5cHY2a0ZsdkNGcXh3bGN4by0wZVhuMGx3czBoS2diTjU5eHVzV3RucGhobg?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Lanud Sulaiman Kembangkan 60 Hektare Lahan Pertanian untuk Ketahanan Pangan - RRI.co.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOczBDaGpjX0tvTzZNVDF6ZFJacF9rRUxYcDFaQmQxQ0lYSm1PMVpmdXgzb21zdXVLTm9EcXN2VzNoZG4zNF9zNTl5TVQyYlFUQTl6QTRadDFJanpsa1FRMHBqSHVnelFhbjg4MXlSM05DOXJMZFdxYnBiWEU1Vno0c0FuMWtiZmcxUU1fMjhIbXc2X0RiTzhuT0hfOE5CT2otWWtreFJmUjdxcmZSUmxpdUJ0YWdJSjgxeUE?oc=5",
-     "r": "RRI.co.id"
-    },
-    {
-     "t": "Gerakan Ekonomi Desa | Budidaya Bunga Mas Bumdes  Desa Margamulya Kabupaten Bandung #trending ",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=W1bKep0PK8s",
-     "r": "YouTube BUMDES RAHARJA MARGAMULYA"
     }
    ],
    "v": {
     "s": [
      0,
-     1,
+     0,
      0
     ],
     "w": [
-     2,
-     16,
+     1,
+     15,
      1
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
-     1,
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -304,8 +292,8 @@
      0,
      0,
      0,
-     0,
-     1
+     1,
+     0
     ]
    }
   },
@@ -319,6 +307,12 @@
    ],
    "h": [
     {
+     "t": "Mabuk dan Bawa Golok, Pemuda Berjaket Serigala Selatan Diamankan Polisi di Alun-alun Ciparay - Jurnal Soreang",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdGpQNnZ3a3l2R3RubE1FcWxZbEM1QzdUZVk1QUNTVmszRkROSUFueXBEc2tMaWJrZzNGSHBJamNzczBjaU1DWHZ3MzRXYXdGXzEwNDlabk9HeVk1TGVRUmRJZ28xVkk1VnZEclF6aC1ySXRLUGZaamYwSGdQTmZRMHpFUUpZRG05V2NsYTZkeXg2bU5fSWhta3k1Z0ZoNGFYY1h3ei1JclZMR3gtZ0R3OUV4QktMTm9KRjlod25DQlVCa25kaENLRGxLakt3SWk2LTJJOW1sTGY5ZTFrZGNB?oc=5",
+     "r": "Jurnal Soreang"
+    },
+    {
      "t": "Guru Besar Hukum Tata Negara UIN Bandung Uu Nurul Huda Masuk World Top Scholar di ScholarlyIndex - Tribunjabar.id",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMmt5SDFOVXgtTnVIYU1kTXpyZVdaMUR2eVZGc2ZVdzlacDBFUnRSSk5FR0phMFRuR1BrWE9LU2pEV3JjQXZZbmVaOHhHazJ0V3hEa1lYOW52d2NqRjNWRVpQSlJrRDJVUnZ1VDF3ZTIxa0p4VVBOWnp3dFdGdjh2T3R5NDRGaDlmYmVvd19obEdHczk5ajgtQ3ZMM21zLUJENTRXWHhEdzdiRllBbTByZk5kV193TUp4YVpDam5tTDJ4dkZNbllZQ0tscUFKM2RhNVE2YVRxYnB0d0Ixc21kRg?oc=5",
@@ -329,12 +323,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnFmU3JJZkhBS0hEUFFZR3RNRllGV3ZZekhzRXh2eTlZMnRDcmZtNF9LT21la0JxN3hmcUFGbFVFckR0NUZMUXJmRmZFNzdMUDIyYnIzaTBzYWN3aFdUdlozRG1taWdZNFNhX2dERDZZRXk3MG1IeHA5UTV0U0loS3JPRndxd2tKajNORUM4V0hVVV9EOXFyVllpWjNaNmxFRzhIendCdWJuMlpZLTg5UDNhSlBHSjQ0a1hWaXZhXzdfTFgyV0JfQUNTWW9yZEg4QWlsanozekM?oc=5",
      "r": "jabarekspres.com"
-    },
-    {
-     "t": "Kendaraan Masuk Bandung Naik 200 Persen, Polrestabes Antisipasi Macet di Pasteur hingga Lembang - Tribunjabar.id",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX2xVNnp4d1liQkM4encwWGpXRFRkWXZ0MVV1LTFEVjZfTmhLQnRKRHBoTjJiX3RZMkRWTUFHTjZrOEMtdXh4aWdCMENVTEd2MXJzYU9EVDlFdlhjRFQtUlY2dkN5N0IwV0tDNEhGZ183ellYcFlBQWlMRk9QaG1EdFV4SHdPc3lNRlVRNDQ0S045d0YtZUcwM2U3SGpLRnR5dTZ6eEl1dHZkZHEwTjdjUHg2czA5S1ZSeFNud1JIVFFYRjlmbHd0TzlHLWFBN1k4M1Zkb21yVU83bk41SVE?oc=5",
-     "r": "Tribunjabar.id"
     },
     {
      "t": "Diduga Begal, Seorang Pria di Arjasari Kabupaten Bandung Diamankan Warga",
@@ -352,24 +340,24 @@
    "v": {
     "s": [
      0,
-     5,
+     3,
      0
     ],
     "w": [
      0,
-     25,
+     21,
      5
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
      0,
@@ -383,11 +371,11 @@
     "g": [
      0,
      0,
-     0,
      1,
      1,
      2,
-     1
+     1,
+     0
     ]
    }
   },
@@ -413,10 +401,10 @@
      "r": "Radio PRFM"
     },
     {
-     "t": "Bandung Diserbu 48.000 Kendaraan, Ini Jalur Rawan Macet Halaman 5 - Kompas.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRFR2LWQ1Z2ZNS09OM195MWo5YjhiWFJmcWQxQ3ZzY2x2YUFvc0EyV1dzT1FNSDN3UktyQmVkeHRjNjB6ZWZ3OFJzVUw2QTh3TWZfMXg2WjBtYkJDaTV5eXJSSXJFUEpZTUNCS3pOQVQxcG0tV1pYdldvaElBNUtNYno1Ym05NENIYml0VFA2Q05uWjAtSTJ2NzJQaEhNdXE4eFJicVBxZEJRWlBLZlZEME9lNGtRQQ?oc=5",
-     "r": "Kompas.com"
+     "t": "Hutan Hulu Rusak, Resapan Hilang: Penanganan Banjir Kabupaten Bandung Harus Menyeluruh - Melansir - Melansir",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDVIdXdIM3BCbFd3WmVsb0FBd3E4Y004cUpoc081S3cxeU1XLVdvdm50M1VnaEEyRHYzWVRUYVBNMWJlVVN0OWxya0hkc1R1bXRYNlJzQUNSTlZLejIzVDNhcjBTMjQtODhNNnhVWm91TFlrUWJWWGF4TUJ3VHRUYnVyYU91RFZwSThhTS13SFlKMUVSQ0ctemh6OFQxVG43WmotSUkwc0NxXzVlNWM2T29zcDh5MmktNFhPTURheWo4aUFE0gHKAUFVX3lxTE5IQThOS0N2T01aS25IcUxoOUc1SHBDYm1Land2ZzNCZVRBSlNDSjBBS01ja08wSFJRS3pzMHRyOGFyczVGaHBfQVhOOGZ6bEFvS1J1Y01PeG5zT3hfaXhwQzI3QXc3Q3BjOUNQMmpSbmhRUFBhRHpEVDRBUGZJaTlPY0xUR1JxYW9sZHlDWDRXbjZlSkpNck44azZwYm41aTczMlJZZGhSQ1ZwckY1VkdlNHFtSURYYmN5VGRfNUFiUkN5UHB2R2RyaVE?oc=5",
+     "r": "Melansir"
     },
     {
      "t": "Ditegur Buang Sampah Saat Banjir, Jawaban Ibu Ini Jadi Sorotan!",
@@ -435,41 +423,41 @@
     "s": [
      1,
      4,
-     11
+     10
     ],
     "w": [
      7,
-     16,
+     15,
      14
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
      0,
      0,
      0,
-     0,
      4,
      2,
-     2
+     2,
+     0
     ],
     "g": [
-     1,
      0,
      0,
      1,
-     10,
      9,
-     4
+     9,
+     5,
+     0
     ]
    }
   },
@@ -501,57 +489,57 @@
      "r": "Inilahkoran.id"
     },
     {
+     "t": "inilah dia tagline PGRI KAB BANDUNG yang selalu welll …. sepalu dipekikan di setiap acara",
+     "s": "pos",
+     "u": "https://www.youtube.com/watch?v=gm8PRWm3uP8",
+     "r": "YouTube Yudi Sulton"
+    },
+    {
      "t": "160 Peserta Bergerak! HIPKI Bandung Genjot Mutu Lembaga Kursus Lewat Sipermata LK",
      "s": "neu",
      "u": "https://www.youtube.com/watch?v=VLMP2EKbaU8",
      "r": "YouTube Info Burinyay"
-    },
-    {
-     "t": "Cucun Desak Perbaikan Sekolah Usai Puting Beliung",
-     "s": "pos",
-     "u": "https://www.youtube.com/watch?v=iMPvkd63b4g",
-     "r": "YouTube PKBTV "
     }
    ],
    "v": {
     "s": [
      2,
-     11,
+     12,
      0
     ],
     "w": [
-     3,
-     18,
+     2,
+     17,
      2
     ]
    },
    "trend": {
     "d": [
-     "Kam",
      "Jum",
      "Sab",
      "Min",
      "Sen",
      "Sel",
-     "Rab"
+     "Rab",
+     "Kam"
     ],
     "p": [
+     0,
+     1,
+     0,
+     0,
      2,
-     0,
      1,
-     0,
-     0,
-     1,
-     1
+     0
     ],
     "g": [
      0,
      0,
      0,
      0,
-     0,
      1,
-     1
+     1,
+     0
     ]
    }
   }

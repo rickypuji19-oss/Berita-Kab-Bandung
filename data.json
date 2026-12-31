@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:36:56.778963+07:00",
+ "updated": "2026-12-31T10:17:59.090617+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,7 +8,7 @@
  "portals": [
   [
    "Tribunjabar.id",
-   29
+   30
   ],
   [
    "RRI.co.id",
@@ -16,15 +16,11 @@
   ],
   [
    "TemaNews",
-   11
-  ],
-  [
-   "Ayo Bandung",
    10
   ],
   [
-   "jabarekspres.com",
-   7
+   "Ayo Bandung",
+   9
   ],
   [
    "Kompas.com",
@@ -32,6 +28,10 @@
   ],
   [
    "ANTARA News Jawa Barat",
+   6
+  ],
+  [
+   "jabarekspres.com",
    6
   ],
   [
@@ -55,16 +55,16 @@
    4
   ],
   [
+   "Satumedia.id",
+   3
+  ],
+  [
    "Inilahkoran.id",
    3
   ],
   [
    "Ragam Daerah",
    3
-  ],
-  [
-   "Bandung Berita",
-   2
   ]
  ],
  "topics": [
@@ -79,46 +79,46 @@
    ],
    "h": [
     {
-     "t": "Apresiasi Peresmian Jembatan Sukabirus, Ketua Komisi C : Bukti Pemerintah Hadir Menjawab Kebutuhan Masyarakat - Galamedia News",
+     "t": "Sambut Tahun Baru 2027, Pemkab Bandung Gelar Wayang Golek Putra Giriharja 3 di Lanud Sulaiman - Satumedia.id",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYkRiaE5WNEN5UURzVWhjdU9tM3AwWDFkcVFzbVdORF8wdGNkR0l1MmFROW5BUzJLQ0lvMHNBczlHNHNETFBhSXFUQzEwZDdBb0Y0czk0SERTdTJWNnJhbF83SWRsR3lsU0dpZFBBR3FvdGJOdjROQWg0Y0RZZEszREJ4Y1BXNUZSOS1OaE4yR3NyUVJZVktTRGxWX3h6dFhvRjJ6V1o2XzVPRU9BWGpkMS1SWDFWaEtQaG81RmlXQXZZUFBKN3RnTXlVQjdPZnY3bkZ3WDN1Z0FUS3o2YmVGSDdKSkpYYnFoTGRIM1VSUUZ1OE9q?oc=5",
-     "r": "Galamedia News"
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWmlhNUNWdDYzazRvYnVDa29RRjJjeTk1RXd6OG80aHVMa3FoLWl6U2oyX0xlUGJuTGI4T3IzWlNidjM5ODk1bmlBNVdadUJwY29EQ0t6MkZuZF9iekRCLTJVV1hpQ0FQcmFISk9IRHdaSllfSGFkMUNpMnloSUgyUWFGempiMDFFTDNwdHdURGdQMFRNT3JCMF9qZFF4VDhPQ1hicnVrbTlobHl2WFg4LUtHa3BTdzdOYkREczNjVmxyWWdJZTE4Uw?oc=5",
+     "r": "Satumedia.id"
     },
     {
-     "t": "Ali Syakieb Tekankan Perang Melawan Narkoba, Resmikan Posko P4GN Kabupaten Bandung 2026 - Galamedia News",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU0FtbUV1OC0xTkdWd0wzeHlVLW96bVFSdjQ0bE1fd0pFcklONHBsb2kza2FBaVN2QmFLM1ljaEJEZmxmTVY0blN2SHBjNktiZFZtZElkSzNUejJiWHBtUzhQMlVyaDEzTlFKNXBUcDE0WnJDOVJ2NWZ6bDg4ekNsV1RQRXBockh3MEt3cnRVUTdQTnZDWTVIbDd4Wmx2LUVBLW9oT21JS1BuVTUxMzNhY29ONGN6V3RKZ1pfMmgxRHJlM05fMW5lQkpmcGJKWDBPSDUxN1pBek42QQ?oc=5",
-     "r": "Galamedia News"
+     "t": "Pemprov Jabar Ungkap Penyebab Banjir Berulang di Pasteur Bandung - MediaKompeten",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXbnVRTW1yN3E4elZnSElHa256dnBHUTcwRWt4RnpBaENRQmJ0aTRZakFWTXk5LU4wXzNFMFFrdjB3X24xb2d2Q1pXaGRhZXlKTUFwVDJNRTNSeXpfdExfQ2k3X0FtdHlSaUQzb1lsdk1rNkdRQXVhUA?oc=5",
+     "r": "MediaKompeten"
     },
     {
-     "t": "Lanud Sulaiman Kembangkan 60 Hektare Lahan Pertanian untuk Ketahanan Pangan - RRI.co.id",
+     "t": "Lanud Sulaiman dan Pemkab Bandung Kolaborasi Kembangkan 60 Hektare Lahan Pertanian - Satumedia.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOczBDaGpjX0tvTzZNVDF6ZFJacF9rRUxYcDFaQmQxQ0lYSm1PMVpmdXgzb21zdXVLTm9EcXN2VzNoZG4zNF9zNTl5TVQyYlFUQTl6QTRadDFJanpsa1FRMHBqSHVnelFhbjg4MXlSM05DOXJMZFdxYnBiWEU1Vno0c0FuMWtiZmcxUU1fMjhIbXc2X0RiTzhuT0hfOE5CT2otWWtreFJmUjdxcmZSUmxpdUJ0YWdJSjgxeUE?oc=5",
-     "r": "RRI.co.id"
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTRmZ3BGVVJNYlFBLW1hZV9uMkZDSHI2b3VjNk9RQmg2bEdncmM0ZmVxUG1ORzUteHRqQ3BNMHJOU3ZtazM3RGhOMEhtQU5yQlFLNlVyX0tmR2FPeWJKamFrbHJ0V1R6Q2tqY2FmU0pWTWx5OTdiQ2ZUUEZ0MXFhWmpTUy02Z214NTFSc0tONnhUQ013UE44bnhzbnhNbDh2N1owandOZEp5MldvZVdWMjVMVUNTa3ozV2lV?oc=5",
+     "r": "Satumedia.id"
+    },
+    {
+     "t": "🌏Lanud Sulaiman dan Pemkab Bandung Bersinergi Perkuat Ketahanan Pangan ",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=Elfff8wzZtE",
+     "r": "YouTube PEN SULAIMAN"
     },
     {
      "t": "7 Bulan Hilang Tanpa Jejak! Misteri Penyanyi Muda Bandung yang Ternyata Terkubur di Belakang Rumah",
      "s": "neg",
      "u": "https://www.youtube.com/watch?v=2QMFdppZ9qY",
      "r": "YouTube CERITA KRIMINAL"
-    },
-    {
-     "t": "PWI Kabupaten Bandung Resmi Dikukuhkan, Perkuat Solidaritas dan Profesionalisme Pers",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=77RDhmQtSAY",
-     "r": "YouTube REPUBLIKA Jawa Barat"
     }
    ],
    "v": {
     "s": [
      2,
-     5,
+     6,
      2
     ],
     "w": [
-     11,
-     21,
-     3
+     13,
+     19,
+     4
     ]
    },
    "trend": {
@@ -136,9 +136,9 @@
      1,
      1,
      0,
-     4,
+     5,
      7,
-     0
+     1
     ],
     "g": [
      0,
@@ -147,7 +147,7 @@
      0,
      3,
      1,
-     0
+     1
     ]
    }
   },
@@ -192,9 +192,9 @@
      1
     ],
     "w": [
-     7,
+     6,
      13,
-     8
+     9
     ]
    },
    "trend": {
@@ -211,7 +211,7 @@
      0,
      0,
      1,
-     1,
+     0,
      3,
      2,
      0
@@ -222,7 +222,7 @@
      0,
      0,
      6,
-     1,
+     2,
      0
     ]
    }
@@ -307,6 +307,12 @@
    ],
    "h": [
     {
+     "t": "Polisi Siaga di Asia Afrika hingga Dago, Ini Aturan Ketat Malam Tahun Baru 2027 di Bandung - Tribunjabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOalV1TUpjUlhWMTBPakFMalpYTFFRQVdlNGVJanBOZVc3ckJpRnBvSHo1NGlycEw2RDNhQnQ3T0p3WjVyVVNnaldYWXhyQ2R0SGFrMGxZZkk4MWF4U2wwbFBLNGhrR25xSmJIcUpENklCWk1EY1dHRVFjWF9ST0FwTWR4ckFpVGJkTXpqWktsem1nQlJ5QzA1RzBCUzBCT2Q2X21mWFZhd2kteU9XS2dSMmRLWmJBWUNYSGgxQzZuMXRLRjc3LTdQMk5yOTBXbzY2MlZkSlo1SQ?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
      "t": "Mabuk dan Bawa Golok, Pemuda Berjaket Serigala Selatan Diamankan Polisi di Alun-alun Ciparay - Jurnal Soreang",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdGpQNnZ3a3l2R3RubE1FcWxZbEM1QzdUZVk1QUNTVmszRkROSUFueXBEc2tMaWJrZzNGSHBJamNzczBjaU1DWHZ3MzRXYXdGXzEwNDlabk9HeVk1TGVRUmRJZ28xVkk1VnZEclF6aC1ySXRLUGZaamYwSGdQTmZRMHpFUUpZRG05V2NsYTZkeXg2bU5fSWhta3k1Z0ZoNGFYY1h3ei1JclZMR3gtZ0R3OUV4QktMTm9KRjlod25DQlVCa25kaENLRGxLakt3SWk2LTJJOW1sTGY5ZTFrZGNB?oc=5",
@@ -317,12 +323,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMmt5SDFOVXgtTnVIYU1kTXpyZVdaMUR2eVZGc2ZVdzlacDBFUnRSSk5FR0phMFRuR1BrWE9LU2pEV3JjQXZZbmVaOHhHazJ0V3hEa1lYOW52d2NqRjNWRVpQSlJrRDJVUnZ1VDF3ZTIxa0p4VVBOWnp3dFdGdjh2T3R5NDRGaDlmYmVvd19obEdHczk5ajgtQ3ZMM21zLUJENTRXWHhEdzdiRllBbTByZk5kV193TUp4YVpDam5tTDJ4dkZNbllZQ0tscUFKM2RhNVE2YVRxYnB0d0Ixc21kRg?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Tak Beri Ruang Pembuat Onar di Malam Tahun Baru 2027, Polresta Bandung Siap Tindak Tegas Pelanggar - jabarekspres.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnFmU3JJZkhBS0hEUFFZR3RNRllGV3ZZekhzRXh2eTlZMnRDcmZtNF9LT21la0JxN3hmcUFGbFVFckR0NUZMUXJmRmZFNzdMUDIyYnIzaTBzYWN3aFdUdlozRG1taWdZNFNhX2dERDZZRXk3MG1IeHA5UTV0U0loS3JPRndxd2tKajNORUM4V0hVVV9EOXFyVllpWjNaNmxFRzhIendCdWJuMlpZLTg5UDNhSlBHSjQ0a1hWaXZhXzdfTFgyV0JfQUNTWW9yZEg4QWlsanozekM?oc=5",
-     "r": "jabarekspres.com"
     },
     {
      "t": "Diduga Begal, Seorang Pria di Arjasari Kabupaten Bandung Diamankan Warga",
@@ -340,7 +340,7 @@
    "v": {
     "s": [
      0,
-     3,
+     4,
      0
     ],
     "w": [
@@ -423,11 +423,11 @@
     "s": [
      1,
      4,
-     10
+     8
     ],
     "w": [
      7,
-     15,
+     14,
      14
     ]
    },
@@ -453,8 +453,8 @@
     "g": [
      0,
      0,
-     1,
-     9,
+     0,
+     8,
      9,
      5,
      0
@@ -495,21 +495,21 @@
      "r": "YouTube Yudi Sulton"
     },
     {
-     "t": "160 Peserta Bergerak! HIPKI Bandung Genjot Mutu Lembaga Kursus Lewat Sipermata LK",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=VLMP2EKbaU8",
-     "r": "YouTube Info Burinyay"
+     "t": "Asal-usul Kabupaten Bandung: Ibu Kota Soreang, Kawah Putih? 🌋 #Shorts",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=blzdKqib_Mk",
+     "r": "YouTube Kisah Lensa ID"
     }
    ],
    "v": {
     "s": [
-     2,
-     12,
-     0
+     3,
+     11,
+     1
     ],
     "w": [
      2,
-     17,
+     16,
      2
     ]
    },
@@ -528,7 +528,7 @@
      1,
      0,
      0,
-     2,
+     3,
      1,
      0
     ],
@@ -537,7 +537,7 @@
      0,
      0,
      0,
-     1,
+     2,
      1,
      0
     ]

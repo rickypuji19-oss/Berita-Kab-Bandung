@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:16:19.371128+07:00",
+ "updated": "2027-01-02T18:53:16.764175+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -8,22 +8,22 @@
  "portals": [
   [
    "Tribunjabar.id",
-   25
+   24
   ],
   [
    "RRI.co.id",
-   18
+   23
   ],
   [
    "TemaNews",
-   12
+   13
   ],
   [
    "Ayo Bandung",
-   10
+   9
   ],
   [
-   "jabarekspres.com",
+   "ANTARA News Jawa Barat",
    6
   ],
   [
@@ -35,7 +35,15 @@
    5
   ],
   [
+   "jabarekspres.com",
+   5
+  ],
+  [
    "Koran Gala",
+   5
+  ],
+  [
+   "Radio PRFM",
    5
   ],
   [
@@ -47,24 +55,16 @@
    5
   ],
   [
-   "Jurnal Soreang",
+   "opininews.com",
    4
   ],
   [
-   "ANTARA News Jawa Barat",
+   "Jurnal Soreang",
    4
   ],
   [
    "Pikiran Rakyat Koran",
    4
-  ],
-  [
-   "Inilahkoran.id",
-   3
-  ],
-  [
-   "Satumedia.id",
-   3
   ]
  ],
  "topics": [
@@ -79,46 +79,46 @@
    ],
    "h": [
     {
-     "t": "Di Nagreg, Bupati KDS Menemukan Makna Lain dari Pergantian Tahun - Depost Jabar",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3JYZHhfQUZ2ZzVqbi1tZ2lXYjZzOHdnMTdQSHhGbXhjZE5ISjltRlhMT1pZWlRJTDB1UjB0NlE5LTNWZkQtdy1Zd2tLaUZoblY0cC1yM2tmbnlYRnVYRm5yZmVSR0JKV1ZQWnE0NXpnSnZyYjhKUHZBdWtOV1hRZzVRZHd6SFQxUzA2QUFnR081N18wZVpianlWeHN1MFN3OExGMFBOTGx4M0N2?oc=5",
-     "r": "Depost Jabar"
+     "t": "DPRD Soroti Tiga PR Besar Pemkab Bandung di Awal 2027: Banjir, Sampah, dan Infrastruktur - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQktZR3liYVpPUDRPZ0tjSFB5b0ctbUVGRkFzNXlScGpzX1NITncxTzJGNTlrYWJIdl9zdUZYbmNudVZLRGVzWWlNM21xYjlGMDUxYW9NZXVYa0RHQ3ZIWW1kOHdqa1NpOVQ2TklZaDdKR0gxS2FUdUpWc3dnVHRJcHgwdjl3NVlTQTBCTWhUX2pvLVJGMF83YVlneXp3NWE4OGc1UlMyUjVfblpQYTUzUDk1dlI0Z1R5LUFmcHVZVVRtYm41b1NlcXZGcHZwM3d4Vnc?oc=5",
+     "r": "Tribunjabar.id"
     },
     {
-     "t": "Gaspol Libur Tahun Baru, KDS Sambangi Warga Nagreg di Hari Pertama Tahun 2027 - Galamedia News",
+     "t": "Tak Kenal Libur, Bupati KDS Sambangi Warga Nagreg di Hari Pertama Tahun 2027 - media investigasi mabes",
      "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnpqdDZBNWtDVWs0NXhMLVpicUx2SWxydHhIZHJ6RnVxckIwclZEWUpBR0dTNGxjVG00TlpIM0RGeXlDNHRKVGFJcHJ4T1JKZWF3UnlwbDdQSFdyMUVmaUdNWC1pdEprQzd3dzhKWnF4QWJkQjR6WmdDQUE4UjNNZm5QNWNrMEtRb0Y0MzU0dUhFTy0zN3RaZXRncm96TDUwOTB4bHhNUFBnYm9ib0xqYXdzZE9yS3BqN1NObjdlYTdjendmUmpwUTdNYUw?oc=5",
-     "r": "Galamedia News"
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRElZdWxfTGdhTkZzSVZlR2NnZGU3cklxbGZjWkd5dmxLQWs5Skwwc3NpUWlMZnl4X2c5VkNMelQ2ejZNcVI1S29jZDAyb2E5OWUwc3ZReXlXWFJpUlpmUDVmT243cmZwRS1ucktaWWxTQ2VhanMwQ3B0bFNoUDQ3aVd0NGpRbXFZMDVaNl91MHd0UnN4d2xoLXFEaTNpQlFtcjRRRjdWRUVvcGY2eE1PN19jNmNwMUxycjl3bDlIVHM?oc=5",
+     "r": "media investigasi mabes"
     },
     {
-     "t": "Tahun Baru 2027: KDS Minta Maaf Soal Penanganan Banjir dan Akan Terus Melakukan Langkah Konkret Penyelesaian - Galamedia News",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMDlfb09XZnJlT3ViMng0RF9xdmh4VVBCejVrZTRQbENfWnZ4R3M0cFgxVm5oYlgtWGcwT3ItV2dXb3ZtdXprajVVR3pWUUxMZFZWYXRUaVhtYVhNSy1rS1lhbEwxb1lDWXFuSXFUTkZFb18wZGhQLWEzLUE2RVhCRjRVd0xuZENLVGRNdEU2UDZXVnhsMUFoeEpqdWVyTi1lODZ0Y1FtNlBTOGcyZzYxRmN0UzZhLUEtM2NHdEJuSF9OOVJ2LXpXdlFZRE9DbkRwdE9feVN3cHdEaGFOZTdpS0QyVW52b01ycmFnWXRWRW9jUDFVWGc?oc=5",
-     "r": "Galamedia News"
-    },
-    {
-     "t": "Puluhan Tahun Tenggelam! Warga Jadek Kopo Akhirnya Bisa Bernapas Lega #Shorts",
+     "t": "Bupati Bandung jak Masyarakat Terus Berkarya dan Optimis Hadapi Tantangan - RRI.co.id",
      "s": "neu",
-     "u": "https://www.youtube.com/watch?v=zAggkiKTxHU",
-     "r": "YouTube ND1977"
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcl9GSzB2dnBfTFZrYkJJbzJuS1ZScl9oSjNSc1Bia0lqbnBLZXBxVWVNSXpBMGkzdGR5bkhuUmhGWU1ZWWJPU19EMm91WEZISFdrUEFHNFRyaUdBV2N4UmN0UnNyTUFjU0VBTjdvM3BleFpuNzdnWG50R1AxU0F5Z3ZwMzZ5bm1oY0VOM1YtRzFjd1BLUlhtVjFLdGtpLW82cGFJQ0Z0dDJCWDdxOWZqMVlLdWdQQkk?oc=5",
+     "r": "RRI.co.id"
     },
     {
-     "t": "Sambut Tahun Baru 2027, Lanud Sulaiman dan Pemkab Bandung Hadirkan Pagelaran Wayang Golek ",
+     "t": "KETIKA PEMKOT DAN PEMKAB BANDUNG SALING LEMPAR TANGGUNG JAWAB , PEMPROV JABAR TURUN TANGAN",
      "s": "neu",
-     "u": "https://www.youtube.com/watch?v=ICSB4ejyj34",
-     "r": "YouTube PEN SULAIMAN"
+     "u": "https://www.youtube.com/watch?v=TUr5C5boC3g",
+     "r": "YouTube INSAN RAHMAN"
+    },
+    {
+     "t": "Viral! Dugaan Parkir Liar di Kawasan Pemkab Bandung, Oknum Petugas Dishub Jadi Sorotan!",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=xAuF3jnTwlo",
+     "r": "YouTube Ulas Bandung"
     }
    ],
    "v": {
     "s": [
      1,
-     8,
-     2
+     9,
+     3
     ],
     "w": [
      17,
-     22,
-     4
+     23,
+     5
     ]
    },
    "trend": {
@@ -135,10 +135,10 @@
      1,
      0,
      0,
-     2,
-     7,
-     7,
-     1
+     0,
+     6,
+     9,
+     2
     ],
     "g": [
      0,
@@ -147,7 +147,7 @@
      1,
      2,
      3,
-     0
+     2
     ]
    }
   },
@@ -161,22 +161,22 @@
    ],
    "h": [
     {
+     "t": "DPRD Soroti Tiga PR Besar Pemkab Bandung di Awal 2027: Banjir, Sampah, dan Infrastruktur - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQktZR3liYVpPUDRPZ0tjSFB5b0ctbUVGRkFzNXlScGpzX1NITncxTzJGNTlrYWJIdl9zdUZYbmNudVZLRGVzWWlNM21xYjlGMDUxYW9NZXVYa0RHQ3ZIWW1kOHdqa1NpOVQ2TklZaDdKR0gxS2FUdUpWc3dnVHRJcHgwdjl3NVlTQTBCTWhUX2pvLVJGMF83YVlneXp3NWE4OGc1UlMyUjVfblpQYTUzUDk1dlI0Z1R5LUFmcHVZVVRtYm41b1NlcXZGcHZwM3d4Vnc?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
+     "t": "Kader PKB Kang HDM Salurkan Bantuan Sembako Kepada warga di Solokanjeruk - TemaNews",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3pLU3RkRE9LRVo3TEtjQzJza2tBUjhtelNBWmZuWWFteS1ETkNBamowc21qaU44NG5sZXdLQ2FLMVRMV3lrZEFLX0NiWjVFaF9xZXlNNFNpNjNlUnRaZHRhZGxaVmZJYlNydnM0UGNZUWp6ckNXZVdjRm8wTTdWRzFjR05HU296YTd6YllJaEVieVFrVVJiamFRNVY?oc=5",
+     "r": "TemaNews"
+    },
+    {
      "t": "Sambut Tahun 2027, Ketua DPRD Kab. Bandung Ajak Elemen Masyarakat dan Pemangku Kepentingan Perkuat Kolaborasi - Bandung Berita",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHpWSDduY3NIR3hmcEdiYS1HVzFqa1dIX1U2RmszRzJsYkxUMGpyNnp3VEROdVN3OFoydWZweVJkQTY4aG94VTdqUmdrbWFZMGdaOEotWDg2Um1Cd1VBVy13OVFiekZxdFRqRVVIZ1g4ZUtxZzFxaG9GN2hRREJsT3VNRWY3ekdfcVZBXzVCcGNZU0JubFF6dUg3NU9kNkhJOXVYMktTMmc4UHN6Zno1bmJnUmw3QjJOTVE0bUVjdHdqeEY5b0NuQlZGRkhXc2c?oc=5",
      "r": "Bandung Berita"
-    },
-    {
-     "t": "Keluarga Besar Inspektorat Kabupaten Bandung Mengucapkan SELAMAT TAHUN BARU 2027 - TemaNews",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVBlcjR1dUltSUk3dUNfTWgxNGVYcTl3UzhOdTMzV2VjOGNmTzdvUlFCcUpodjRFZ2tjMDd6WVBlcjdLQ2djbXVrMTFEQTl2NXZMZi1nVVRqUG5vNHpOczFUdUZmNU0yN1JOMzFjV25iMDRBdEpHZGpqcFFYd3NMS2NpLVBpc0JvUHRwZlhfMkw2bmUwU0lseHQyVDcxSUU4NVhqZ1hNRQ?oc=5",
-     "r": "TemaNews"
-    },
-    {
-     "t": "PDAM Tirta Raharja Naikkan Tarif 1 Januari 2027, Wakil Ketua DPRD Kabupaten Bandung Sentil Kualitas - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSUF6ak5OakNlRWpfOVpTc1Y3SXdOcldVc2RmRGxrV2xwbDI3Wm1JV00xNGN4LVctdmNiQ1JBbGpnWlJVdmRpUUpVMWpOZ29iM0NKdk9TLVM2OHF0SnZEQndlTVV5c21XRl8yTEZya1phRHNjVzJKY2ZneWlsLVE3aHFGcHRvMlZicEZFTlQzM2xZNXBfWnNHZFBfeDBNdlNXVC1yVlB5Ym5KYnBTclBOTEhpb193Q0lzeFdXUm5uYVZGUXVReDFLT0lGOER3ZFJKTEtaZEQ5eGtYQ05QNW5STXhHcw?oc=5",
-     "r": "Tribunjabar.id"
     },
     {
      "t": "🔴LIVE Tekanan Fiskal Bayangi Penanganan Banjir dan Sampah di Kabupaten Bandung",
@@ -193,8 +193,8 @@
     ],
     "w": [
      8,
-     17,
-     8
+     18,
+     9
     ]
    },
    "trend": {
@@ -223,7 +223,7 @@
      2,
      0,
      1,
-     0
+     1
     ]
    }
   },
@@ -237,21 +237,21 @@
    ],
    "h": [
     {
-     "t": "Pedagang Bandung Khawatir Harga LPG 3 Kg Ikut Naik Seperti Priangan Timur Mulai 1 Januari 2027 - Tribunjabar.id",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ1dlSk1fTGJTemlKa3VzeXpVQndLWUhQWGdTQW8zWGRwUXNNZHVrR21yQUZBYXhMMlAydlZWc2w2cUptSzhNX3ZXdncwYkdfYjRYMGN3MlRjUFEzR0g5Y1VfTHhsUXNacDlYY2xjc2w0Rmg0dmQwOEtXR3QzYzVwcFFQbW80Z0VuYjNlYXhULXNDdWxzZlA2NlNudUQtNEt3cXBWRFRWcDhwc0RRUWZ4RVU1dzAydXdUdjRFZnFYbWZKXzhqeE96NEFtc1p4dkQ0WjJncHdNLTFBelNQVlE?oc=5",
+     "t": "Harga Sembako Masih Tinggi di Awal 2027, Pedagang Pasar Kosambi Bandung Keluhkan Modal - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjNETmZHV29oZnZ2aTUwcmhLanhDX2JQUlRJQ3FnYURVOF9fS0tWbWhiM3N2NTBiVnNzWEVudjlwZnBKRlVObnFQODgzRTlPMmlDSDVJa29sQ00wd3doTFFEZ01XdktZWXhiUWhqVFpFS1RUcHNxc0l6eEwtb1l1YTloR1dZNDQ5bmV2M2hRaXZ1RjRxYl84ZGhlQ3VmQUw0MWRPSG5YdlQ2ckFuS2lXUlAwVWhYdllmU2FWU19xcERaTDRjOVJNNUhCMUhveldzMXc?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Tutup Tahun 2026, Ketua PWI Kabupaten Bandung Serahkan Plakat Penghargaan kepada Kapolresta Bandung - Jurnal Soreang",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeW05OGNDOWZVTkdNUlVEZkdHcjVOSFMzUTZVMmJhbThvSEhUSnNkQW53T3B3T01jb2NkYy1ybi1ER29CdlRZdnhGV0p1c3ZsRXB6MXZUTEhkdWcyOTlkMEJCQklOTzdTRm5WQmpXZFpoaDNJbFh2V0JRLUg2WDNWZU92ZEpaSVFJWFROWWFjNzY1LU1LVlRKZnRLeGgyYTlZbVdfUENkM2pTUThPNUs4di1Ib1VzdHlGaFNsbko3QzZFc0JzaURSNzlnSkZUSVU5OWNoQWU3VnB5MnNYaEhPcEFiaERSVXFh?oc=5",
-     "r": "Jurnal Soreang"
+     "t": "OJK Jabar Perkuat Sinergi Perluas Akses Pembiayaan UMKM yang Sehat - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmtEZjF2eFR0aUlSM1FVbXhUY2NRQXUyUzVHYlZNU0x0OUNLWDV2S05EQnI1VVhwS2VDRmRnRXUwc0dXZ1lqR1Z0ckNyUXB5ZWd3bVdUaE1rb0ZVWHFfWHhyTjFpQUFoZDR2V0EtSXR5V2FNZmhjSFlSbTVORWotZW12dHgteVlsc3Y4M2R6RVU3djBIQVFJQmVVRUdJcGVMNnBOa0swQ255WmRKQlVRZFlla00tbzJH?oc=5",
+     "r": "RRI.co.id"
     },
     {
-     "t": "Dedi Mulyadi Terbitkan SE, Warung Makan Mikro di Jabar Tidak Boleh Dipungut Pajak - Tribunjabar.id",
+     "t": "Pedagang Bandung Khawatir Harga LPG 3 Kg Ikut Naik Seperti Priangan Timur Mulai 1 Januari 2027 - Tribunjabar.id",
      "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1pJblZ1VHE3WGtEdzhVX0dWdHdMWFJfdWtpU0s3QTQ1LWgtMnRHbkFrejFseXdmYmI1WmxZWHF4T2JPaTJGSWxNNkc4UjZfSkVnTzdRT3JjeXVURnhNQVoweVNybllodzAyWENXbmRWbjFSTmcyU0NLZjZLd2lLZDhvY0pqQVRGMFc1bThMRjRpQmdUUm50OGhITWpXNExUd2JRMWlMdC10Y1NzLThvSjJobE92cXEtaU9VT0k4YTcwSTJWVmVwZzF2UQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ1dlSk1fTGJTemlKa3VzeXpVQndLWUhQWGdTQW8zWGRwUXNNZHVrR21yQUZBYXhMMlAydlZWc2w2cUptSzhNX3ZXdncwYkdfYjRYMGN3MlRjUFEzR0g5Y1VfTHhsUXNacDlYY2xjc2w0Rmg0dmQwOEtXR3QzYzVwcFFQbW80Z0VuYjNlYXhULXNDdWxzZlA2NlNudUQtNEt3cXBWRFRWcDhwc0RRUWZ4RVU1dzAydXdUdjRFZnFYbWZKXzhqeE96NEFtc1p4dkQ0WjJncHdNLTFBelNQVlE?oc=5",
      "r": "Tribunjabar.id"
     }
    ],
@@ -263,8 +263,8 @@
     ],
     "w": [
      3,
-     15,
-     1
+     19,
+     2
     ]
    },
    "trend": {
@@ -280,11 +280,11 @@
     "p": [
      0,
      0,
-     1,
+     0,
      0,
      0,
      2,
-     0
+     1
     ],
     "g": [
      0,
@@ -293,7 +293,7 @@
      1,
      0,
      0,
-     0
+     1
     ]
    }
   },
@@ -307,22 +307,22 @@
    ],
    "h": [
     {
-     "t": "Dua Pria Kecelakaan di Cimareme Ternyata Kurir Sabu, Polisi Sita 16 Paket Narkoba - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQlhweGZ6YWxTYjQ0MG80NkxXWGpVR0VrWlpsc2dmRGZOcEhBenVFVUFkbFFrODNhdUdCTFNhYUd2OEZ1SXB0VnhmYW1RbGNqcnRyZFR1OW9xa3VPMHpwOHRIZEY0eXNLNkJvbUdVSUhudE1pNDRsNE5DWG1OZXZvanA4R1p3SWg3OWhiTTF6OTZ0QlItMGhrTGpoUC1HWWJJT1ozczhBUVc3UHRqcWNnMlZBSzlWYmQtdUt2RmZ3WlBzVjBmSll3Y1puQdIB0AFBVV95cUxNTGZSLUJxeXhDcTE0RjU2bFJhUkRxWmNxT3Q2SUlCcUxTU2pLZG1wYUVwR3VPSGxJQ3NjbzlMX1c5T2tFOGdhWHBiUlBTT1FLb0xzb09rZWpmaEJYVWpxM0RyMkQ2TXE5cTFCZlNBNFZLTkZwWWVwUTNmOTdOd21GcmFQX3dFZ1FQbTg5TGgtYmRKazJjT3dUcVVLaDlXOHVNNi1IeWhZa2tSanJhX29JOEZldmdRMXZibDItdEJLM3JLcURoUzRWLWE1aTdZcVkw?oc=5",
-     "r": "Ayo Bandung"
+     "t": "Arus Lalin Ciwidey Bandung Padat, Polisi Berlakukan One Way 4 Kali - detikcom",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjVzS2d4ZlZxTXJEVm9WYkN5YzZCUjg0UHJRMjFrcFEyM01KMGFuRTh1d0gwWm9UR0ZvMmhYNXhLQjFueFZVQ3ByT3JlVUpNLXV0MFJOOHVWMlEwd2NqQXFHSHZucHNualc3RFFYUXl0TDc3dUlfSDFHY05rOEVTWHRNdnlWVkVyY3NqMHpYSURJcWpidFo1MVhfeGlMbldvUGVsWjIyLVJhbW1Iclpj0gG0AUFVX3lxTFBRTHNveEV5X3djV3FHUHlad1lMUU1GcmJvUEtaUEN0dnhhcHJxWVdiZFdZT0JNb3phQVJtdG5qTHdURWJZOWpRTUpQVTJuY1pUMmc1bVJxOTRzdkN5OUhtT3RMSUJyd2R0S0Q5c3VyTnFiMTZXSDJ1dGd0U1NNak1zSDhTRWp2ZXdDR3VoYTlkc0l5MjRqR1Z2VENoWmVkdktUQUZ3R0xQemRfVmIwRFEwZlpKYw?oc=5",
+     "r": "detikcom"
     },
     {
-     "t": "Empat Orang Jadi Korban Kecelakaan Beruntun di Jalan Laswi Baleendah, Kepolisian Turun Tangan - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQi1fOFVwZHpJXzY4VFpxZUNSSVlZTUt2MXEtd3ZYWVJOSGRnczFGaVc0ckZhTS0zcWoxMERYR3EycGZ4d3YwdlNZVjBCeGNmRjJnVHBsUHJzcUFwTHowOWpxTVo3cXlxV2pBT3Foa19RaGpSZXBaUVIyemVDV2U1TlpfeU4waEhna2FIb21nVmtWMnR5ZGNwYzhVaGFlUV9TR0U4LUNHdk1pazc3MkhBSnV3Sy1EZEVvcnVpVVBna2VnWGUzcWhmZ0FOMFRZNFo0emN1SHRMUWNUajjSAeABQVVfeXFMT1ZGVEVleVpaS1RMYXZFVTV5alQ4ZTJSeHBzWEZUaWFGeXl1cndiSlhjTFhCVGxwcGZGR3RCQUFLNXlaTFRVZk1vaERWRm5tZ2kxangwM2prUHZ2bkRkdVJVS3Uxckd0RkJxamFVYUNHX2RKRDlVdG1vMnZ5VTJ2d3g5dVd2YjJwWGpNTUFVbG1vYlBnN0Z6NDdtRDM0TC1YSC04VTl3WjhtRnQzNi1mVVlqX3JHZkM1b3VBOF9nSWw3ZGQwbk8yXzhvVnZUdGpEVElnSnhoV3o5Uk5zT3BfSWI?oc=5",
-     "r": "Ayo Bandung"
+     "t": "Antisipasi Lonjakan Wisatawan, 90 Polisi Disiagakan di Jalur Ciwidey - Radio PRFM",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc3VZVHh3UW9jSlN5MnB3ZUNGVFVGN0VfV0VaUkotVUNFcUpoRGtCT1JENEZBcEdUMDUtRnFIYzZLYUNQQ0duZ3FuV3QtWl9RdUJGUGhWV2drUFVLOVZhbGM5ZEsyYmQta1l3YjBtRG51cFBOSy02cXZ1ZHhmT05ucEZwOWJiMnBHUHUxQzJfbTNYODJ5VU11amdsUmZLaGpUcG9VRzNjd0Z5QkZyYVRQT3NNczhSNDhFbkFsRjNHbVA5OUN4bUk0WDVR?oc=5",
+     "r": "Radio PRFM"
     },
     {
-     "t": "Tabrakan Motor di Cimareme, Polisi Malah Temukan Kepemilikan Narkoba, Dua Pria Diamankan - Ayo Bandung - Ayo Bandung",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkU4YWREajhSOTZsTG85T1JUR1RjQW5ramE5Q2lBeTVTcUs0Z3pnbkNNTm5ZVDhHc0RBN3dYTnpCMHlocXdOaURBamEzZVoxYmZHRU9COU0tNnRLY2NlV2FJOFNaakl5dlRfMXhmMzNkMDZnNTd0VUQ4b2kzUEJYRkppTGp0S3E1b3liWHd6ZTgxcXdxSmtIZ3Q5X0FqYkd4QjVJbF9WNjY0RVhlUUtqMjZ4NDVjSFVORHF3ckR4SVp3aWJRcERIV1BBZ0M3Z3I0MzNV0gHYAUFVX3lxTE1PWFpXTU9QdlRzZHBtUndTTDNzaEdDSkFxaEg5eFBra3l3cXpQenNOeDFXLU8xVUIzNjk1dVF3MG9LOV9DbzlLanRDN0tobmpRZUZjOXRTN0NGaFo3QXppdXFtRmwycWJGWVZ5REJtNzRYQWItdExqQTRPTmJGYzluQVVOUkxsSjkwajZ2c2cwWF93cENsQjR6WlplS1ZuVVdhWkFDQnJZV1hGVjlSUEM5VVl5OF9rdzJlNlBtSUhrUjExdlVnMlJ4VjcwNkNiYmZhdUdOcWFhcw?oc=5",
-     "r": "Ayo Bandung"
+     "t": "Jalur Wisata Bandung-Lembang Mulai Padat, Polisi Siapkan Rekayasa Lalu Lintas - RRI.co.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUjV3QVhzQVk1Y3Z1SmlnTkJ1MnV4cEVWR0hTcEdkZ1k4SW1vam8xTEJ2Q1ZaNGJXem8xYXZSTGx6OHJNa2pmRU5hSXJvWVdyNlozZTVUYzQyVUlNbWdWaE5VWmZCaldpTENYSXlSbEZnellpMEpaVTcyT0pEX3YxQzJ3QTRZdUxmaENiWE1OWks1RXNpS05uUWxpb0huRHZGNmdGUzI0SVFNTzlVb0Izbk5FWW8xZW0x?oc=5",
+     "r": "RRI.co.id"
     },
     {
      "t": "SANTRI KAB BANDUNG KAWAL APARAT POLISI BERANTAS MIRAS DI 13 TOKO MIRAS DI LEUWIPANJANG, 31 DES 2026",
@@ -345,8 +345,8 @@
     ],
     "w": [
      0,
-     19,
-     10
+     20,
+     9
     ]
    },
    "trend": {
@@ -369,13 +369,13 @@
      0
     ],
     "g": [
-     1,
-     1,
+     0,
+     0,
      1,
      1,
      3,
      2,
-     1
+     2
     ]
    }
   },
@@ -389,44 +389,44 @@
    ],
    "h": [
     {
-     "t": "Banjir Kabupaten Bandung, tiga danau retensi diusulkan dipercepat - ANTARA News Jawa Barat",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWFlSlpqNTNsZHJoWk9heFdQYlplVkhwbjJqbV9nMTJuZFJ3dGlSWUlNTy1SQXhCX0p4R3JUbWdlVlYtblo1djU0WnVSQUdsdTBkQ1pqa2I3MGNvYXNPajFNb2VvUDN2V29UeW5QZFF0T2ZJVlFGSk41SGpMS3pUZ2xWbEw1TU1fbkdOSV9IUTVpX0JqS3Y0MjVxbnJSVVdzc215RlR6NzZSSWc?oc=5",
-     "r": "ANTARA News Jawa Barat"
-    },
-    {
-     "t": "Senyum Warga Bandung di Perbatasan, Catatan Awal Perjalanan Bupati KDS di Tahun 2027 - jabarekspres.com",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOU0wZVZHVGoyS2ZFc1JGQi01WEFJdUV3b2V0YzN5bXV6QXFUZ3pHWmRJdFM3UEZVZ0VmN0ZQNDlFcTlGTXAzZUJYdFdwWm44NUVkc1h6TjVLbDdxR0ZQNGhROVc2U1FYT184M0lRT3ZsSmRiNDc0WTdSb2YxX0MwYUcyVW9IVU13T3dfZnM4Um92UnpwX1pMNFdVMTEzVlhkQmtkM016cEdoRVlZWWpIOEc0ZE5GbFE4VGg3RTZJWEJlYVU0LUE?oc=5",
-     "r": "jabarekspres.com"
-    },
-    {
-     "t": "Wajah Baru Jembatan Karamat di Jalan Kolonel Masturi Lembang, Anggaran Rp4,6 Miliar Tuntas - Tribunjabar.id",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXRCNjlTTlFiU0VnQ1NfTC1GUHBlcTVUb0ppNlZYanc4dkZ1ODNMQmVKN3VJSVpQdnZMUGI1eHVmeTNlRTFGeVVPSFdDbmdYVlI5cjRGS2pVcDMxSzljWWJCR002S09VRUtLcmRKY3VlcWtqN2hUZ0F4UkxUWjNSVmZYQ3dOMGFGazVGVE0yRW1zZ3VTN1BNeXFQUzVBS25ySGJuMjRqcVFfb000ckRIRktRVXlkTHRHR3NMOFNZR1BHYmFPQ3Rfb2R1bllyNmNjVzlGdWRB?oc=5",
+     "t": "Cerita Rosita Petugas Kebersihan, Mengumpulkan Keberkahan dari Jalanan - Tribunjabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYWZTazJaRWxXZGxiX1dCMHgwQmlBaVgtOVRSZ1BVcU9aSmVXMm02YVRuS3VBRHZYLTF4aVBBdTdPXzdsYkdHQlFqWTRGd0hjSjBvVjBlV1JkVTNfN1oxemNJSGUyNTdvWnZpQW1QblNFc2JaQXRsRUJ2LWFXNUpoZ2UyeVZNVG9iMlhfVmZld2ttVkpDUlozazBiZjVGZWd4SGlFMnk1OXZXRURLTUpTVDAtT0VUbW5MWVZOLQ?oc=5",
      "r": "Tribunjabar.id"
     },
     {
-     "t": "Hari pertama tahun baru 2027 harus dilewati dengan ekstra sabar oleh ...",
-     "s": "neu",
-     "u": "https://www.youtube.com/watch?v=_gLo7wDA02M",
-     "r": "YouTube ADALAH KABUPATEN BANDUNG"
+     "t": "DPRD Soroti Tiga PR Besar Pemkab Bandung di Awal 2027: Banjir, Sampah, dan Infrastruktur - Tribunjabar.id",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQktZR3liYVpPUDRPZ0tjSFB5b0ctbUVGRkFzNXlScGpzX1NITncxTzJGNTlrYWJIdl9zdUZYbmNudVZLRGVzWWlNM21xYjlGMDUxYW9NZXVYa0RHQ3ZIWW1kOHdqa1NpOVQ2TklZaDdKR0gxS2FUdUpWc3dnVHRJcHgwdjl3NVlTQTBCTWhUX2pvLVJGMF83YVlneXp3NWE4OGc1UlMyUjVfblpQYTUzUDk1dlI0Z1R5LUFmcHVZVVRtYm41b1NlcXZGcHZwM3d4Vnc?oc=5",
+     "r": "Tribunjabar.id"
     },
     {
-     "t": "Banjir Dayeuhkolot Rendam 2.836 Rumah, 5.083 Jiwa Terdampak?!",
+     "t": "Hari Kedua 2027, Lalu Lintas Jalan Dago dan Setiabudi Bandung Padat Wisatawan - Tribunjabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHlKSFFkMkYtN0lSdlFJZ2wzdmREZlRkeG5RRGxxaFVlLXU0Mi1iY1pKSl85ZmtoNEJGMDBURmRjdURuRDdhSXlPMXNTNFhjQ3ZzaWlZWEo5ZjNKRUwwekliS2NiMHZ6ZEhSX2xmZ0drSnhab2lGZVZKMzdWMElLT2M1RlBSeGJuTklPZnhLZElFQlZ1RzRnU3BsYVMxYnY5TFkwS3VPVmhlNGRieVA3eU5NN2Nuakg4YThQZDZoZXhZOGR0MEE?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
+     "t": "Kondisi Terkini Banjir di Ciluluk Cikancung Bandung",
      "s": "neg",
-     "u": "https://www.youtube.com/watch?v=hf9eV7Us6cs",
-     "r": "YouTube Bumi Berbicara"
+     "u": "https://www.youtube.com/watch?v=P_CJ3hv16b8",
+     "r": "YouTube Adalah Kabupaten Bandung"
+    },
+    {
+     "t": "KAPOLDA JABAR TINJAU BANJIR BOJONG ASIH | UN NEWS | UTV |",
+     "s": "neg",
+     "u": "https://www.youtube.com/watch?v=gE6XcvH30ck",
+     "r": "YouTube UTV Televisi Indonesia"
     }
    ],
    "v": {
     "s": [
-     1,
      2,
-     6
+     5,
+     7
     ],
     "w": [
-     4,
+     5,
      11,
      13
     ]
@@ -447,17 +447,17 @@
      1,
      1,
      1,
-     2,
-     0
+     3,
+     1
     ],
     "g": [
      0,
      1,
      6,
+     2,
      4,
-     5,
-     3,
-     0
+     4,
+     3
     ]
    }
   },
@@ -504,12 +504,12 @@
    "v": {
     "s": [
      5,
-     9,
+     8,
      1
     ],
     "w": [
      1,
-     15,
+     13,
      2
     ]
    },

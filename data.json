@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:03:52.720238+07:00",
+ "updated": "2027-01-02T11:16:19.371128+07:00",
  "sources": [
   "Google News RSS",
   "YouTube"
@@ -12,7 +12,7 @@
   ],
   [
    "RRI.co.id",
-   17
+   18
   ],
   [
    "TemaNews",
@@ -20,7 +20,7 @@
   ],
   [
    "Ayo Bandung",
-   9
+   10
   ],
   [
    "jabarekspres.com",
@@ -47,15 +47,15 @@
    5
   ],
   [
-   "Radio PRFM",
-   4
-  ],
-  [
    "Jurnal Soreang",
    4
   ],
   [
    "ANTARA News Jawa Barat",
+   4
+  ],
+  [
+   "Pikiran Rakyat Koran",
    4
   ],
   [
@@ -79,6 +79,12 @@
    ],
    "h": [
     {
+     "t": "Di Nagreg, Bupati KDS Menemukan Makna Lain dari Pergantian Tahun - Depost Jabar",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3JYZHhfQUZ2ZzVqbi1tZ2lXYjZzOHdnMTdQSHhGbXhjZE5ISjltRlhMT1pZWlRJTDB1UjB0NlE5LTNWZkQtdy1Zd2tLaUZoblY0cC1yM2tmbnlYRnVYRm5yZmVSR0JKV1ZQWnE0NXpnSnZyYjhKUHZBdWtOV1hRZzVRZHd6SFQxUzA2QUFnR081N18wZVpianlWeHN1MFN3OExGMFBOTGx4M0N2?oc=5",
+     "r": "Depost Jabar"
+    },
+    {
      "t": "Gaspol Libur Tahun Baru, KDS Sambangi Warga Nagreg di Hari Pertama Tahun 2027 - Galamedia News",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnpqdDZBNWtDVWs0NXhMLVpicUx2SWxydHhIZHJ6RnVxckIwclZEWUpBR0dTNGxjVG00TlpIM0RGeXlDNHRKVGFJcHJ4T1JKZWF3UnlwbDdQSFdyMUVmaUdNWC1pdEprQzd3dzhKWnF4QWJkQjR6WmdDQUE4UjNNZm5QNWNrMEtRb0Y0MzU0dUhFTy0zN3RaZXRncm96TDUwOTB4bHhNUFBnYm9ib0xqYXdzZE9yS3BqN1NObjdlYTdjendmUmpwUTdNYUw?oc=5",
@@ -91,28 +97,22 @@
      "r": "Galamedia News"
     },
     {
-     "t": "Tak Kenal Libur, Bupati KDS Sambangi Warga Nagreg di Hari Pertama Tahun 2027 - Gerbang Patriot",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHdFME5UN3R4QVR1b1ZpTGNxbWJscEYzb0J2OF9uVFBxMjh2dGNQOFpScFE5ZkdFOVQ1ZDBpZEZiU2NoamxqX0NCSzg1MzZjT2pLamdqR0dpQm1XUTFwTW1XSWtXQUdIcmk5RlNaMGxLWTNkOFdubF96ZFBJd3VqZHRXdmYyVllEQzZvT1FNeVU5NDlaOHp2OHVJR3NYWWhMT1dVZjdvNzBfaElWUG1MeWoxMjc?oc=5",
-     "r": "Gerbang Patriot"
+     "t": "Puluhan Tahun Tenggelam! Warga Jadek Kopo Akhirnya Bisa Bernapas Lega #Shorts",
+     "s": "neu",
+     "u": "https://www.youtube.com/watch?v=zAggkiKTxHU",
+     "r": "YouTube ND1977"
     },
     {
      "t": "Sambut Tahun Baru 2027, Lanud Sulaiman dan Pemkab Bandung Hadirkan Pagelaran Wayang Golek ",
      "s": "neu",
      "u": "https://www.youtube.com/watch?v=ICSB4ejyj34",
      "r": "YouTube PEN SULAIMAN"
-    },
-    {
-     "t": "Parah! Pemkab Bandung Kepergok Telantarkan Anak Tidak Sekolah #Shorts",
-     "s": "neg",
-     "u": "https://www.youtube.com/watch?v=GrEbY7CLnaw",
-     "r": "YouTube ND1977"
     }
    ],
    "v": {
     "s": [
      1,
-     7,
+     8,
      2
     ],
     "w": [
@@ -137,8 +137,8 @@
      0,
      2,
      7,
-     8,
-     0
+     7,
+     1
     ],
     "g": [
      0,
@@ -161,6 +161,12 @@
    ],
    "h": [
     {
+     "t": "Sambut Tahun 2027, Ketua DPRD Kab. Bandung Ajak Elemen Masyarakat dan Pemangku Kepentingan Perkuat Kolaborasi - Bandung Berita",
+     "s": "pos",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHpWSDduY3NIR3hmcEdiYS1HVzFqa1dIX1U2RmszRzJsYkxUMGpyNnp3VEROdVN3OFoydWZweVJkQTY4aG94VTdqUmdrbWFZMGdaOEotWDg2Um1Cd1VBVy13OVFiekZxdFRqRVVIZ1g4ZUtxZzFxaG9GN2hRREJsT3VNRWY3ekdfcVZBXzVCcGNZU0JubFF6dUg3NU9kNkhJOXVYMktTMmc4UHN6Zno1bmJnUmw3QjJOTVE0bUVjdHdqeEY5b0NuQlZGRkhXc2c?oc=5",
+     "r": "Bandung Berita"
+    },
+    {
      "t": "Keluarga Besar Inspektorat Kabupaten Bandung Mengucapkan SELAMAT TAHUN BARU 2027 - TemaNews",
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVBlcjR1dUltSUk3dUNfTWgxNGVYcTl3UzhOdTMzV2VjOGNmTzdvUlFCcUpodjRFZ2tjMDd6WVBlcjdLQ2djbXVrMTFEQTl2NXZMZi1nVVRqUG5vNHpOczFUdUZmNU0yN1JOMzFjV25iMDRBdEpHZGpqcFFYd3NMS2NpLVBpc0JvUHRwZlhfMkw2bmUwU0lseHQyVDcxSUU4NVhqZ1hNRQ?oc=5",
@@ -171,12 +177,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSUF6ak5OakNlRWpfOVpTc1Y3SXdOcldVc2RmRGxrV2xwbDI3Wm1JV00xNGN4LVctdmNiQ1JBbGpnWlJVdmRpUUpVMWpOZ29iM0NKdk9TLVM2OHF0SnZEQndlTVV5c21XRl8yTEZya1phRHNjVzJKY2ZneWlsLVE3aHFGcHRvMlZicEZFTlQzM2xZNXBfWnNHZFBfeDBNdlNXVC1yVlB5Ym5KYnBTclBOTEhpb193Q0lzeFdXUm5uYVZGUXVReDFLT0lGOER3ZFJKTEtaZEQ5eGtYQ05QNW5STXhHcw?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Nenek Halimah, Lansia Sakit di Panyadap Solokanjeruk yang Sempat Dikunjungi Ketua DPRD, Meninggal Dunia - Jurnal Soreang",
-     "s": "neg",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUWc0bEl1UW56cVVGeUZYYjJhMy03TEpmQ2Y1TXB1TTNveGV3UTYtUFRucHVQcFRsTVpxYThsYnZhMFFWV0FhcjFNUUlRQ3RrWmxCQ1dDODNjd0hkT0QyeFhLRXZ5eG5kTC02ejVLeGdBd1dLX3ZyTXd0YUlMVE5Rb182Mk4ta2I0VHU5OEo2bTFtN29aNTNJVmIwUzQ0bVVSMlBoRDlHSzVQN2ZIVVFMM21NdnhyX2d3X3ZDUWF4WXQwalFVNF8td3VhaWNDU0I3SXFpclB3NU9pTWt0Zks0anhMYl9NU2ZpSTZCSg?oc=5",
-     "r": "Jurnal Soreang"
     },
     {
      "t": "🔴LIVE Tekanan Fiskal Bayangi Penanganan Banjir dan Sampah di Kabupaten Bandung",
@@ -192,7 +192,7 @@
      1
     ],
     "w": [
-     7,
+     8,
      17,
      8
     ]
@@ -214,7 +214,7 @@
      2,
      0,
      1,
-     0
+     1
     ],
     "g": [
      0,
@@ -237,6 +237,12 @@
    ],
    "h": [
     {
+     "t": "Pedagang Bandung Khawatir Harga LPG 3 Kg Ikut Naik Seperti Priangan Timur Mulai 1 Januari 2027 - Tribunjabar.id",
+     "s": "neu",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ1dlSk1fTGJTemlKa3VzeXpVQndLWUhQWGdTQW8zWGRwUXNNZHVrR21yQUZBYXhMMlAydlZWc2w2cUptSzhNX3ZXdncwYkdfYjRYMGN3MlRjUFEzR0g5Y1VfTHhsUXNacDlYY2xjc2w0Rmg0dmQwOEtXR3QzYzVwcFFQbW80Z0VuYjNlYXhULXNDdWxzZlA2NlNudUQtNEt3cXBWRFRWcDhwc0RRUWZ4RVU1dzAydXdUdjRFZnFYbWZKXzhqeE96NEFtc1p4dkQ0WjJncHdNLTFBelNQVlE?oc=5",
+     "r": "Tribunjabar.id"
+    },
+    {
      "t": "Tutup Tahun 2026, Ketua PWI Kabupaten Bandung Serahkan Plakat Penghargaan kepada Kapolresta Bandung - Jurnal Soreang",
      "s": "pos",
      "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeW05OGNDOWZVTkdNUlVEZkdHcjVOSFMzUTZVMmJhbThvSEhUSnNkQW53T3B3T01jb2NkYy1ybi1ER29CdlRZdnhGV0p1c3ZsRXB6MXZUTEhkdWcyOTlkMEJCQklOTzdTRm5WQmpXZFpoaDNJbFh2V0JRLUg2WDNWZU92ZEpaSVFJWFROWWFjNzY1LU1LVlRKZnRLeGgyYTlZbVdfUENkM2pTUThPNUs4di1Ib1VzdHlGaFNsbko3QzZFc0JzaURSNzlnSkZUSVU5OWNoQWU3VnB5MnNYaEhPcEFiaERSVXFh?oc=5",
@@ -247,12 +253,6 @@
      "s": "neu",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1pJblZ1VHE3WGtEdzhVX0dWdHdMWFJfdWtpU0s3QTQ1LWgtMnRHbkFrejFseXdmYmI1WmxZWHF4T2JPaTJGSWxNNkc4UjZfSkVnTzdRT3JjeXVURnhNQVoweVNybllodzAyWENXbmRWbjFSTmcyU0NLZjZLd2lLZDhvY0pqQVRGMFc1bThMRjRpQmdUUm50OGhITWpXNExUd2JRMWlMdC10Y1NzLThvSjJobE92cXEtaU9VT0k4YTcwSTJWVmVwZzF2UQ?oc=5",
      "r": "Tribunjabar.id"
-    },
-    {
-     "t": "Target Ekonomi Delapan Persen, Mendiktisaintek Dorong Kampus Lahirkan Inovasi - RadarBandung",
-     "s": "pos",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFlaNjdPSi1BU3FXVm9MLXptTWQyTl8wSFZNbmpHTUU4R044RkZNRmxZSENLYmIwc2pCSWIwRDd3SjdDdk5GanBjNDY3SWxGWkhGOXd3bDk5U1JuWUJPVUh6cmFZMmZTRzlQUVJSYXBpLUxNLWhIc0VWTTJRbVNKMFBtaG81cndCdjVya1NmTHJCdnFHQkxnWXJRN3V3RDN2eGlOaTQ0eWo3dXBodXphLVhqX3dfcmvSAb8BQVVfeXFMUGlVQVl5Y1ctNjh3VURJaXc4ODE1b0FOc0JjZG9lWGM5Rk1ZZVY5eGZjOUxZSkJpX1VpcTktY1ZnTThiRTVVWFdjYWJrTmJMRUlsVzZ4Q0lmNVd2MkdDZ1l2WmZpOTlpcV9Mbmh4Mm5NUktnc2RUWWNrYUV5YXVWZUIyUDdTS1VHMG5icWliU3JlOWRmRk1XeU5vMEwtNkhSS0p1QnIzRHNPZ29CUHc5dUk3aFJtOUQzb3o5UzZBcm8?oc=5",
-     "r": "RadarBandung"
     }
    ],
    "v": {
@@ -263,7 +263,7 @@
     ],
     "w": [
      3,
-     14,
+     15,
      1
     ]
    },
@@ -307,6 +307,12 @@
    ],
    "h": [
     {
+     "t": "Dua Pria Kecelakaan di Cimareme Ternyata Kurir Sabu, Polisi Sita 16 Paket Narkoba - Ayo Bandung - Ayo Bandung",
+     "s": "neg",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQlhweGZ6YWxTYjQ0MG80NkxXWGpVR0VrWlpsc2dmRGZOcEhBenVFVUFkbFFrODNhdUdCTFNhYUd2OEZ1SXB0VnhmYW1RbGNqcnRyZFR1OW9xa3VPMHpwOHRIZEY0eXNLNkJvbUdVSUhudE1pNDRsNE5DWG1OZXZvanA4R1p3SWg3OWhiTTF6OTZ0QlItMGhrTGpoUC1HWWJJT1ozczhBUVc3UHRqcWNnMlZBSzlWYmQtdUt2RmZ3WlBzVjBmSll3Y1puQdIB0AFBVV95cUxNTGZSLUJxeXhDcTE0RjU2bFJhUkRxWmNxT3Q2SUlCcUxTU2pLZG1wYUVwR3VPSGxJQ3NjbzlMX1c5T2tFOGdhWHBiUlBTT1FLb0xzb09rZWpmaEJYVWpxM0RyMkQ2TXE5cTFCZlNBNFZLTkZwWWVwUTNmOTdOd21GcmFQX3dFZ1FQbTg5TGgtYmRKazJjT3dUcVVLaDlXOHVNNi1IeWhZa2tSanJhX29JOEZldmdRMXZibDItdEJLM3JLcURoUzRWLWE1aTdZcVkw?oc=5",
+     "r": "Ayo Bandung"
+    },
+    {
      "t": "Empat Orang Jadi Korban Kecelakaan Beruntun di Jalan Laswi Baleendah, Kepolisian Turun Tangan - Ayo Bandung - Ayo Bandung",
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQi1fOFVwZHpJXzY4VFpxZUNSSVlZTUt2MXEtd3ZYWVJOSGRnczFGaVc0ckZhTS0zcWoxMERYR3EycGZ4d3YwdlNZVjBCeGNmRjJnVHBsUHJzcUFwTHowOWpxTVo3cXlxV2pBT3Foa19RaGpSZXBaUVIyemVDV2U1TlpfeU4waEhna2FIb21nVmtWMnR5ZGNwYzhVaGFlUV9TR0U4LUNHdk1pazc3MkhBSnV3Sy1EZEVvcnVpVVBna2VnWGUzcWhmZ0FOMFRZNFo0emN1SHRMUWNUajjSAeABQVVfeXFMT1ZGVEVleVpaS1RMYXZFVTV5alQ4ZTJSeHBzWEZUaWFGeXl1cndiSlhjTFhCVGxwcGZGR3RCQUFLNXlaTFRVZk1vaERWRm5tZ2kxangwM2prUHZ2bkRkdVJVS3Uxckd0RkJxamFVYUNHX2RKRDlVdG1vMnZ5VTJ2d3g5dVd2YjJwWGpNTUFVbG1vYlBnN0Z6NDdtRDM0TC1YSC04VTl3WjhtRnQzNi1mVVlqX3JHZkM1b3VBOF9nSWw3ZGQwbk8yXzhvVnZUdGpEVElnSnhoV3o5Uk5zT3BfSWI?oc=5",
@@ -317,12 +323,6 @@
      "s": "neg",
      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkU4YWREajhSOTZsTG85T1JUR1RjQW5ramE5Q2lBeTVTcUs0Z3pnbkNNTm5ZVDhHc0RBN3dYTnpCMHlocXdOaURBamEzZVoxYmZHRU9COU0tNnRLY2NlV2FJOFNaakl5dlRfMXhmMzNkMDZnNTd0VUQ4b2kzUEJYRkppTGp0S3E1b3liWHd6ZTgxcXdxSmtIZ3Q5X0FqYkd4QjVJbF9WNjY0RVhlUUtqMjZ4NDVjSFVORHF3ckR4SVp3aWJRcERIV1BBZ0M3Z3I0MzNV0gHYAUFVX3lxTE1PWFpXTU9QdlRzZHBtUndTTDNzaEdDSkFxaEg5eFBra3l3cXpQenNOeDFXLU8xVUIzNjk1dVF3MG9LOV9DbzlLanRDN0tobmpRZUZjOXRTN0NGaFo3QXppdXFtRmwycWJGWVZ5REJtNzRYQWItdExqQTRPTmJGYzluQVVOUkxsSjkwajZ2c2cwWF93cENsQjR6WlplS1ZuVVdhWkFDQnJZV1hGVjlSUEM5VVl5OF9rdzJlNlBtSUhrUjExdlVnMlJ4VjcwNkNiYmZhdUdOcWFhcw?oc=5",
      "r": "Ayo Bandung"
-    },
-    {
-     "t": "Bupati dan Kapolresta Bandung Pantau Pos Pam Nataru, Pastikan Malam Tahun Baru Kondusif - jabarekspres.com",
-     "s": "neu",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTC03NGlDeE8zck9kcmZNb0NWZWdBclRjbkhFSWlROEZSazlQdW1TeVNJN2tZbExBT19vV25kMF9LQjFsN3gxSkUzRkh3dXpGVVBSWDFhVHhIaHlNZUpFdk03dkdaY1NoOEloNk5WcU5ybWlpdEg1S0MxanFOSVN5QlF3aHlDd1VTanoyS0hqZERIYURLZGlnS0o1anQ5XzZPbjVhdm1DUTZ3aTVDalh6LWZLTFgwSHFYdHR5MlNtQUlKNUxTSFJ5RnVn?oc=5",
-     "r": "jabarekspres.com"
     },
     {
      "t": "SANTRI KAB BANDUNG KAWAL APARAT POLISI BERANTAS MIRAS DI 13 TOKO MIRAS DI LEUWIPANJANG, 31 DES 2026",
@@ -345,8 +345,8 @@
     ],
     "w": [
      0,
-     20,
-     9
+     19,
+     10
     ]
    },
    "trend": {
@@ -375,7 +375,7 @@
      1,
      3,
      2,
-     0
+     1
     ]
    }
   },
@@ -423,11 +423,11 @@
     "s": [
      1,
      2,
-     5
+     6
     ],
     "w": [
-     5,
-     8,
+     4,
+     11,
      13
     ]
    },
@@ -447,15 +447,15 @@
      1,
      1,
      1,
-     3,
+     2,
      0
     ],
     "g": [
      0,
-     0,
+     1,
      6,
-     5,
      4,
+     5,
      3,
      0
     ]
@@ -509,7 +509,7 @@
     ],
     "w": [
      1,
-     16,
+     15,
      2
     ]
    },
